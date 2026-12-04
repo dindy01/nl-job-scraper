@@ -14,6 +14,7 @@ TIMEOUT = 30          # seconds per request
 DELAY = 1.0           # seconds to wait before each request
 RETRIES = 2           # extra attempts after the first one
 RETRY_STATUSES = {429, 500, 502, 503, 504}
+RATE_LIMIT_WAIT = 20  # seconds; doubled on the second retry
 
 
 class Http:
@@ -32,8 +33,10 @@ class Http:
     def request(self, method: str, url: str, **kwargs) -> requests.Response:
         kwargs.setdefault("timeout", self.timeout)
         last_exc: Exception | None = None
+        wait = self.delay
         for attempt in range(self.retries + 1):
-            time.sleep(self.delay * (attempt + 1))
+            time.sleep(wait)
+            wait = self.delay * (attempt + 2)
             try:
                 self.requests_made += 1
                 resp = self.session.request(method, url, **kwargs)
@@ -41,11 +44,21 @@ class Http:
                 last_exc = exc
                 continue
             if resp.status_code in RETRY_STATUSES and attempt < self.retries:
+                if resp.status_code == 429:
+                    # Rate limited (Workday does this to shared CI IPs): back off properly.
+                    wait = self._retry_after(resp) or RATE_LIMIT_WAIT * (attempt + 1)
                 continue
             resp.raise_for_status()
             return resp
         assert last_exc is not None
         raise last_exc
+
+    @staticmethod
+    def _retry_after(resp) -> float | None:
+        try:
+            return min(float(resp.headers.get("Retry-After", "")), 120.0)
+        except ValueError:
+            return None
 
     def get(self, url: str, **kwargs) -> requests.Response:
         return self.request("GET", url, **kwargs)

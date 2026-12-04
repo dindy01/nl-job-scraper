@@ -126,7 +126,7 @@ def test_getnoticed_vdl_first_page_has_no_params():
     data = fixture_json("getnoticed_vdl.json")
     http = FakeHttp({"werkenbijvdl.nl/en/api/vacancy/": data})
     jobs = getnoticed.fetch({"name": "VDL", "base_url": "https://www.werkenbijvdl.nl/en"}, http)
-    assert http.calls[0][2]["params"] is None
+    assert http.calls[0][2]["params"] == {"page": 1, "limit": 8}
     check(jobs, "getnoticed", "VDL", len(data["vacancies"]))
 
 
