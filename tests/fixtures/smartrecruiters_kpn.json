@@ -1,0 +1,457 @@
+{
+ "offset": 0,
+ "limit": 3,
+ "totalFound": 50,
+ "content": [
+  {
+   "id": "744000165271879",
+   "name": "Meewerkstage Financiële Administratie KPN",
+   "uuid": "31a5e0ac-d15b-4edf-8384-e04f46314f75",
+   "jobAdId": "e9c385e4-7a2d-40e8-8ee7-d98d3a870da9",
+   "defaultJobAd": true,
+   "refNumber": "REF2425O",
+   "company": {
+    "identifier": "KPN",
+    "name": "KPN"
+   },
+   "releasedDate": "2026-12-04T15:26:49.167Z",
+   "location": {
+    "city": "Rotterdam",
+    "region": "ZH",
+    "country": "nl",
+    "address": "Wilhelminakade 123",
+    "postalCode": "3072 AP",
+    "remote": false,
+    "hybrid": true,
+    "latitude": "51.9072495",
+    "longitude": "4.4895877",
+    "fullLocation": "Rotterdam, ZH, Netherlands"
+   },
+   "industry": {
+    "id": "telecommunications",
+    "label": "Telecommunications"
+   },
+   "department": {},
+   "function": {
+    "id": "analyst",
+    "label": "Analyst"
+   },
+   "typeOfEmployment": {
+    "id": "intern",
+    "label": "Intern"
+   },
+   "experienceLevel": {
+    "id": "internship",
+    "label": "Internship"
+   },
+   "customField": [
+    {
+     "fieldId": "6661c34c9a7151081152c440",
+     "fieldLabel": "Department.",
+     "valueId": "18583",
+     "valueLabel": "18583 GBS PPS Procurement Services"
+    },
+    {
+     "fieldId": "66619cabbde27112d729303a",
+     "fieldLabel": "Expertises",
+     "valueId": "681d170a-30fc-4f4a-80c9-70b275d01490",
+     "valueLabel": "Starters & Studenten"
+    },
+    {
+     "fieldId": "6660602dcd4eae6c430c486d",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "KPN"
+    },
+    {
+     "fieldId": "6661c2998f2f4662a4b30818",
+     "fieldLabel": "Education Level",
+     "valueId": "972bfc5f-cabe-401b-ad01-ec30aea16bf0",
+     "valueLabel": "MBO"
+    },
+    {
+     "fieldId": "66619f3fd9b8a46aac14ee2b",
+     "fieldLabel": "Functiecode",
+     "valueId": "IO0009",
+     "valueLabel": "IO0009"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "nl",
+     "valueLabel": "Netherlands"
+    },
+    {
+     "fieldId": "66619de634f8222fb94d68b6",
+     "fieldLabel": "Sub Expertises",
+     "valueId": "fb61e8e5-9af0-44c8-95b9-436149e8db7b",
+     "valueLabel": "Stages"
+    },
+    {
+     "fieldId": "6661c2d7de9e996ca4163f14",
+     "fieldLabel": "Highlight 1",
+     "valueId": "a29b829c-e529-4428-be6a-fe5cf35e5ac0",
+     "valueLabel": "Word onderdeel van het JongKPN netwerk"
+    },
+    {
+     "fieldId": "6661c2eeb6d14140958f3fd2",
+     "fieldLabel": "Highlight 2",
+     "valueId": "7dfc6159-f7dd-456f-9825-f81df1c7a3d2",
+     "valueLabel": "Stagevergoeding van € 600,- per maand"
+    },
+    {
+     "fieldId": "69089b2ffcd39c45a8b54f54",
+     "fieldLabel": "Type Baan ",
+     "valueId": "23cb3b26-5e94-43b1-99e3-12a818cf99dd",
+     "valueLabel": "Stage"
+    },
+    {
+     "fieldId": "6b0463fd29dfa9098d8b21a0",
+     "fieldLabel": "Primary Domain",
+     "valueId": "415cb295-f354-4bb4-92fe-1ceb636eb381",
+     "valueLabel": "Finance"
+    },
+    {
+     "fieldId": "6661c2b3bd89913f8032c008",
+     "fieldLabel": "Seniority",
+     "valueId": "35e5eb9b-22b6-4ee2-9a90-d1a9a6c3ac33",
+     "valueLabel": "Internship"
+    },
+    {
+     "fieldId": "66619f7d6bc3ed7b9d9d02f3",
+     "fieldLabel": "Schaal",
+     "valueId": "6f4c2f2f-a902-4fb0-b1e6-61cd797c0b65",
+     "valueLabel": "Stage vacature"
+    },
+    {
+     "fieldId": "6661a4a9deeff8689cab9093",
+     "fieldLabel": "Worklocation",
+     "valueId": "37633",
+     "valueLabel": "37633 - Rotterdam Wilhelminakade 123"
+    },
+    {
+     "fieldId": "667a73bd42dd7304f48d0f74",
+     "fieldLabel": "e-mailadres hiringmanager",
+     "valueLabel": "paul.marcusse@kpn.com"
+    },
+    {
+     "fieldId": "666ae60633514c6915682c92",
+     "fieldLabel": "Introtekst voor website",
+     "valueLabel": "Wil je zien hoe de financiële administratie van een groot bedrijf werkt en tegelijk meedenken hoe het slimmer kan? Solliciteer dan nu als stagiair en draai mee in ons financiële team. Stuur vandaag nog je cv en motivatie in."
+    }
+   ],
+   "visibility": "PUBLIC",
+   "ref": "https://api.smartrecruiters.com/v1/companies/KPN/postings/744000165271879",
+   "language": {
+    "code": "nl",
+    "label": "Dutch",
+    "labelNative": "Nederlands"
+   }
+  },
+  {
+   "id": "744000165263585",
+   "name": "Meewerkstage Content Creator",
+   "uuid": "69ae27a6-218c-46df-835e-31a65b2cf123",
+   "jobAdId": "b020c1f4-e060-434f-8c02-d1d95e98b364",
+   "defaultJobAd": true,
+   "refNumber": "REF1942O",
+   "company": {
+    "identifier": "KPN",
+    "name": "KPN"
+   },
+   "releasedDate": "2026-12-04T15:04:03.890Z",
+   "location": {
+    "city": "Amsterdam",
+    "region": "NH",
+    "country": "nl",
+    "address": "Fraijlemaborg",
+    "remote": false,
+    "hybrid": false,
+    "latitude": "52.3151188",
+    "longitude": "4.9458725",
+    "fullLocation": "Amsterdam, NH, Netherlands"
+   },
+   "industry": {
+    "id": "telecommunications",
+    "label": "Telecommunications"
+   },
+   "department": {},
+   "function": {
+    "id": "marketing",
+    "label": "Marketing"
+   },
+   "typeOfEmployment": {
+    "id": "permanent",
+    "label": "Full-time"
+   },
+   "experienceLevel": {
+    "id": "internship",
+    "label": "Internship"
+   },
+   "customField": [
+    {
+     "fieldId": "6661c34c9a7151081152c440",
+     "fieldLabel": "Department.",
+     "valueId": "15560",
+     "valueLabel": "15560 MP Simyo General Management"
+    },
+    {
+     "fieldId": "66619cabbde27112d729303a",
+     "fieldLabel": "Expertises",
+     "valueId": "681d170a-30fc-4f4a-80c9-70b275d01490",
+     "valueLabel": "Starters & Studenten"
+    },
+    {
+     "fieldId": "6660602dcd4eae6c430c486d",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "KPN"
+    },
+    {
+     "fieldId": "6661c2998f2f4662a4b30818",
+     "fieldLabel": "Education Level",
+     "valueId": "2b0cca86-a2c2-4c7f-976d-2dd338104199",
+     "valueLabel": "HBO"
+    },
+    {
+     "fieldId": "66619f3fd9b8a46aac14ee2b",
+     "fieldLabel": "Functiecode",
+     "valueId": "IO0009",
+     "valueLabel": "IO0009"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "nl",
+     "valueLabel": "Netherlands"
+    },
+    {
+     "fieldId": "66619de634f8222fb94d68b6",
+     "fieldLabel": "Sub Expertises",
+     "valueId": "fb61e8e5-9af0-44c8-95b9-436149e8db7b",
+     "valueLabel": "Stages"
+    },
+    {
+     "fieldId": "6661c2d7de9e996ca4163f14",
+     "fieldLabel": "Highlight 1",
+     "valueId": "a29b829c-e529-4428-be6a-fe5cf35e5ac0",
+     "valueLabel": "Word onderdeel van het JongKPN netwerk"
+    },
+    {
+     "fieldId": "6661c2eeb6d14140958f3fd2",
+     "fieldLabel": "Highlight 2",
+     "valueId": "7dfc6159-f7dd-456f-9825-f81df1c7a3d2",
+     "valueLabel": "Stagevergoeding van € 600,- per maand"
+    },
+    {
+     "fieldId": "66754b3b691301093330442b",
+     "fieldLabel": "Uren",
+     "valueId": "13ed1988-8907-4d06-8198-4777365013b1",
+     "valueLabel": "32"
+    },
+    {
+     "fieldId": "69089b2ffcd39c45a8b54f54",
+     "fieldLabel": "Type Baan ",
+     "valueId": "23cb3b26-5e94-43b1-99e3-12a818cf99dd",
+     "valueLabel": "Stage"
+    },
+    {
+     "fieldId": "6b0463fd29dfa9098d8b21a0",
+     "fieldLabel": "Primary Domain",
+     "valueId": "4093ce1b-2d73-4615-96d4-9c58b256f068",
+     "valueLabel": "Marketing, Proposition & E-commerce"
+    },
+    {
+     "fieldId": "6661c2b3bd89913f8032c008",
+     "fieldLabel": "Seniority",
+     "valueId": "35e5eb9b-22b6-4ee2-9a90-d1a9a6c3ac33",
+     "valueLabel": "Internship"
+    },
+    {
+     "fieldId": "66619f7d6bc3ed7b9d9d02f3",
+     "fieldLabel": "Schaal",
+     "valueId": "6f4c2f2f-a902-4fb0-b1e6-61cd797c0b65",
+     "valueLabel": "Stage vacature"
+    },
+    {
+     "fieldId": "6661a4a9deeff8689cab9093",
+     "fieldLabel": "Worklocation",
+     "valueId": "31044",
+     "valueLabel": "31044 - Amsterdam-Fraijlemaborg 14"
+    },
+    {
+     "fieldId": "667a73bd42dd7304f48d0f74",
+     "fieldLabel": "e-mailadres hiringmanager",
+     "valueLabel": "tara.vanklooster@kpn.com"
+    },
+    {
+     "fieldId": "666ae60633514c6915682c92",
+     "fieldLabel": "Introtekst voor website",
+     "valueLabel": "Ons Simyo brand team zoekt een enthousiaste stagiair(e) om het merk te versterken. Werk mee aan merkpositionering en strategie, creëer social media content, beheer de contentkalender en voer campagnes uit. Maak impact en boost je carrière bij Simyo!"
+    }
+   ],
+   "visibility": "PUBLIC",
+   "ref": "https://api.smartrecruiters.com/v1/companies/KPN/postings/744000165263585",
+   "language": {
+    "code": "nl",
+    "label": "Dutch",
+    "labelNative": "Nederlands"
+   }
+  },
+  {
+   "id": "744000165189435",
+   "name": "International IOT Sales Executive",
+   "uuid": "01956beb-da3b-4433-ad65-5dd7c7ac76ba",
+   "jobAdId": "45e85745-8f2d-45f9-8ff6-f719c7d696dc",
+   "defaultJobAd": true,
+   "refNumber": "REF2190E",
+   "company": {
+    "identifier": "KPN",
+    "name": "KPN"
+   },
+   "releasedDate": "2026-12-04T09:02:45.494Z",
+   "location": {
+    "city": "Rotterdam",
+    "region": "ZH",
+    "country": "nl",
+    "address": "Wilhelminakade",
+    "remote": false,
+    "hybrid": true,
+    "latitude": "51.906343",
+    "longitude": "4.4882342",
+    "fullLocation": "Rotterdam, ZH, Netherlands"
+   },
+   "industry": {
+    "id": "it_and_services",
+    "label": "Information Technology And Services"
+   },
+   "department": {},
+   "function": {
+    "id": "sales",
+    "label": "Sales"
+   },
+   "typeOfEmployment": {
+    "id": "permanent",
+    "label": "Full-time"
+   },
+   "experienceLevel": {
+    "id": "mid_senior_level",
+    "label": "Mid-Senior Level"
+   },
+   "customField": [
+    {
+     "fieldId": "6661c34c9a7151081152c440",
+     "fieldLabel": "Department.",
+     "valueId": "15521",
+     "valueLabel": "15521 NWB IOT Sales"
+    },
+    {
+     "fieldId": "66619cabbde27112d729303a",
+     "fieldLabel": "Expertises",
+     "valueId": "50c6a95c-15c2-4474-b41b-9ecdfe8a76cd",
+     "valueLabel": "Commercieel & Service"
+    },
+    {
+     "fieldId": "6660602dcd4eae6c430c486d",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "KPN"
+    },
+    {
+     "fieldId": "66619f3fd9b8a46aac14ee2b",
+     "fieldLabel": "Functiecode",
+     "valueId": "PSI13A",
+     "valueLabel": "PSI13A"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "nl",
+     "valueLabel": "Netherlands"
+    },
+    {
+     "fieldId": "66619de634f8222fb94d68b6",
+     "fieldLabel": "Sub Expertises",
+     "valueId": "0dfb653a-6160-4030-9db8-e27cf8e3bad2",
+     "valueLabel": "Sales & Accountmanagement"
+    },
+    {
+     "fieldId": "6661c2d7de9e996ca4163f14",
+     "fieldLabel": "Highlight 1",
+     "valueId": "211b1ec3-548d-4123-bf4e-a32286264231",
+     "valueLabel": "Een vaste 13e maand en 8% vakantiegeld"
+    },
+    {
+     "fieldId": "6661c2eeb6d14140958f3fd2",
+     "fieldLabel": "Highlight 2",
+     "valueId": "454de0cc-85bf-4ac8-89e3-a55fd771764d",
+     "valueLabel": "Aantrekkelijke bonusregeling"
+    },
+    {
+     "fieldId": "66754b3b691301093330442b",
+     "fieldLabel": "Uren",
+     "valueId": "18931c09-2b40-4282-b80e-fefc51f6dbc7",
+     "valueLabel": "40"
+    },
+    {
+     "fieldId": "69089b2ffcd39c45a8b54f54",
+     "fieldLabel": "Type Baan ",
+     "valueId": "e0fa0715-9bf2-4869-b0ae-25599c2dca28",
+     "valueLabel": "Vast"
+    },
+    {
+     "fieldId": "6b0463fd29dfa9098d8b21a0",
+     "fieldLabel": "Primary Domain",
+     "valueId": "dffa7032-f09d-4b02-b214-e655439e5208",
+     "valueLabel": "Commercial Account & Client Growth"
+    },
+    {
+     "fieldId": "6661c2b3bd89913f8032c008",
+     "fieldLabel": "Seniority",
+     "valueId": "74195c51-328f-4ae1-abe0-ffd18d4a7e4d",
+     "valueLabel": "Senior"
+    },
+    {
+     "fieldId": "66619f7d6bc3ed7b9d9d02f3",
+     "fieldLabel": "Schaal",
+     "valueId": "4939e615-26af-4d3e-bafd-fab5f91d9049",
+     "valueLabel": "13"
+    },
+    {
+     "fieldId": "6661a4a9deeff8689cab9093",
+     "fieldLabel": "Worklocation",
+     "valueId": "37633",
+     "valueLabel": "37633 - Rotterdam Wilhelminakade 123"
+    },
+    {
+     "fieldId": "6661c307aaadb440a2d238a6",
+     "fieldLabel": "Salaris voor op externe website",
+     "valueId": "cf41d05f-430d-41e5-96a1-3657626d1ec2",
+     "valueLabel": "Een bruto maandsalaris tussen € 6.911,- en € 10.917,- afhankelijk van inschaling & werkervaring"
+    },
+    {
+     "fieldId": "66aa2ca634694c3e4de35203",
+     "fieldLabel": "ENG introtekst voor website",
+     "valueLabel": "Make a global impact as an International Sales Executive IoT. Build new international customer relationships, open doors at leading organizations, and help businesses successfully deploy their connected products worldwide. Within an ambitious growth-focused organization, you will have the opportunity to develop new markets, lead complex sales cycles, and make a direct contribution to the international growth of KPN IoT."
+    },
+    {
+     "fieldId": "667a73bd42dd7304f48d0f74",
+     "fieldLabel": "e-mailadres hiringmanager",
+     "valueLabel": "maurice.janssenduijghuijsen@kpn.com"
+    },
+    {
+     "fieldId": "666ae60633514c6915682c92",
+     "fieldLabel": "Introtekst voor website",
+     "valueLabel": "Maak wereldwijd impact als International Sales Executive IoT. Bouw nieuwe internationale klantrelaties op, open deuren bij toonaangevende organisaties en help bedrijven hun connected producten succesvol wereldwijd uit te rollen.  Binnen een ambitieuze organisatie die volop inzet op groei, krijg je de kans om nieuwe markten te ontwikkelen, complexe verkooptrajecten te begeleiden en een directe bijdrage te leveren aan de internationale groei van KPN IoT."
+    }
+   ],
+   "visibility": "PUBLIC",
+   "ref": "https://api.smartrecruiters.com/v1/companies/KPN/postings/744000165189435",
+   "language": {
+    "code": "en",
+    "label": "English",
+    "labelNative": "English (US)"
+   }
+  }
+ ]
+}

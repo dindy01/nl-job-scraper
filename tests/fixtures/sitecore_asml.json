@@ -1,0 +1,106 @@
+{
+ "rfk_id": "asml_job_search",
+ "type": "content_grid",
+ "used_in": "common_across_pages",
+ "entity": "content",
+ "content": [
+  {
+   "id": "J-00339988",
+   "job_city": "Veldhoven",
+   "job_city_state": "Veldhoven",
+   "job_country": "Netherlands",
+   "job_date_posted": "2026-12-04T00:00:00",
+   "job_degrees": [
+    "Master"
+   ],
+   "job_educational_backgrounds": [
+    "Other non-technical backgrounds"
+   ],
+   "job_experience_levels": [
+    "10-15 years"
+   ],
+   "job_id": "J-00339988",
+   "job_location": "Veldhoven, Netherlands",
+   "job_state": "NB",
+   "job_teams": [
+    "Finance"
+   ],
+   "job_technical_fields": null,
+   "job_type": "Fix",
+   "name": "Manager technical accounting & external reporting",
+   "source_id": "985168",
+   "type": "job_detail_page",
+   "url": "https://www.asml.com/en/careers/find-your-job/manager-technical-accounting-external-reporting-j00339988"
+  },
+  {
+   "id": "J-00355078",
+   "job_city": "Veldhoven",
+   "job_city_state": "Veldhoven",
+   "job_country": "Netherlands",
+   "job_date_posted": "2026-12-04T00:00:00",
+   "job_degrees": [
+    "High school",
+    "Vocational",
+    "Bachelor"
+   ],
+   "job_educational_backgrounds": [
+    "Other non-technical backgrounds"
+   ],
+   "job_experience_levels": [
+    "0-1 year"
+   ],
+   "job_id": "J-00355078",
+   "job_location": "Veldhoven, Netherlands",
+   "job_state": "NB",
+   "job_teams": [
+    "Interns and Trainees"
+   ],
+   "job_technical_fields": null,
+   "job_type": "Internship",
+   "name": "Communications | Marketing internship: Society & Community Engagement",
+   "source_id": "985168",
+   "type": "job_detail_page",
+   "url": "https://www.asml.com/en/careers/find-your-job/communications--marketing-internship-society-community-engagement-j00355078"
+  },
+  {
+   "id": "J-00354417",
+   "job_city": "Veldhoven",
+   "job_city_state": "Veldhoven",
+   "job_country": "Netherlands",
+   "job_date_posted": "2026-12-04T00:00:00",
+   "job_degrees": [
+    "Master"
+   ],
+   "job_educational_backgrounds": [
+    "Computer Science",
+    "Other technical backgrounds"
+   ],
+   "job_experience_levels": [
+    "10-15 years",
+    "16+ years"
+   ],
+   "job_id": "J-00354417",
+   "job_location": "Veldhoven, Netherlands",
+   "job_state": "NB",
+   "job_teams": [
+    "IT"
+   ],
+   "job_technical_fields": null,
+   "job_type": "Fix",
+   "name": "Manager Customer Connectivity",
+   "source_id": "985168",
+   "type": "job_detail_page",
+   "url": "https://www.asml.com/en/careers/find-your-job/manager-customer-connectivity-j00354417"
+  }
+ ],
+ "total_item": 3,
+ "limit": 3,
+ "offset": 0,
+ "errors": [
+  {
+   "message": "page not found for uri",
+   "type": "uri_not_found",
+   "severity": "high"
+  }
+ ]
+}

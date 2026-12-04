@@ -1,0 +1,9 @@
+# private: the manual job log has personal details - only data/seed_seen.json (urls/titles/ids) is published
+job-log.md
+*.local.md
+
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.claude/

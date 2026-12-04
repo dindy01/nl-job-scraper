@@ -1,0 +1,37 @@
+{
+ "vacancies": [
+  {
+   "id": 9161,
+   "title": "Systems engineer",
+   "slug": "systems-engineer",
+   "city": "Swalmen",
+   "country": "Nederland",
+   "created": "2026-10-22T14:15:28+02:00"
+  },
+  {
+   "id": 9138,
+   "title": "Assembly Technician",
+   "slug": "assembly-technician",
+   "city": "Almelo",
+   "country": "Nederland",
+   "created": "2026-10-15T11:51:20+02:00"
+  },
+  {
+   "id": 9137,
+   "title": "Cleanroom Technician",
+   "slug": "cleanroom-technician-1",
+   "city": "Almelo",
+   "country": "Nederland",
+   "created": "2026-10-15T11:51:12+02:00"
+  }
+ ],
+ "meta": {
+  "num_total_hits": 6,
+  "pageNumber": 1,
+  "maxPerPage": 8,
+  "totalPageCount": 1,
+  "maxPaginationItems": 1,
+  "seo_snippets": [],
+  "tealium": []
+ }
+}

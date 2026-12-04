@@ -1,0 +1,33 @@
+{
+ "total": 3,
+ "jobPostings": [
+  {
+   "title": "Facilities Contract & Technical Services Manager",
+   "externalPath": "/job/Nijmegen/FM-FM-Demand-Manager-non-industrial_R-10064260",
+   "locationsText": "Nijmegen",
+   "postedOn": "Posted Today",
+   "bulletFields": [
+    "R-10064260"
+   ]
+  },
+  {
+   "title": "Senior Physical Design Engineer",
+   "externalPath": "/job/Leuven/Senior-Physical-Design-Engineer_R-10067523-1",
+   "locationsText": "2 Locations",
+   "postedOn": "Posted 2 Days Ago",
+   "bulletFields": [
+    "R-10067523"
+   ]
+  },
+  {
+   "title": "Package Design Engineer",
+   "externalPath": "/job/Nijmegen/Package-Design-Electrical-Engineer_R-10067507",
+   "locationsText": "2 Locations",
+   "postedOn": "Posted 3 Days Ago",
+   "bulletFields": [
+    "R-10067507"
+   ]
+  }
+ ],
+ "userAuthenticated": false
+}

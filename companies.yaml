@@ -1,0 +1,259 @@
+# Employers the scraper checks. One entry per company.
+#
+# Common keys
+#   name      display name (also part of the job id: "<type>:<name>:<job id>")
+#   type      greenhouse | lever | ashby | recruitee | smartrecruiters | workday |
+#             jibe | sitecore | getnoticed | sitemap | html
+#   slug      board name on the ATS (where the type uses one)
+#   nl_only   true when the source is already limited to the Netherlands (country facet,
+#             NL-only site), so the location prefilter is skipped
+#   manual    true = not scraped; `reason` says why
+#   verified  date the endpoint was last checked by hand against the live site
+#
+# See README.md "Adding a company" for the per-type keys.
+
+companies:
+  # ---------- Eindhoven / Brainport ----------
+  - name: ASML
+    type: sitecore            # public Sitecore Search behind asml.com/en/careers/find-your-job
+    token_url: https://www.asml.com/api/search-token
+    search_url: https://discover-euc1.sitecorecloud.io/discover/v2/126200477
+    widget: asml_job_search
+    page_uri: https://www.asml.com/en/careers/find-your-job
+    country: Netherlands
+    nl_only: true
+    verified: 2026-12-04
+
+  - name: NXP
+    type: workday             # nxp.myworkdayjobs.com (NOT the wd3 host, that one 422s)
+    host: nxp.myworkdayjobs.com
+    tenant: nxp
+    site: careers
+    facets: {Location_Country: ["9696868b09c64d52a62ee13b052383cc"]}   # Netherlands
+    location_hint: Netherlands
+    nl_only: true
+    verified: 2026-12-04
+
+  - name: Philips
+    type: workday
+    host: philips.wd3.myworkdayjobs.com
+    tenant: philips
+    site: jobs-and-careers
+    facets: {locationHierarchy1: ["6e1b2a934716103c2add8d0d702f00ba"]}  # Netherlands
+    location_hint: Netherlands
+    nl_only: true
+    verified: 2026-12-04
+
+  - name: Signify
+    type: workday             # careers.signify.com (Phenom) is a front for this tenant
+    host: lighting.wd3.myworkdayjobs.com
+    tenant: lighting
+    site: jobs-and-careers
+    facets: {locationHierarchy1: ["6e1b2a934716103c2add8d0d702f00ba"]}  # Netherlands
+    location_hint: Netherlands
+    nl_only: true
+    verified: 2026-12-04
+
+  - name: Prodrive Technologies
+    type: html
+    parser: prodrive
+    list_url: https://careers.prodrive-technologies.com/vacancies?page={page}
+    max_pages: 15
+    verified: 2026-12-04
+
+  - name: VDL
+    type: getnoticed          # werkenbijvdl.nl; the /en/ side lists only English posts
+    base_url: https://www.werkenbijvdl.nl/en
+    detail_path: vacancies
+    verified: 2026-12-04
+
+  - name: Sioux Technologies
+    type: html                # OTYS site; search state lives in a server session
+    parser: sioux
+    start_url: https://vacancy.sioux.eu/index.php/page/advsearchvacs/bb/1/command/startupresults/cms_categorie/22492
+    list_url: https://vacancy.sioux.eu/index.php/page/advsearchvacs/bb/1?command=setpage&pageno={page}
+    max_pages: 12
+    verified: 2026-12-04
+
+  - name: DAF Trucks
+    type: html
+    parser: daf
+    list_url: https://www.daf.com/en/working-at-daf/vacancies?Page={page}
+    max_pages: 10
+    verified: 2026-12-04
+
+  - name: Itility
+    type: recruitee
+    base_url: https://careers.itility.nl
+    verified: 2026-12-04
+
+  - name: PACCAR
+    manual: true
+    reason: >-
+      PACCAR's own Workday tenant could not be found (paccar.wd1/wd5 return 422). DAF (PACCAR's
+      Dutch subsidiary) is scraped above; PACCAR Electronics Eindhoven roles appear only via
+      Randstad, which is a recruiter site - check those by hand / via email alerts.
+
+  # ---------- Rest of NL ----------
+  - name: TomTom
+    type: lever
+    region: eu
+    slug: tomtom
+    verified: 2026-12-04
+
+  - name: Booking.com
+    type: jibe                # jobs.booking.com search page -> /api/jobs
+    base_url: https://jobs.booking.com
+    location: Netherlands
+    verified: 2026-12-04
+
+  - name: Adyen
+    type: greenhouse
+    slug: adyen
+    verified: 2026-12-04
+
+  - name: ING
+    type: html                # careers.ing.com (Radancy TalentBrew), Netherlands search
+    parser: ing
+    list_url: https://careers.ing.com/en/search-jobs/Netherlands/2783/2/2750405/52x25/5x75/50/2?p={page}
+    max_pages: 10
+    nl_only: true
+    verified: 2026-12-04
+
+  - name: Rabobank
+    type: workday
+    host: rabobank.wd3.myworkdayjobs.com
+    tenant: rabobank
+    site: jobs
+    facets: {Country: ["1ece61cb100301ee521400047941651f"]}   # The Netherlands
+    location_hint: Netherlands
+    nl_only: true
+    verified: 2026-12-04
+
+  - name: Databricks
+    type: greenhouse
+    slug: databricks
+    verified: 2026-12-04
+
+  - name: Thales
+    type: workday             # careers.thalesgroup.com (Phenom) fronts this tenant
+    host: thales.wd3.myworkdayjobs.com
+    tenant: thales
+    site: Careers
+    facets: {locationCountry: ["9696868b09c64d52a62ee13b052383cc"]}   # Netherlands
+    location_hint: Netherlands
+    nl_only: true
+    verified: 2026-12-04
+
+  - name: Prosus
+    type: ashby               # moved from Lever to Ashby in Nov 2026
+    slug: prosus
+    verified: 2026-12-04
+
+  - name: Optiver
+    type: sitemap             # Greenhouse board "optiver" is empty; their sitemap lists every job
+    sitemap_url: https://www.optiver.com/sitemap.xml
+    url_pattern: "/join-us/jobs/[a-z0-9-]+/(?P<city>[a-z-]+)/(?P<slug>[a-z0-9-]+)/?$"
+    verified: 2026-12-04
+
+  - name: MIcompany
+    type: recruitee
+    slug: micompany
+    verified: 2026-12-04
+
+  - name: KPN
+    type: smartrecruiters
+    slug: KPN
+    nl_only: true
+    verified: 2026-12-04
+
+  - name: Bosch
+    type: smartrecruiters
+    slug: BoschGroup
+    country: nl
+    nl_only: true
+    verified: 2026-12-04
+
+  - name: Allseas
+    type: html                # SAP SuccessFactors career site, public search page
+    parser: allseas
+    list_url: https://careers.allseas.com/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow={offset}
+    page_step: 25
+    max_pages: 12
+    verified: 2026-12-04
+
+  - name: Ridder
+    type: html
+    parser: ridder
+    list_url: https://ridder.com/about-us/careers
+    verified: 2026-12-04
+
+  # ---------- Extra boards from the job log (cheap to check) ----------
+  - name: IMC Trading
+    type: greenhouse
+    slug: imc
+    verified: 2026-12-04
+
+  - name: Mendix
+    type: lever
+    slug: mendix
+    verified: 2026-12-04
+
+  - name: Catawiki
+    type: greenhouse
+    slug: catawiki
+    verified: 2026-12-04
+
+  - name: Elastic
+    type: greenhouse
+    slug: elastic
+    verified: 2026-12-04
+
+  - name: Bloomreach
+    type: greenhouse
+    slug: bloomreach
+    verified: 2026-12-04
+
+  - name: bunq
+    type: recruitee
+    slug: bunq
+    verified: 2026-12-04
+
+  - name: DeepHealth
+    type: recruitee
+    slug: deephealth
+    verified: 2026-12-04
+
+  - name: Sqills
+    type: recruitee
+    slug: sqills
+    verified: 2026-12-04
+
+  - name: Vesper
+    type: recruitee
+    slug: vesper
+    verified: 2026-12-04
+
+  - name: Wolfpack
+    type: recruitee
+    slug: wolfpackit
+    verified: 2026-12-04
+
+  - name: Infomedics
+    type: recruitee
+    slug: infomedics
+    verified: 2026-12-04
+
+  - name: BIMcollab
+    type: recruitee
+    slug: bimcollab
+    verified: 2026-12-04
+
+  # ---------- Not scraped ----------
+  - name: LinkedIn
+    manual: true
+    reason: Not scraped on purpose (ToS). Covered by email job alerts.
+
+  - name: Indeed
+    manual: true
+    reason: Not scraped on purpose (ToS). Covered by email job alerts.

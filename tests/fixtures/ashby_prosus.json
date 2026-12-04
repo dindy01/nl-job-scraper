@@ -1,0 +1,77 @@
+{
+ "jobs": [
+  {
+   "id": "b1333a33-8bbe-44a8-b07f-fae1dd29552f",
+   "title": "Group Product Manager",
+   "department": "Tech",
+   "team": "Tech",
+   "employmentType": "FullTime",
+   "location": "Amsterdam",
+   "secondaryLocations": [],
+   "publishedAt": "2026-10-15T23:49:03.659+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Hybrid",
+   "address": {
+    "postalAddress": {
+     "postalCode": "1082 MS",
+     "addressRegion": "Noord-Holland",
+     "streetAddress": "Gustav Mahlerplein 5",
+     "addressCountry": "Netherlands",
+     "addressLocality": "Amsterdam"
+    }
+   },
+   "jobUrl": "https://jobs.ashbyhq.com/prosus/b1333a33-8bbe-44a8-b07f-fae1dd29552f",
+   "applyUrl": "https://jobs.ashbyhq.com/prosus/b1333a33-8bbe-44a8-b07f-fae1dd29552f/application"
+  },
+  {
+   "id": "62b6f958-713f-4313-b73c-3b8202d9bbc8",
+   "title": "Senior Machine Learning Engineer – LLMs",
+   "department": "AI Lab",
+   "team": "AI Lab",
+   "employmentType": "FullTime",
+   "location": "Amsterdam",
+   "secondaryLocations": [],
+   "publishedAt": "2026-09-15T14:26:25.198+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Hybrid",
+   "address": {
+    "postalAddress": {
+     "postalCode": "1082 MS",
+     "addressRegion": "Noord-Holland",
+     "streetAddress": "Gustav Mahlerplein 5",
+     "addressCountry": "Netherlands",
+     "addressLocality": "Amsterdam"
+    }
+   },
+   "jobUrl": "https://jobs.ashbyhq.com/prosus/62b6f958-713f-4313-b73c-3b8202d9bbc8",
+   "applyUrl": "https://jobs.ashbyhq.com/prosus/62b6f958-713f-4313-b73c-3b8202d9bbc8/application"
+  },
+  {
+   "id": "016c6c82-8f34-4f2d-94cd-6392b6cf2c43",
+   "title": "(MSc/PhD) AI Research Intern - LLMs, Causal Inference & Decision Making",
+   "department": "AI Lab",
+   "team": "AI Lab",
+   "employmentType": "Intern",
+   "location": "Amsterdam",
+   "secondaryLocations": [],
+   "publishedAt": "2026-09-15T14:25:10.108+00:00",
+   "isListed": true,
+   "isRemote": null,
+   "workplaceType": null,
+   "address": {
+    "postalAddress": {
+     "postalCode": "1082 MS",
+     "addressRegion": "Noord-Holland",
+     "streetAddress": "Gustav Mahlerplein 5",
+     "addressCountry": "Netherlands",
+     "addressLocality": "Amsterdam"
+    }
+   },
+   "jobUrl": "https://jobs.ashbyhq.com/prosus/016c6c82-8f34-4f2d-94cd-6392b6cf2c43",
+   "applyUrl": "https://jobs.ashbyhq.com/prosus/016c6c82-8f34-4f2d-94cd-6392b6cf2c43/application"
+  }
+ ],
+ "apiVersion": "1"
+}

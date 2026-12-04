@@ -1,0 +1,82 @@
+[
+ {
+  "categories": {
+   "department": "Product Engineering",
+   "location": "Madrid, Spain",
+   "team": "Navigation Intelligence",
+   "allLocations": [
+    "Madrid, Spain"
+   ]
+  },
+  "createdAt": 1790346785537,
+  "id": "c915eb8b-6cc3-4093-8294-bb3f9c79f3bf",
+  "salaryRange": {
+   "min": 42480,
+   "max": 83050,
+   "currency": "EUR",
+   "interval": "per-year-salary"
+  },
+  "salaryDescription": "<div>We are hiring for several seniority levels, from junior to senior engineer. The final offer will depend on experience, skills, and the level at which the candidate is hired.</div>",
+  "salaryDescriptionPlain": "We are hiring for several seniority levels, from junior to senior engineer. The final offer will depend on experience, skills, and the level at which the candidate is hired.\n",
+  "text": "AI Engineer",
+  "country": "ES",
+  "workplaceType": "hybrid",
+  "hostedUrl": "https://jobs.eu.lever.co/tomtom/c915eb8b-6cc3-4093-8294-bb3f9c79f3bf",
+  "applyUrl": "https://jobs.eu.lever.co/tomtom/c915eb8b-6cc3-4093-8294-bb3f9c79f3bf/apply"
+ },
+ {
+  "categories": {
+   "commitment": "Employee, Full Time",
+   "department": "CRO",
+   "location": "Amsterdam, The Netherlands",
+   "team": "Marketing",
+   "allLocations": [
+    "Amsterdam, The Netherlands"
+   ]
+  },
+  "createdAt": 1794924401848,
+  "id": "0075359c-e69d-472a-9748-09ce81f7ab06",
+  "text": "Brand Strategy & Corporate Narrative Manager | 6-Month Contract",
+  "country": "NL",
+  "workplaceType": "hybrid",
+  "hostedUrl": "https://jobs.eu.lever.co/tomtom/0075359c-e69d-472a-9748-09ce81f7ab06",
+  "applyUrl": "https://jobs.eu.lever.co/tomtom/0075359c-e69d-472a-9748-09ce81f7ab06/apply"
+ },
+ {
+  "categories": {
+   "commitment": "Employee, Full Time",
+   "department": "Maps",
+   "location": "Pune, India",
+   "team": "Maps General",
+   "allLocations": [
+    "Pune, India"
+   ]
+  },
+  "createdAt": 1793008805057,
+  "id": "cd651f82-36e8-4aba-8bca-29d1eeb1019c",
+  "text": "Business Analyst III",
+  "country": "IN",
+  "workplaceType": "hybrid",
+  "hostedUrl": "https://jobs.eu.lever.co/tomtom/cd651f82-36e8-4aba-8bca-29d1eeb1019c",
+  "applyUrl": "https://jobs.eu.lever.co/tomtom/cd651f82-36e8-4aba-8bca-29d1eeb1019c/apply"
+ },
+ {
+  "categories": {
+   "commitment": "Employee, Full Time",
+   "department": "Automotive",
+   "location": "Tokyo, Japan",
+   "team": "CRO Sales Automotive",
+   "allLocations": [
+    "Tokyo, Japan",
+    "Nagoya, Japan"
+   ]
+  },
+  "createdAt": 1760340796687,
+  "id": "677cc96e-6772-4b73-9140-08fbb7412bad",
+  "text": "Customer Solution Manager",
+  "country": "JP",
+  "workplaceType": "hybrid",
+  "hostedUrl": "https://jobs.eu.lever.co/tomtom/677cc96e-6772-4b73-9140-08fbb7412bad",
+  "applyUrl": "https://jobs.eu.lever.co/tomtom/677cc96e-6772-4b73-9140-08fbb7412bad/apply"
+ }
+]
