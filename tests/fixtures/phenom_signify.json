@@ -1,0 +1,51 @@
+{
+ "refineSearch": {
+  "totalHits": 3,
+  "data": {
+   "jobs": [
+    {
+     "jobId": "366988",
+     "reqId": "366988",
+     "title": "Treasury Intern – Cash Management & FX Migration to SAP S/4HANA",
+     "city": "Amsterdam",
+     "country": "Netherlands",
+     "location": "Amsterdam, North Holland, Netherlands",
+     "multi_location": [
+      "Amsterdam, North Holland, Netherlands"
+     ],
+     "postedDate": "2026-11-09T00:00:00.000+0000",
+     "dateCreated": "2026-11-09T14:02:02.542+0000",
+     "applyUrl": "https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Amsterdam/Treasury-Intern---Cash-Management---FX-Migration-to-SAP-S-4HANA_366988/apply"
+    },
+    {
+     "jobId": "366762",
+     "reqId": "366762",
+     "title": "Group Accounting and Reporting Internship",
+     "city": "Amsterdam",
+     "country": "Netherlands",
+     "location": "Amsterdam, North Holland, Netherlands",
+     "multi_location": [
+      "Amsterdam, North Holland, Netherlands"
+     ],
+     "postedDate": "2026-11-06T00:00:00.000+0000",
+     "dateCreated": "2026-11-06T14:01:57.877+0000",
+     "applyUrl": "https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Amsterdam/Group-Accounting-and-Reporting-Internship_366762/apply"
+    },
+    {
+     "jobId": "367074",
+     "reqId": "367074",
+     "title": "Global Employer Branding Intern",
+     "city": "Amsterdam",
+     "country": "Netherlands",
+     "location": "Amsterdam, North Holland, Netherlands",
+     "multi_location": [
+      "Amsterdam, North Holland, Netherlands"
+     ],
+     "postedDate": "2026-11-19T00:00:00.000+0000",
+     "dateCreated": "2026-11-19T15:01:11.934+0000",
+     "applyUrl": "https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Amsterdam/Global-Employer-Branding-Intern_367074/apply"
+    }
+   ]
+  }
+ }
+}

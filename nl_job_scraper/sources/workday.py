@@ -16,6 +16,19 @@ MAX_JOBS = 2000
 
 
 def fetch(company: dict, http) -> list[dict]:
+    """Workday first; if it fails and the company has a Phenom front end, use that."""
+    try:
+        return fetch_workday(company, http)
+    except Exception as exc:
+        if not company.get("phenom"):
+            raise
+        from . import phenom
+        jobs = phenom.fetch(company, http)
+        company["_via"] = f"via Phenom fallback (Workday failed: {type(exc).__name__}: {str(exc)[:80]})"
+        return jobs
+
+
+def fetch_workday(company: dict, http) -> list[dict]:
     host, tenant, site = company["host"], company["tenant"], company["site"]
     url = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
     jobs, offset, total = [], 0, None

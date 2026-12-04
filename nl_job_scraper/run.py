@@ -76,7 +76,9 @@ def run(data_dir: Path, companies_file: Path, only: list[str] | None = None,
             fetched_total += len(jobs)
             kept_jobs += kept
             health[name] = health_entry(name, company, len(jobs), len(kept), old_companies.get(name), None, now)
-            print(f"[ok]    {name:<28} {len(jobs):>4} fetched, {len(kept):>3} kept", flush=True)
+            if company.get("_via") and health[name]["status"] == "ok":
+                health[name]["message"] = company["_via"]
+            print(f"[ok]    {name:<28} {len(jobs):>4} fetched, {len(kept):>3} kept {company.get('_via', '')}", flush=True)
         except Exception as exc:  # one broken company must never stop the run
             msg = f"{type(exc).__name__}: {exc}"[:300]
             health[name] = health_entry(name, company, None, None, old_companies.get(name), msg, now)

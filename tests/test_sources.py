@@ -195,3 +195,41 @@ def test_html_fetch_pages_until_nothing_new():
     jobs = html.fetch(company, http)
     assert len(http.calls) == 2      # page 2 added nothing new -> stop
     assert len(jobs) == 3
+
+
+PHENOM_COMPANY = {"name": "Signify", "host": "lighting.wd3.myworkdayjobs.com", "tenant": "lighting",
+                  "site": "jobs-and-careers", "location_hint": "Netherlands",
+                  "phenom": {"base_url": "https://www.careers.signify.com", "page_id": "page7",
+                             "country": "Netherlands"}}
+
+
+def test_phenom_parse_keeps_workday_ids_and_urls():
+    from nl_job_scraper.sources import phenom
+    data = fixture_json("phenom_signify.json")
+    http = FakeHttp({"careers.signify.com/widgets": data})
+    jobs = phenom.fetch(dict(PHENOM_COMPANY), http)
+    check(jobs, "workday", "Signify", 3)
+    body = http.calls[0][2]["json"]
+    assert body["selected_fields"] == {"country": ["Netherlands"]} and body["pageId"] == "page7"
+    assert all(j["url"].startswith("https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/") for j in jobs)
+    assert not any(j["url"].endswith("/apply") for j in jobs)
+    assert all("Netherlands" in j["location"] for j in jobs)
+
+
+def test_workday_falls_back_to_phenom_on_429():
+    import requests
+    err = requests.HTTPError("429 Client Error: Too Many Requests")
+    http = FakeHttp({"/wday/cxs/": err, "careers.signify.com/widgets": fixture_json("phenom_signify.json")})
+    company = dict(PHENOM_COMPANY)
+    jobs = workday.fetch(company, http)
+    assert len(jobs) == 3 and jobs[0]["id"].startswith("workday:Signify:")
+    assert "Phenom fallback" in company["_via"] and "429" in company["_via"]
+
+
+def test_workday_without_fallback_raises():
+    import pytest
+    import requests
+    http = FakeHttp({"/wday/cxs/": requests.HTTPError("429")})
+    company = {k: v for k, v in PHENOM_COMPANY.items() if k != "phenom"}
+    with pytest.raises(requests.HTTPError):
+        workday.fetch(company, http)

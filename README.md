@@ -28,6 +28,7 @@ companies.yaml ──► one source module per ATS ──► prefilter ──►
    | `recruitee` | MIcompany, Itility, bunq, DeepHealth, Sqills, Vesper, Wolfpack, Infomedics, BIMcollab | `<slug>.recruitee.com/api/offers/` |
    | `smartrecruiters` | KPN, Bosch | `api.smartrecruiters.com/v1/companies/<slug>/postings` |
    | `workday` | NXP, Philips, Signify, Thales, Rabobank | `POST <host>/wday/cxs/<tenant>/<site>/jobs`, Netherlands facet, paginated by 20 |
+   | `phenom` (fallback) | Philips, Signify, Thales | `POST <careers site>/widgets` (refineSearch, country = Netherlands) – used only when Workday fails |
    | `jibe` | Booking.com | `jobs.booking.com/api/jobs?location=Netherlands` |
    | `sitecore` | ASML | anonymous token from `asml.com/api/search-token` → Sitecore Search, country = Netherlands |
    | `getnoticed` | VDL | `werkenbijvdl.nl/en/api/vacancy/` (English posts only) |
@@ -43,6 +44,14 @@ companies.yaml ──► one source module per ATS ──► prefilter ──►
    `data/seed_seen.json` silences jobs that were already handled by hand (matched by URL,
    company + title, or a requisition id), so the old backlog isn't reported again.
 4. **Health and stats** – `data/health.json` and one new row in `data/stats.csv` (see below).
+
+**Workday and GitHub runners.** Workday's `wd3` cluster sometimes answers GitHub's runner IPs
+with HTTP 429. The scraper then waits (Retry-After, or 20 s / 40 s) and, for companies with a
+`phenom:` block, switches to the company's Phenom careers site, which serves the same
+Workday jobs with the same requisition ids and URLs. `health.json` then shows `ok` with the
+message `via Phenom fallback (...)`. Phenom lags Workday by a few days for brand-new postings.
+Rabobank has no usable front end (rabobank.jobs refuses scripts), so it shows `error` on
+days when Workday refuses the runner.
 
 Politeness: one request per page, a 1 s pause before every request, a clear User-Agent,
 30 s timeouts and 2 retries. A full run is ~70 requests and takes about 2 minutes.

@@ -42,6 +42,7 @@ companies:
     facets: {locationHierarchy1: ["6e1b2a934716103c2add8d0d702f00ba"]}  # Netherlands
     location_hint: Netherlands
     nl_only: true
+    phenom: {base_url: "https://www.careers.philips.com", page_id: page31, country: Netherlands}   # fallback if Workday 429s
     verified: 2026-12-04
 
   - name: Signify
@@ -52,6 +53,7 @@ companies:
     facets: {locationHierarchy1: ["6e1b2a934716103c2add8d0d702f00ba"]}  # Netherlands
     location_hint: Netherlands
     nl_only: true
+    phenom: {base_url: "https://www.careers.signify.com", page_id: page7, country: Netherlands}
     verified: 2026-12-04
 
   - name: Prodrive Technologies
@@ -143,6 +145,7 @@ companies:
     facets: {locationCountry: ["9696868b09c64d52a62ee13b052383cc"]}   # Netherlands
     location_hint: Netherlands
     nl_only: true
+    phenom: {base_url: "https://careers.thalesgroup.com", page_id: page18, country: Netherlands}
     verified: 2026-12-04
 
   - name: Prosus
