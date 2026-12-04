@@ -1,0 +1,375 @@
+{
+ "generated": "2026-12-04T17:48:28+00:00",
+ "summary": {
+  "generated": "2026-12-04T17:48:28+00:00",
+  "companies_ok": 32,
+  "companies_failed": 3,
+  "jobs_fetched": 2765,
+  "jobs_kept": 644,
+  "new_jobs": 612,
+  "silenced_by_seed": 32,
+  "requests": 74
+ },
+ "alerts": [
+  "Signify",
+  "Thales",
+  "VDL"
+ ],
+ "companies": {
+  "ASML": {
+   "type": "sitecore",
+   "count": 103,
+   "kept_nl_non_senior": 71,
+   "previous_count": null,
+   "checked": "2026-12-04T17:48:28+00:00",
+   "status": "ok",
+   "message": "",
+   "last_ok": "2026-12-04T17:48:28+00:00"
+  },
+  "Adyen": {
+   "type": "greenhouse",
+   "count": 248,
+   "kept_nl_non_senior": 13,
+   "previous_count": null,
+   "checked": "2026-12-04T17:48:28+00:00",
+   "status": "ok",
+   "message": "",
+   "last_ok": "2026-12-04T17:48:28+00:00"
+  },
+  "Allseas": {
+   "type": "html",
+   "count": 57,
+   "kept_nl_non_senior": 43,
+   "previous_count": null,
+   "checked": "2026-12-04T17:48:28+00:00",
+   "status": "ok",
+   "message": "",
+   "last_ok": "2026-12-04T17:48:28+00:00"
+  },
+  "BIMcollab": {
+   "type": "recruitee",
+   "count": 6,
+   "kept_nl_non_senior": 3,
+   "previous_count": null,
+   "checked": "2026-12-04T17:48:28+00:00",
+   "status": "ok",
+   "message": "",
+   "last_ok": "2026-12-04T17:48:28+00:00"
+  },
+  "Bloomreach": {
+   "type": "greenhouse",
+   "count": 55,
+   "kept_nl_non_senior": 0,
+   "previous_count": null,
+   "checked": "2026-12-04T17:48:28+00:00",
+   "status": "ok",
+   "message": "",
+   "last_ok": "2026-12-04T17:48:28+00:00"
+  },
+  "Booking.com": {
+   "type": "jibe",
+   "count": 61,
+   "kept_nl_non_senior": 22,
+   "previous_count": null,
+   "checked": "2026-12-04T17:48:28+00:00",
+   "status": "ok",
+   "message": "",
+   "last_ok": "2026-12-04T17:48:28+00:00"
+  },
+  "Bosch": {
+   "type": "smartrecruiters",
+   "count": 27,
+   "kept_nl_non_senior": 24,
+   "previous_count": null,
+   "checked": "2026-12-04T17:48:28+00:00",
+   "status": "ok",
+   "message": "",
+   "last_ok": "2026-12-04T17:48:28+00:00"
+  },
+  "Catawiki": {
+   "type": "greenhouse",
+   "count": 28,
+   "kept_nl_non_senior": 11,
+   "previous_count": null,
+   "checked": "2026-12-04T17:48:28+00:00",
+   "status": "ok",
+   "message": "",
+   "last_ok": "2026-12-04T17:48:28+00:00"
+  },
+  "DAF Trucks": {
+   "type": "html",
+   "count": 58,
+   "kept_nl_non_senior": 45,
+   "previous_count": null,
+   "checked": "2026-12-04T17:48:28+00:00",
+   "status": "ok",
+   "message": "",
+   "last_ok": "2026-12-04T17:48:28+00:00"
+  },
+  "Databricks": {
+   "type": "greenhouse",
+   "count": 858,
+   "kept_nl_non_senior": 13,
+   "previous_count": null,
+   "checked": "2026-12-04T17:48:28+00:00",
+   "status": "ok",
+   "message": "",
+   "last_ok": "2026-12-04T17:48:28+00:00"
+  },
+  "DeepHealth": {
+   "type": "recruitee",
+   "count": 30,
+   "kept_nl_non_senior": 6,
+   "previous_count": null,
+   "checked": "2026-12-04T17:48:28+00:00",
+   "status": "ok",
+   "message": "",
+   "last_ok": "2026-12-04T17:48:28+00:00"
+  },
+  "Elastic": {
+   "type": "greenhouse",
+   "count": 362,
+   "kept_nl_non_senior": 2,
+   "previous_count": null,
+   "checked": "2026-12-04T17:48:28+00:00",
+   "status": "ok",
+   "message": "",
+   "last_ok": "2026-12-04T17:48:28+00:00"
+  },
+  "IMC Trading": {
+   "type": "greenhouse",
+   "count": 142,
+   "kept_nl_non_senior": 20,
+   "previous_count": null,
+   "checked": "2026-12-04T17:48:28+00:00",
+   "status": "ok",
+   "message": "",
+   "last_ok": "2026-12-04T17:48:28+00:00"
+  },
+  "ING": {
+   "type": "html",
+   "count": 53,
+   "kept_nl_non_senior": 30,
+   "previous_count": null,
+   "checked": "2026-12-04T17:48:28+00:00",
+   "status": "ok",
+   "message": "",
+   "last_ok": "2026-12-04T17:48:28+00:00"
+  },
+  "Infomedics": {
+   "type": "recruitee",
+   "count": 23,
+   "kept_nl_non_senior": 16,
+   "previous_count": null,
+   "checked": "2026-12-04T17:48:28+00:00",
+   "status": "ok",
+   "message": "",
+   "last_ok": "2026-12-04T17:48:28+00:00"
+  },
+  "Itility": {
+   "type": "recruitee",
+   "count": 25,
+   "kept_nl_non_senior": 18,
+   "previous_count": null,
+   "checked": "2026-12-04T17:48:28+00:00",
+   "status": "ok",
+   "message": "",
+   "last_ok": "2026-12-04T17:48:28+00:00"
+  },
+  "KPN": {
+   "type": "smartrecruiters",
+   "count": 50,
+   "kept_nl_non_senior": 45,
+   "previous_count": null,
+   "checked": "2026-12-04T17:48:28+00:00",
+   "status": "ok",
+   "message": "",
+   "last_ok": "2026-12-04T17:48:28+00:00"
+  },
+  "MIcompany": {
+   "type": "recruitee",
+   "count": 12,
+   "kept_nl_non_senior": 7,
+   "previous_count": null,
+   "checked": "2026-12-04T17:48:28+00:00",
+   "status": "ok",
+   "message": "",
+   "last_ok": "2026-12-04T17:48:28+00:00"
+  },
+  "Mendix": {
+   "type": "lever",
+   "count": 38,
+   "kept_nl_non_senior": 7,
+   "previous_count": null,
+   "checked": "2026-12-04T17:48:28+00:00",
+   "status": "ok",
+   "message": "",
+   "last_ok": "2026-12-04T17:48:28+00:00"
+  },
+  "NXP": {
+   "type": "workday",
+   "count": 46,
+   "kept_nl_non_senior": 28,
+   "previous_count": null,
+   "checked": "2026-12-04T17:48:28+00:00",
+   "status": "ok",
+   "message": "",
+   "last_ok": "2026-12-04T17:48:28+00:00"
+  },
+  "Optiver": {
+   "type": "sitemap",
+   "count": 147,
+   "kept_nl_non_senior": 27,
+   "previous_count": null,
+   "checked": "2026-12-04T17:48:28+00:00",
+   "status": "ok",
+   "message": "",
+   "last_ok": "2026-12-04T17:48:28+00:00"
+  },
+  "Philips": {
+   "type": "workday",
+   "count": 49,
+   "kept_nl_non_senior": 33,
+   "previous_count": null,
+   "checked": "2026-12-04T17:48:28+00:00",
+   "status": "ok",
+   "message": "",
+   "last_ok": "2026-12-04T17:48:28+00:00"
+  },
+  "Prodrive Technologies": {
+   "type": "html",
+   "count": 78,
+   "kept_nl_non_senior": 51,
+   "previous_count": null,
+   "checked": "2026-12-04T17:48:28+00:00",
+   "status": "ok",
+   "message": "",
+   "last_ok": "2026-12-04T17:48:28+00:00"
+  },
+  "Prosus": {
+   "type": "ashby",
+   "count": 18,
+   "kept_nl_non_senior": 5,
+   "previous_count": null,
+   "checked": "2026-12-04T17:48:28+00:00",
+   "status": "ok",
+   "message": "",
+   "last_ok": "2026-12-04T17:48:28+00:00"
+  },
+  "Rabobank": {
+   "type": "workday",
+   "count": 49,
+   "kept_nl_non_senior": 39,
+   "previous_count": null,
+   "checked": "2026-12-04T17:48:28+00:00",
+   "status": "ok",
+   "message": "",
+   "last_ok": "2026-12-04T17:48:28+00:00"
+  },
+  "Ridder": {
+   "type": "html",
+   "count": 15,
+   "kept_nl_non_senior": 10,
+   "previous_count": null,
+   "checked": "2026-12-04T17:48:28+00:00",
+   "status": "ok",
+   "message": "",
+   "last_ok": "2026-12-04T17:48:28+00:00"
+  },
+  "Signify": {
+   "type": "workday",
+   "count": null,
+   "kept_nl_non_senior": null,
+   "previous_count": null,
+   "checked": "2026-12-04T17:48:28+00:00",
+   "status": "error",
+   "message": "HTTPError: 429 Client Error: Too Many Requests for url: https://lighting.wd3.myworkdayjobs.com/wday/cxs/lighting/jobs-and-careers/jobs",
+   "last_ok": null
+  },
+  "Sioux Technologies": {
+   "type": "html",
+   "count": 68,
+   "kept_nl_non_senior": 37,
+   "previous_count": null,
+   "checked": "2026-12-04T17:48:28+00:00",
+   "status": "ok",
+   "message": "",
+   "last_ok": "2026-12-04T17:48:28+00:00"
+  },
+  "Sqills": {
+   "type": "recruitee",
+   "count": 9,
+   "kept_nl_non_senior": 4,
+   "previous_count": null,
+   "checked": "2026-12-04T17:48:28+00:00",
+   "status": "ok",
+   "message": "",
+   "last_ok": "2026-12-04T17:48:28+00:00"
+  },
+  "Thales": {
+   "type": "workday",
+   "count": null,
+   "kept_nl_non_senior": null,
+   "previous_count": null,
+   "checked": "2026-12-04T17:48:28+00:00",
+   "status": "error",
+   "message": "HTTPError: 429 Client Error: Too Many Requests for url: https://thales.wd3.myworkdayjobs.com/wday/cxs/thales/Careers/jobs",
+   "last_ok": null
+  },
+  "TomTom": {
+   "type": "lever",
+   "count": 20,
+   "kept_nl_non_senior": 3,
+   "previous_count": null,
+   "checked": "2026-12-04T17:48:28+00:00",
+   "status": "ok",
+   "message": "",
+   "last_ok": "2026-12-04T17:48:28+00:00"
+  },
+  "VDL": {
+   "type": "getnoticed",
+   "count": null,
+   "kept_nl_non_senior": null,
+   "previous_count": null,
+   "checked": "2026-12-04T17:48:28+00:00",
+   "status": "error",
+   "message": "HTTPError: 404 Client Error: Not Found for url: https://www.werkenbijvdl.nl/en/api/vacancy/",
+   "last_ok": null
+  },
+  "Vesper": {
+   "type": "recruitee",
+   "count": 9,
+   "kept_nl_non_senior": 5,
+   "previous_count": null,
+   "checked": "2026-12-04T17:48:28+00:00",
+   "status": "ok",
+   "message": "",
+   "last_ok": "2026-12-04T17:48:28+00:00"
+  },
+  "Wolfpack": {
+   "type": "recruitee",
+   "count": 5,
+   "kept_nl_non_senior": 2,
+   "previous_count": null,
+   "checked": "2026-12-04T17:48:28+00:00",
+   "status": "ok",
+   "message": "",
+   "last_ok": "2026-12-04T17:48:28+00:00"
+  },
+  "bunq": {
+   "type": "recruitee",
+   "count": 16,
+   "kept_nl_non_senior": 4,
+   "previous_count": null,
+   "checked": "2026-12-04T17:48:28+00:00",
+   "status": "ok",
+   "message": "",
+   "last_ok": "2026-12-04T17:48:28+00:00"
+  }
+ },
+ "manual": {
+  "PACCAR": "PACCAR's own Workday tenant could not be found (paccar.wd1/wd5 return 422). DAF (PACCAR's Dutch subsidiary) is scraped above; PACCAR Electronics Eindhoven roles appear only via Randstad, which is a recruiter site - check those by hand / via email alerts.",
+  "LinkedIn": "Not scraped on purpose (ToS). Covered by email job alerts.",
+  "Indeed": "Not scraped on purpose (ToS). Covered by email job alerts."
+ }
+}
