@@ -1,200 +1,191 @@
 [
  {
-  "id": "greenhouse:Adyen:6720006",
+  "id": "greenhouse:Adyen:8232621",
   "company": "Adyen",
-  "title": "Data Engineer",
-  "url": "https://job-boards.greenhouse.io/adyen/jobs/6720006",
+  "title": "Internal Control Specialist, Technology Risk",
+  "url": "https://job-boards.greenhouse.io/adyen/jobs/8232621",
   "location": "Amsterdam",
-  "posted": "2025-06-27",
+  "posted": "2026-10-02",
   "source": "greenhouse"
  },
  {
-  "id": "html:Allseas:1458371774",
+  "id": "html:Allseas:1458384174",
   "company": "Allseas",
-  "title": "Online Surveyor",
-  "url": "https://careers.allseas.com/job/Nieuw-Vennep-Online-Surveyor-ZH/1458371774/",
-  "location": "Nieuw-Vennep, Netherlands",
+  "title": "Service Engineer Rigging",
+  "url": "https://careers.allseas.com/job/ROTTERDAM-Service-Engineer-Rigging-ZH-3089-JD/1458384174/",
+  "location": "Rotterdam, Netherlands",
   "posted": null,
   "source": "html"
  },
  {
-  "id": "sitecore:ASML:J-00357461",
+  "id": "html:Allseas:1165546855",
+  "company": "Allseas",
+  "title": "Supply Chain Co-ordinator",
+  "url": "https://careers.allseas.com/job/DELFT-Supply-Chain-Co-ordinator-ZH-2612-PA/1165546855/",
+  "location": "Delft, Netherlands",
+  "posted": null,
+  "source": "html"
+ },
+ {
+  "id": "html:Allseas:1458384474",
+  "company": "Allseas",
+  "title": "Work Planner",
+  "url": "https://careers.allseas.com/job/HEIJNINGEN-Work-Planner-ZH-4794-TB/1458384474/",
+  "location": "Heijningen, Netherlands",
+  "posted": null,
+  "source": "html"
+ },
+ {
+  "id": "sitecore:ASML:J-00356497",
   "company": "ASML",
-  "title": "HR Workday Technical Expert – Time tracking & Absence",
-  "url": "https://www.asml.com/en/careers/find-your-job/hr-workday-technical-expert--time-tracking-absence-j00357461",
+  "title": "Business Analytics | Operations Management internship: travel demand forecasting",
+  "url": "https://www.asml.com/en/careers/find-your-job/business-analytics--operations-management-internship-travel-demand-forecasting-j00356497",
   "location": "Veldhoven, Netherlands",
-  "posted": "2026-12-07",
+  "posted": "2026-12-08",
   "source": "sitecore"
  },
  {
-  "id": "sitecore:ASML:J-00356743",
+  "id": "sitecore:ASML:J-00356738",
   "company": "ASML",
-  "title": "Industrial Engineering | Supply Chain Management internship: Intelligent Decision Support for Reverse Supply Chain",
-  "url": "https://www.asml.com/en/careers/find-your-job/industrial-engineering--supply-chain-management-internship-intelligent-decision-support-for-reverse-supply-chain-j00356743",
-  "location": "Eindhoven, Netherlands",
-  "posted": "2026-12-07",
-  "source": "sitecore"
- },
- {
-  "id": "sitecore:ASML:J-00355488",
-  "company": "ASML",
-  "title": "Integral Product Planner (IPP)",
-  "url": "https://www.asml.com/en/careers/find-your-job/integral-product-planner-ipp-j00355488",
+  "title": "LEAN manufacturing internship: Building the central competence landscape",
+  "url": "https://www.asml.com/en/careers/find-your-job/lean-manufacturing-internship-building-the-central-competence-landscape-j00356738",
   "location": "Veldhoven, Netherlands",
-  "posted": "2026-12-07",
+  "posted": "2026-12-08",
   "source": "sitecore"
  },
  {
-  "id": "sitecore:ASML:J-00353337",
-  "company": "ASML",
-  "title": "Operational Coordinator - FLS NXE Escalation Office",
-  "url": "https://www.asml.com/en/careers/find-your-job/operational-coordinator-fls-nxe-escalation-office-j00353337",
-  "location": "Veldhoven, Netherlands",
-  "posted": "2026-12-07",
-  "source": "sitecore"
- },
- {
-  "id": "sitecore:ASML:J-00357753",
-  "company": "ASML",
-  "title": "Technical support engineer",
-  "url": "https://www.asml.com/en/careers/find-your-job/technical-support-engineer-j00357753",
-  "location": "Veldhoven, Netherlands",
-  "posted": "2026-12-07",
-  "source": "sitecore"
- },
- {
-  "id": "jibe:Booking.com:32215",
-  "company": "Booking.com",
-  "title": "Legal Counsel - Procurement Legal",
-  "url": "https://jobs.booking.com/booking/jobs/32215",
-  "location": "Amsterdam, Netherlands",
-  "posted": "2026-12-07",
-  "source": "jibe"
- },
- {
-  "id": "html:DAF Trucks:logistics-operations-supervisor",
-  "company": "DAF Trucks",
-  "title": "Logistics Operations Supervisor",
-  "url": "https://www.daf.com/en/working-at-daf/vacancies/logistics-operations-supervisor",
-  "location": "Eindhoven (NL)",
-  "posted": null,
-  "source": "html"
- },
- {
-  "id": "html:DAF Trucks:mbo-hbo-stage-customer-service-paccar-parts-europe",
-  "company": "DAF Trucks",
-  "title": "MBO/HBO Stage: Customer Service PACCAR Parts Europe",
-  "url": "https://www.daf.com/en/working-at-daf/vacancies/mbo-hbo-stage-customer-service-paccar-parts-europe",
-  "location": "Eindhoven (NL)",
-  "posted": null,
-  "source": "html"
- },
- {
-  "id": "html:ING:42373877568",
-  "company": "ING",
-  "title": "Agentic automation & AI Consultant",
-  "url": "https://careers.ing.com/en/job/amsterdam/agentic-automation-and-ai-consultant/3121/42373877568",
-  "location": "Amsterdam, Netherlands",
-  "posted": null,
-  "source": "html"
- },
- {
-  "id": "html:ING:47568114688",
-  "company": "ING",
-  "title": "Discover Technology & Innovation in Finance | In-house Event",
-  "url": "https://careers.ing.com/en/job/amsterdam/discover-technology-and-innovation-in-finance-in-house-event/3121/47568114688",
-  "location": "Amsterdam, Netherlands",
-  "posted": null,
-  "source": "html"
- },
- {
-  "id": "smartrecruiters:KPN:744000165796330",
-  "company": "KPN",
-  "title": "International IOT Sales Executive",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000165796330",
-  "location": "Rotterdam, NL",
-  "posted": "2026-12-07",
+  "id": "smartrecruiters:Bosch:744000165942849",
+  "company": "Bosch",
+  "title": "Design & Proposal Engineer Safety & Security | Bosch Building Technologies",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165942849",
+  "location": "Nieuwegein, NL",
+  "posted": "2026-12-08",
   "source": "smartrecruiters"
  },
  {
-  "id": "smartrecruiters:KPN:744000165781090",
+  "id": "smartrecruiters:Bosch:744000165936819",
+  "company": "Bosch",
+  "title": "Detail Engineer Elektrotechniek | Bosch Building Technologies",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165936819",
+  "location": "Berkel en Rodenrijs, NL",
+  "posted": "2026-12-08",
+  "source": "smartrecruiters"
+ },
+ {
+  "id": "html:DAF Trucks:hr-business-analist",
+  "company": "DAF Trucks",
+  "title": "HR Business Analist",
+  "url": "https://www.daf.com/en/working-at-daf/vacancies/hr-business-analist",
+  "location": "Eindhoven (NL)",
+  "posted": null,
+  "source": "html"
+ },
+ {
+  "id": "greenhouse:Databricks:8975994002",
+  "company": "Databricks",
+  "title": "Strategic Account Executive, Financial Services",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975994002",
+  "location": "Amsterdam, Netherlands",
+  "posted": "2026-12-08",
+  "source": "greenhouse"
+ },
+ {
+  "id": "html:ING:47596283648",
+  "company": "ING",
+  "title": "Internship Corporate Finance Mid-Market",
+  "url": "https://careers.ing.com/en/job/amsterdam/internship-corporate-finance-mid-market/3121/47596283648",
+  "location": "Amsterdam, Netherlands",
+  "posted": null,
+  "source": "html"
+ },
+ {
+  "id": "html:ING:47573857152",
+  "company": "ING",
+  "title": "Private Banker",
+  "url": "https://careers.ing.com/en/job/zwolle/private-banker/3121/47573857152",
+  "location": "Zwolle, Netherlands",
+  "posted": null,
+  "source": "html"
+ },
+ {
+  "id": "recruitee:Itility:2827103",
+  "company": "Itility",
+  "title": "Afstudeer Meewerkstage Finance & Control",
+  "url": "https://careers.itility.nl/o/afstudeer-meewerkstage-finance-control",
+  "location": "Eindhoven, Noord-Brabant, Netherlands, NL",
+  "posted": "2026-11-13",
+  "source": "recruitee"
+ },
+ {
+  "id": "recruitee:Itility:1238584",
+  "company": "Itility",
+  "title": "Junior Business Consultant",
+  "url": "https://careers.itility.nl/o/junior-business-consultant",
+  "location": "Eindhoven, Noord-Brabant, Netherlands, NL",
+  "posted": "2026-12-08",
+  "source": "recruitee"
+ },
+ {
+  "id": "recruitee:Itility:2100780",
+  "company": "Itility",
+  "title": "Junior Data Engineer",
+  "url": "https://careers.itility.nl/o/junior-data-engineer",
+  "location": "Eindhoven, Noord-Brabant, Netherlands, NL",
+  "posted": "2026-12-03",
+  "source": "recruitee"
+ },
+ {
+  "id": "smartrecruiters:KPN:744000166020279",
   "company": "KPN",
-  "title": "Tech Talent Program",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000165781090",
+  "title": "AI Translator",
+  "url": "https://jobs.smartrecruiters.com/KPN/744000166020279",
   "location": "Amsterdam, NL",
-  "posted": "2026-12-07",
+  "posted": "2026-12-08",
   "source": "smartrecruiters"
  },
  {
-  "id": "html:Prodrive Technologies:technician-assembler-two-shifts",
-  "company": "Prodrive Technologies",
-  "title": "Cabinet Assembler",
-  "url": "https://careers.prodrive-technologies.com/vacancies/technician-assembler-two-shifts",
-  "location": "The Netherlands - Eindhoven",
-  "posted": null,
-  "source": "html"
+  "id": "smartrecruiters:KPN:744000165996445",
+  "company": "KPN",
+  "title": "Internship Shape the Future of Mobile Networks",
+  "url": "https://jobs.smartrecruiters.com/KPN/744000165996445",
+  "location": "Rotterdam, NL",
+  "posted": "2026-12-08",
+  "source": "smartrecruiters"
  },
  {
-  "id": "html:Sioux Technologies:357273",
-  "company": "Sioux Technologies",
-  "title": "Data Technologies Software Architect",
-  "url": "https://vacancy.sioux.eu/vacancies/vacancy_data_technologies_software_architect_357273_31.html",
-  "location": "Eindhoven",
-  "posted": null,
-  "source": "html"
+  "id": "smartrecruiters:KPN:744000166001679",
+  "company": "KPN",
+  "title": "Special Sales Security",
+  "url": "https://jobs.smartrecruiters.com/KPN/744000166001679",
+  "location": "Rotterdam, NL",
+  "posted": "2026-12-08",
+  "source": "smartrecruiters"
  },
  {
-  "id": "html:Sioux Technologies:357277",
-  "company": "Sioux Technologies",
-  "title": "Software Architect",
-  "url": "https://vacancy.sioux.eu/vacancies/vacancy_software_architect_357277_31.html",
-  "location": "Eindhoven",
-  "posted": null,
-  "source": "html"
- },
- {
-  "id": "html:Sioux Technologies:357268",
-  "company": "Sioux Technologies",
-  "title": "Software Designer C# / C++ / JAVA",
-  "url": "https://vacancy.sioux.eu/vacancies/vacancy_software_designer_c_c_java_357268_31.html",
-  "location": "Eindhoven",
-  "posted": null,
-  "source": "html"
- },
- {
-  "id": "workday:Thales:R0350520",
-  "company": "Thales",
-  "title": "Internship / Graduation assignment: Software & Real-Time 3D Visualization",
-  "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/Internship---Graduation-assignment--Software---Real-Time-3D-Visualization_R0350520",
-  "location": "Hengelo, Overijssel, 7554 RR (Netherlands)",
-  "posted": "2026-12-03",
+  "id": "workday:Signify:367193",
+  "company": "Signify",
+  "title": "User Experience Research Intern",
+  "url": "https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/User-Experience-Research-Intern_367193",
+  "location": "Eindhoven, North Brabant, Netherlands",
+  "posted": "2026-12-08",
   "source": "workday"
  },
  {
-  "id": "workday:Thales:R0347711",
-  "company": "Thales",
-  "title": "Java Software Engineer - AWWS/ FCS-SW",
-  "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/Java-Software-Engineer---AWWS--FCS-SW_R0347711-1",
-  "location": "Hengelo, Overijssel, 7554 RR (Netherlands)",
-  "posted": "2026-12-04",
+  "id": "workday:Signify:367191",
+  "company": "Signify",
+  "title": "User Experience Research Intern",
+  "url": "https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/User-Experience-Research-Intern_367191",
+  "location": "Eindhoven, North Brabant, Netherlands",
+  "posted": "2026-12-08",
   "source": "workday"
  },
  {
-  "id": "workday:Thales:R0348577",
-  "company": "Thales",
-  "title": "S&OP Demand Planner",
-  "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/S-OP-Demand-Planner_R0348577-1",
-  "location": "Hengelo, Overijssel, 7554 RR (Netherlands)",
-  "posted": "2026-12-03",
-  "source": "workday"
- },
- {
-  "id": "workday:Thales:R0348164",
-  "company": "Thales",
-  "title": "S&OP Digital and Data Analyst",
-  "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/S-OP-Digital-and-Data-Analyst_R0348164-1",
-  "location": "Hengelo, Overijssel, 7554 RR (Netherlands)",
-  "posted": "2026-12-03",
-  "source": "workday"
+  "id": "lever:TomTom:5904e41d-797d-482f-81a8-f4c09a86851f",
+  "company": "TomTom",
+  "title": "Machine Learning Applied Scientist - ADAS Online",
+  "url": "https://jobs.eu.lever.co/tomtom/5904e41d-797d-482f-81a8-f4c09a86851f",
+  "location": "Amsterdam, The Netherlands, NL",
+  "posted": "2026-09-30",
+  "source": "lever"
  }
 ]
