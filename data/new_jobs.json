@@ -1,263 +1,164 @@
 [
  {
-  "id": "greenhouse:Adyen:8352419",
-  "company": "Adyen",
-  "title": "Disputes specialist - Operational Support",
-  "url": "https://job-boards.greenhouse.io/adyen/jobs/8352419",
-  "location": "Amsterdam",
-  "posted": "2026-12-09",
-  "source": "greenhouse"
+  "id": "html:Allseas:1458399574",
+  "company": "Allseas",
+  "title": "Document Controller",
+  "url": "https://careers.allseas.com/job/DELFT-Document-Controller-ZH-2612-PA/1458399574/",
+  "location": "Delft, Netherlands",
+  "posted": null,
+  "source": "html"
  },
  {
-  "id": "sitecore:ASML:req14828",
+  "id": "sitecore:ASML:J-00359067",
   "company": "ASML",
-  "title": "Business Line PMO officer",
-  "url": "https://www.asml.com/en/careers/find-your-job/business-line-pmo-officer-req14828",
+  "title": "HR Service Representative",
+  "url": "https://www.asml.com/en/careers/find-your-job/hr-service-representative-j00359067",
   "location": "Veldhoven, Netherlands",
-  "posted": "2026-12-09",
+  "posted": "2026-12-10",
   "source": "sitecore"
  },
  {
-  "id": "sitecore:ASML:J-00353466",
+  "id": "sitecore:ASML:J-00357141",
   "company": "ASML",
-  "title": "CS ABS Application Engineer - Imaging and Focus EUV/DUV",
-  "url": "https://www.asml.com/en/careers/find-your-job/cs-abs-application-engineer-imaging-and-focus-euvduv-j00353466",
+  "title": "Reuse Engineer",
+  "url": "https://www.asml.com/en/careers/find-your-job/reuse-engineer-j00357141",
   "location": "Veldhoven, Netherlands",
-  "posted": "2026-12-09",
+  "posted": "2026-12-10",
   "source": "sitecore"
  },
  {
-  "id": "sitecore:ASML:J-00355161",
-  "company": "ASML",
-  "title": "Human Resource Management | Business Administration internship: onboarding operations improvement",
-  "url": "https://www.asml.com/en/careers/find-your-job/human-resource-management--business-administration-internship-onboarding-operations-improvement-j00355161",
-  "location": "Veldhoven, Netherlands",
-  "posted": "2026-12-09",
-  "source": "sitecore"
+  "id": "html:DAF Trucks:bachelor-internship-market-analysis-and-strategic-plan-for-daf-used-trucks",
+  "company": "DAF Trucks",
+  "title": "Bachelor Internship: Market Analysis and Strategic Plan for DAF Used Trucks",
+  "url": "https://www.daf.com/en/working-at-daf/vacancies/bachelor-internship-market-analysis-and-strategic-plan-for-daf-used-trucks",
+  "location": "Eindhoven (NL)",
+  "posted": null,
+  "source": "html"
  },
  {
-  "id": "jibe:Booking.com:32203",
-  "company": "Booking.com",
-  "title": "Credit Risk Analyst - Modeller",
-  "url": "https://jobs.booking.com/booking/jobs/32203",
-  "location": "Amsterdam, Netherlands",
-  "posted": "2026-12-09",
-  "source": "jibe"
+  "id": "html:DAF Trucks:logistics-operations-supervisor-truckassemblage",
+  "company": "DAF Trucks",
+  "title": "Logistics Operations Supervisor Truckassemblage",
+  "url": "https://www.daf.com/en/working-at-daf/vacancies/logistics-operations-supervisor-truckassemblage",
+  "location": "Eindhoven (NL)",
+  "posted": null,
+  "source": "html"
  },
  {
-  "id": "jibe:Booking.com:30523",
-  "company": "Booking.com",
-  "title": "Data Analyst",
-  "url": "https://jobs.booking.com/booking/jobs/30523",
-  "location": "Amsterdam, Netherlands",
-  "posted": "2026-12-09",
-  "source": "jibe"
- },
- {
-  "id": "jibe:Booking.com:28789",
-  "company": "Booking.com",
-  "title": "Machine Learning Engineer II",
-  "url": "https://jobs.booking.com/booking/jobs/28789",
-  "location": "Amsterdam, Netherlands",
-  "posted": "2026-12-09",
-  "source": "jibe"
- },
- {
-  "id": "smartrecruiters:Bosch:744000166147325",
-  "company": "Bosch",
-  "title": "HBO Stage / Afstudeeropdracht: AI & Agentic AI",
-  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166147325",
-  "location": "Nieuwegein, NL",
-  "posted": "2026-12-09",
-  "source": "smartrecruiters"
- },
- {
-  "id": "smartrecruiters:Bosch:744000166258300",
-  "company": "Bosch",
-  "title": "Inside Sales Engineer Safety & Security | Bosch Building Technologies",
-  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166258300",
-  "location": "Nieuwegein, NL",
-  "posted": "2026-12-09",
-  "source": "smartrecruiters"
- },
- {
-  "id": "recruitee:bunq:2848411",
-  "company": "bunq",
-  "title": "Business Marketing Owner",
-  "url": "https://careers.bunq.com/o/business-marketing-owner",
-  "location": "Amsterdam, Noord-Holland, Netherlands, NL",
-  "posted": "2026-12-08",
+  "id": "recruitee:Infomedics:2859496",
+  "company": "Infomedics",
+  "title": "Business Analist",
+  "url": "https://infomedics.recruitee.com/o/business-analist-4",
+  "location": "Almere, Flevoland, Nederland, NL",
+  "posted": "2026-12-10",
   "source": "recruitee"
  },
  {
-  "id": "recruitee:bunq:2861327",
-  "company": "bunq",
-  "title": "Finance AI & Automation Analyst",
-  "url": "https://careers.bunq.com/o/finance-ai-automation-analyst",
-  "location": "Amsterdam, Noord-Holland, Netherlands, NL",
-  "posted": "2026-12-09",
-  "source": "recruitee"
- },
- {
-  "id": "recruitee:bunq:2848447",
-  "company": "bunq",
-  "title": "Tricount Growth Owner",
-  "url": "https://careers.bunq.com/o/tricount-growth-owner",
-  "location": "Amsterdam, Noord-Holland, Netherlands, NL",
-  "posted": "2026-12-09",
-  "source": "recruitee"
- },
- {
-  "id": "html:ING:47630167232",
+  "id": "html:ING:47658755328",
   "company": "ING",
-  "title": "Change Expert – Wholesale Banking Financial Markets/Group Treasury",
-  "url": "https://careers.ing.com/en/job/amsterdam/change-expert-wholesale-banking-financial-markets-group-treasury/3121/47630167232",
+  "title": "Change Expert",
+  "url": "https://careers.ing.com/en/job/amsterdam/change-expert/3121/47658755328",
   "location": "Amsterdam, Netherlands",
   "posted": null,
   "source": "html"
  },
  {
-  "id": "html:ING:43927724800",
+  "id": "html:ING:47658755456",
   "company": "ING",
-  "title": "Customer Journey Expert – Business Insurance",
-  "url": "https://careers.ing.com/en/job/amsterdam/customer-journey-expert-business-insurance/3121/43927724800",
+  "title": "Change Portfolio Consultant",
+  "url": "https://careers.ing.com/en/job/amsterdam/change-portfolio-consultant/3121/47658755456",
   "location": "Amsterdam, Netherlands",
   "posted": null,
   "source": "html"
  },
  {
-  "id": "smartrecruiters:KPN:744000166216549",
+  "id": "smartrecruiters:KPN:744000166390469",
   "company": "KPN",
-  "title": "AI Translator",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000166216549",
+  "title": "Journey/Ketenmanager SME",
+  "url": "https://jobs.smartrecruiters.com/KPN/744000166390469",
+  "location": "Rotterdam, NL",
+  "posted": "2026-12-10",
+  "source": "smartrecruiters"
+ },
+ {
+  "id": "smartrecruiters:KPN:744000166466375",
+  "company": "KPN",
+  "title": "Meewerkstage Content Creator",
+  "url": "https://jobs.smartrecruiters.com/KPN/744000166466375",
   "location": "Amsterdam, NL",
-  "posted": "2026-12-09",
+  "posted": "2026-12-10",
   "source": "smartrecruiters"
  },
  {
-  "id": "smartrecruiters:KPN:744000166148489",
-  "company": "KPN",
-  "title": "International IOT Sales Executive",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000166148489",
-  "location": "Rotterdam, NL",
-  "posted": "2026-12-09",
-  "source": "smartrecruiters"
- },
- {
-  "id": "smartrecruiters:KPN:744000166146045",
-  "company": "KPN",
-  "title": "International IOT Sales Executive",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000166146045",
-  "location": "Rotterdam, NL",
-  "posted": "2026-12-09",
-  "source": "smartrecruiters"
- },
- {
-  "id": "smartrecruiters:KPN:744000166044079",
-  "company": "KPN",
-  "title": "Sales Specialist Identity Services",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000166044079",
-  "location": "Rotterdam, NL",
-  "posted": "2026-12-08",
-  "source": "smartrecruiters"
- },
- {
-  "id": "smartrecruiters:KPN:744000166041479",
-  "company": "KPN",
-  "title": "Special Sales Security",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000166041479",
-  "location": "Rotterdam, NL",
-  "posted": "2026-12-08",
-  "source": "smartrecruiters"
- },
- {
-  "id": "smartrecruiters:KPN:744000166201852",
-  "company": "KPN",
-  "title": "Stage AI & Procesoptimalisatie bij KPN",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000166201852",
-  "location": "Hilversum, NL",
-  "posted": "2026-12-09",
-  "source": "smartrecruiters"
- },
- {
-  "id": "smartrecruiters:KPN:744000166219424",
-  "company": "KPN",
-  "title": "Supervisor KPN winkel Assen",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000166219424",
-  "location": "Assen, NL",
-  "posted": "2026-12-09",
-  "source": "smartrecruiters"
- },
- {
-  "id": "workday:NXP:R-10068331",
+  "id": "workday:NXP:R-10068030",
   "company": "NXP",
-  "title": "Intern",
-  "url": "https://nxp.myworkdayjobs.com/careers/job/Eindhoven/Intern_R-10068331",
-  "location": "Eindhoven (Netherlands)",
-  "posted": "2026-12-09",
+  "title": "Robotics System Architect – Specialization: Compute Platform, Navigation & Embodied AI (m/f/d)",
+  "url": "https://nxp.myworkdayjobs.com/careers/job/Gratkorn/Robotics-System-Architect---Specialization--Compute-Platform--Navigation---Embodied-AI--m-f-d-_R-10068030",
+  "location": "Gratkorn (+3 more) (Netherlands)",
+  "posted": "2026-12-10",
   "source": "workday"
  },
  {
-  "id": "workday:NXP:R-10067098",
-  "company": "NXP",
-  "title": "Internship - Heatsink application on advanced IC packages",
-  "url": "https://nxp.myworkdayjobs.com/careers/job/Nijmegen/Internship---Heatsink-application-on-advanced-IC-packages_R-10067098",
-  "location": "Nijmegen (Netherlands)",
-  "posted": "2026-12-09",
-  "source": "workday"
- },
- {
-  "id": "workday:NXP:R-10068461",
-  "company": "NXP",
-  "title": "Student internship: FDRM-AUD10 line test",
-  "url": "https://nxp.myworkdayjobs.com/careers/job/Nijmegen/Student-internship--FDRM-AUD10-line-test_R-10068461",
-  "location": "Nijmegen (Netherlands)",
-  "posted": "2026-12-09",
-  "source": "workday"
- },
- {
-  "id": "html:Sioux Technologies:357444",
-  "company": "Sioux Technologies",
-  "title": "HR Business Partner",
-  "url": "https://vacancy.sioux.eu/vacancies/vacancy_hr_business_partner_357444_31.html",
-  "location": "Eindhoven",
+  "id": "html:Prodrive Technologies:electronics-engineer-digital-designs",
+  "company": "Prodrive Technologies",
+  "title": "Electronics Engineer - Digital Designs",
+  "url": "https://careers.prodrive-technologies.com/vacancies/electronics-engineer-digital-designs",
+  "location": "The Netherlands - Eindhoven",
   "posted": null,
   "source": "html"
  },
  {
-  "id": "workday:Thales:R0348877",
+  "id": "html:Prodrive Technologies:electronics-engineer",
+  "company": "Prodrive Technologies",
+  "title": "Power Electronics Engineer",
+  "url": "https://careers.prodrive-technologies.com/vacancies/electronics-engineer",
+  "location": "The Netherlands - Eindhoven",
+  "posted": null,
+  "source": "html"
+ },
+ {
+  "id": "workday:Signify:367190",
+  "company": "Signify",
+  "title": "Consumer Care Intern - Business Process and Digital Transformation Project",
+  "url": "https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Consumer-Care-Intern---Business-Process-and-Digital-Transformation-Project_367190",
+  "location": "Eindhoven, North Brabant, Netherlands",
+  "posted": "2026-12-10",
+  "source": "workday"
+ },
+ {
+  "id": "workday:Signify:367160",
+  "company": "Signify",
+  "title": "Internal Communication Intern (NPS Program)",
+  "url": "https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Internal-Communication-Intern--NPS-Program-_367160",
+  "location": "Eindhoven, North Brabant, Netherlands",
+  "posted": "2026-12-10",
+  "source": "workday"
+ },
+ {
+  "id": "workday:Signify:367161",
+  "company": "Signify",
+  "title": "Service Excellence Intern",
+  "url": "https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Service-Excellence-Intern_367161",
+  "location": "Eindhoven, North Brabant, Netherlands",
+  "posted": "2026-12-10",
+  "source": "workday"
+ },
+ {
+  "id": "workday:Thales:R0349387",
   "company": "Thales",
-  "title": "Modern Workplace Engineer",
-  "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/Modern-Workplace-Engineer_R0348877-1",
+  "title": "Application packager",
+  "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/Application-packager_R0349387",
+  "location": "Hengelo, Overijssel, 7554 RR (Netherlands)",
+  "posted": "2026-12-10",
+  "source": "workday"
+ },
+ {
+  "id": "workday:Thales:R0351007",
+  "company": "Thales",
+  "title": "IVVQ Software Test Engineer",
+  "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/IVVQ-Software-Test-Engineer_R0351007",
   "location": "Hengelo, Overijssel, 7554 RR (Netherlands)",
   "posted": "2026-12-09",
-  "source": "workday"
- },
- {
-  "id": "workday:Thales:R0343410",
-  "company": "Thales",
-  "title": "Reparatie monteur fijnmechanica",
-  "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/Reparatie-monteur-fijnmechanica_R0343410-1",
-  "location": "Hengelo, Overijssel, 7554 RR (Netherlands)",
-  "posted": "2026-12-07",
-  "source": "workday"
- },
- {
-  "id": "workday:Thales:R0350802",
-  "company": "Thales",
-  "title": "Stage: Testopstelling voor Vacuümtesten verbeteren en automatiseren",
-  "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/Stage--Testopstelling-voor-Vacumtesten-verbeteren-en-automatiseren_R0350802",
-  "location": "Hengelo, Overijssel, 7554 RR (Netherlands)",
-  "posted": "2026-12-07",
-  "source": "workday"
- },
- {
-  "id": "workday:Thales:R0345351",
-  "company": "Thales",
-  "title": "System Test Engineer",
-  "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/System-Test-Engineer_R0345351",
-  "location": "Hengelo, Overijssel, 7554 RR (Netherlands)",
-  "posted": "2026-12-08",
   "source": "workday"
  }
 ]
