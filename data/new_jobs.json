@@ -1,164 +1,218 @@
 [
  {
-  "id": "html:Allseas:1458399574",
-  "company": "Allseas",
-  "title": "Document Controller",
-  "url": "https://careers.allseas.com/job/DELFT-Document-Controller-ZH-2612-PA/1458399574/",
-  "location": "Delft, Netherlands",
-  "posted": null,
-  "source": "html"
+  "id": "greenhouse:Adyen:8456758",
+  "company": "Adyen",
+  "title": "Associate Payment Risk Operations Analyst",
+  "url": "https://job-boards.greenhouse.io/adyen/jobs/8456758",
+  "location": "Amsterdam",
+  "posted": "2026-12-11",
+  "source": "greenhouse"
  },
  {
-  "id": "sitecore:ASML:J-00359067",
+  "id": "sitecore:ASML:J-00350155",
   "company": "ASML",
-  "title": "HR Service Representative",
-  "url": "https://www.asml.com/en/careers/find-your-job/hr-service-representative-j00359067",
+  "title": "Cybersecurity resilience and recovery expert",
+  "url": "https://www.asml.com/en/careers/find-your-job/cybersecurity-resilience-and-recovery-expert-j00350155",
   "location": "Veldhoven, Netherlands",
-  "posted": "2026-12-10",
+  "posted": "2026-12-11",
   "source": "sitecore"
  },
  {
-  "id": "sitecore:ASML:J-00357141",
+  "id": "sitecore:ASML:J-00360900",
   "company": "ASML",
-  "title": "Reuse Engineer",
-  "url": "https://www.asml.com/en/careers/find-your-job/reuse-engineer-j00357141",
+  "title": "Material Handler 2",
+  "url": "https://www.asml.com/en/careers/find-your-job/material-handler-2-j00360900",
   "location": "Veldhoven, Netherlands",
-  "posted": "2026-12-10",
+  "posted": "2026-12-11",
   "source": "sitecore"
  },
  {
-  "id": "html:DAF Trucks:bachelor-internship-market-analysis-and-strategic-plan-for-daf-used-trucks",
+  "id": "sitecore:ASML:J-00361014",
+  "company": "ASML",
+  "title": "Material Handler 3",
+  "url": "https://www.asml.com/en/careers/find-your-job/material-handler-3-j00361014",
+  "location": "Veldhoven, Netherlands",
+  "posted": "2026-12-11",
+  "source": "sitecore"
+ },
+ {
+  "id": "sitecore:ASML:J-00358209",
+  "company": "ASML",
+  "title": "Procurement | Artificial Intelligence internship: procurement AI solutions",
+  "url": "https://www.asml.com/en/careers/find-your-job/procurement--artificial-intelligence-internship-procurement-ai-solutions-j00358209",
+  "location": "Veldhoven, Netherlands",
+  "posted": "2026-12-11",
+  "source": "sitecore"
+ },
+ {
+  "id": "sitecore:ASML:J-00350800",
+  "company": "ASML",
+  "title": "Software Engineer Sequence Runner",
+  "url": "https://www.asml.com/en/careers/find-your-job/software-engineer-sequence-runner-j00350800",
+  "location": "Veldhoven, Netherlands",
+  "posted": "2026-12-11",
+  "source": "sitecore"
+ },
+ {
+  "id": "html:DAF Trucks:graduation-internship-engine-hardware-performance-database-development",
   "company": "DAF Trucks",
-  "title": "Bachelor Internship: Market Analysis and Strategic Plan for DAF Used Trucks",
-  "url": "https://www.daf.com/en/working-at-daf/vacancies/bachelor-internship-market-analysis-and-strategic-plan-for-daf-used-trucks",
+  "title": "(Graduation) Internship: Engine Hardware Performance Database Development",
+  "url": "https://www.daf.com/en/working-at-daf/vacancies/graduation-internship-engine-hardware-performance-database-development",
   "location": "Eindhoven (NL)",
   "posted": null,
   "source": "html"
  },
  {
-  "id": "html:DAF Trucks:logistics-operations-supervisor-truckassemblage",
+  "id": "html:DAF Trucks:bachelor-master-internship-marketing-campaign-development",
   "company": "DAF Trucks",
-  "title": "Logistics Operations Supervisor Truckassemblage",
-  "url": "https://www.daf.com/en/working-at-daf/vacancies/logistics-operations-supervisor-truckassemblage",
+  "title": "Bachelor/Master Internship: Marketing Campaign Development",
+  "url": "https://www.daf.com/en/working-at-daf/vacancies/bachelor-master-internship-marketing-campaign-development",
   "location": "Eindhoven (NL)",
   "posted": null,
   "source": "html"
  },
  {
-  "id": "recruitee:Infomedics:2859496",
-  "company": "Infomedics",
-  "title": "Business Analist",
-  "url": "https://infomedics.recruitee.com/o/business-analist-4",
-  "location": "Almere, Flevoland, Nederland, NL",
-  "posted": "2026-12-10",
-  "source": "recruitee"
+  "id": "html:ING:44774404288",
+  "company": "ING",
+  "title": "Automation Engineer – NSX",
+  "url": "https://careers.ing.com/en/job/amsterdam/automation-engineer-nsx/3121/44774404288",
+  "location": "Multiple Locations",
+  "posted": null,
+  "source": "html"
  },
  {
-  "id": "html:ING:47658755328",
+  "id": "html:ING:47681517696",
   "company": "ING",
-  "title": "Change Expert",
-  "url": "https://careers.ing.com/en/job/amsterdam/change-expert/3121/47658755328",
+  "title": "Internship - Innovation - Process Optimisation",
+  "url": "https://careers.ing.com/en/job/amsterdam/internship-innovation-process-optimisation/3121/47681517696",
   "location": "Amsterdam, Netherlands",
   "posted": null,
   "source": "html"
  },
  {
-  "id": "html:ING:47658755456",
+  "id": "html:ING:47687431808",
   "company": "ING",
-  "title": "Change Portfolio Consultant",
-  "url": "https://careers.ing.com/en/job/amsterdam/change-portfolio-consultant/3121/47658755456",
+  "title": "Internship CoE Pricing Mortgages NL",
+  "url": "https://careers.ing.com/en/job/amsterdam/internship-coe-pricing-mortgages-nl/3121/47687431808",
   "location": "Amsterdam, Netherlands",
   "posted": null,
   "source": "html"
  },
  {
-  "id": "smartrecruiters:KPN:744000166390469",
+  "id": "smartrecruiters:KPN:744000166652822",
+  "company": "KPN",
+  "title": "Commercieel Productmanager Quality & Zero Ops",
+  "url": "https://jobs.smartrecruiters.com/KPN/744000166652822",
+  "location": "Amsterdam, NL",
+  "posted": "2026-12-11",
+  "source": "smartrecruiters"
+ },
+ {
+  "id": "smartrecruiters:KPN:744000166651670",
   "company": "KPN",
   "title": "Journey/Ketenmanager SME",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000166390469",
+  "url": "https://jobs.smartrecruiters.com/KPN/744000166651670",
   "location": "Rotterdam, NL",
-  "posted": "2026-12-10",
+  "posted": "2026-12-11",
   "source": "smartrecruiters"
  },
  {
-  "id": "smartrecruiters:KPN:744000166466375",
-  "company": "KPN",
-  "title": "Meewerkstage Content Creator",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000166466375",
-  "location": "Amsterdam, NL",
-  "posted": "2026-12-10",
-  "source": "smartrecruiters"
- },
- {
-  "id": "workday:NXP:R-10068030",
-  "company": "NXP",
-  "title": "Robotics System Architect – Specialization: Compute Platform, Navigation & Embodied AI (m/f/d)",
-  "url": "https://nxp.myworkdayjobs.com/careers/job/Gratkorn/Robotics-System-Architect---Specialization--Compute-Platform--Navigation---Embodied-AI--m-f-d-_R-10068030",
-  "location": "Gratkorn (+3 more) (Netherlands)",
-  "posted": "2026-12-10",
-  "source": "workday"
- },
- {
-  "id": "html:Prodrive Technologies:electronics-engineer-digital-designs",
+  "id": "html:Prodrive Technologies:cabinets-assembler",
   "company": "Prodrive Technologies",
-  "title": "Electronics Engineer - Digital Designs",
-  "url": "https://careers.prodrive-technologies.com/vacancies/electronics-engineer-digital-designs",
+  "title": "Cabinets Assembler",
+  "url": "https://careers.prodrive-technologies.com/vacancies/cabinets-assembler",
   "location": "The Netherlands - Eindhoven",
   "posted": null,
   "source": "html"
  },
  {
-  "id": "html:Prodrive Technologies:electronics-engineer",
+  "id": "html:Prodrive Technologies:catering-employee",
   "company": "Prodrive Technologies",
-  "title": "Power Electronics Engineer",
-  "url": "https://careers.prodrive-technologies.com/vacancies/electronics-engineer",
+  "title": "Catering Employee",
+  "url": "https://careers.prodrive-technologies.com/vacancies/catering-employee",
   "location": "The Netherlands - Eindhoven",
   "posted": null,
   "source": "html"
  },
  {
-  "id": "workday:Signify:367190",
+  "id": "html:Prodrive Technologies:principal-mechanical-engineer",
+  "company": "Prodrive Technologies",
+  "title": "Mechanical Architect (freelance option possible)",
+  "url": "https://careers.prodrive-technologies.com/vacancies/principal-mechanical-engineer",
+  "location": "The Netherlands - Eindhoven",
+  "posted": null,
+  "source": "html"
+ },
+ {
+  "id": "html:Prodrive Technologies:sourcing-coordinator",
+  "company": "Prodrive Technologies",
+  "title": "Sourcing Coordinator",
+  "url": "https://careers.prodrive-technologies.com/vacancies/sourcing-coordinator",
+  "location": "The Netherlands - Eindhoven",
+  "posted": null,
+  "source": "html"
+ },
+ {
+  "id": "workday:Signify:367125",
   "company": "Signify",
-  "title": "Consumer Care Intern - Business Process and Digital Transformation Project",
-  "url": "https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Consumer-Care-Intern---Business-Process-and-Digital-Transformation-Project_367190",
+  "title": "Intern artificial intelligence Hue Quality",
+  "url": "https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Intern-artificial-intelligence-Hue-Quality_367125",
   "location": "Eindhoven, North Brabant, Netherlands",
-  "posted": "2026-12-10",
+  "posted": "2026-12-11",
   "source": "workday"
  },
  {
-  "id": "workday:Signify:367160",
-  "company": "Signify",
-  "title": "Internal Communication Intern (NPS Program)",
-  "url": "https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Internal-Communication-Intern--NPS-Program-_367160",
-  "location": "Eindhoven, North Brabant, Netherlands",
-  "posted": "2026-12-10",
-  "source": "workday"
+  "id": "html:Sioux Technologies:357543",
+  "company": "Sioux Technologies",
+  "title": "Mechanical Designer",
+  "url": "https://vacancy.sioux.eu/vacancies/vacancy_mechanical_designer_357543_31.html",
+  "location": "Eindhoven",
+  "posted": null,
+  "source": "html"
  },
  {
-  "id": "workday:Signify:367161",
-  "company": "Signify",
-  "title": "Service Excellence Intern",
-  "url": "https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Service-Excellence-Intern_367161",
-  "location": "Eindhoven, North Brabant, Netherlands",
-  "posted": "2026-12-10",
-  "source": "workday"
- },
- {
-  "id": "workday:Thales:R0349387",
+  "id": "workday:Thales:R0348312",
   "company": "Thales",
-  "title": "Application packager",
-  "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/Application-packager_R0349387",
-  "location": "Hengelo, Overijssel, 7554 RR (Netherlands)",
-  "posted": "2026-12-10",
+  "title": "C&B Specialist",
+  "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Amsterdam/C-B-Specialist_R0348312-1",
+  "location": "Amsterdam, North Holland, 99999 (Netherlands)",
+  "posted": "2026-12-11",
   "source": "workday"
  },
  {
-  "id": "workday:Thales:R0351007",
+  "id": "workday:Thales:R0349221",
   "company": "Thales",
-  "title": "IVVQ Software Test Engineer",
-  "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/IVVQ-Software-Test-Engineer_R0351007",
+  "title": "Mechanisch monteur",
+  "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/Mechanisch-monteur_R0349221",
   "location": "Hengelo, Overijssel, 7554 RR (Netherlands)",
-  "posted": "2026-12-09",
+  "posted": "2026-12-11",
   "source": "workday"
+ },
+ {
+  "id": "workday:Thales:R0349220",
+  "company": "Thales",
+  "title": "Structure build Monteur",
+  "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/Structure-build-Monteur_R0349220",
+  "location": "Hengelo, Overijssel, 7554 RR (Netherlands)",
+  "posted": "2026-12-11",
+  "source": "workday"
+ },
+ {
+  "id": "lever:TomTom:a722da33-8ab1-4f8a-8129-55736c362f5f",
+  "company": "TomTom",
+  "title": "Category buyer - Procurement",
+  "url": "https://jobs.eu.lever.co/tomtom/a722da33-8ab1-4f8a-8129-55736c362f5f",
+  "location": "Amsterdam, The Netherlands, NL",
+  "posted": "2026-12-04",
+  "source": "lever"
+ },
+ {
+  "id": "lever:TomTom:578d5161-b700-40e5-a551-57d25c90aa6d",
+  "company": "TomTom",
+  "title": "Employer Branding Specialist",
+  "url": "https://jobs.eu.lever.co/tomtom/578d5161-b700-40e5-a551-57d25c90aa6d",
+  "location": "Amsterdam, The Netherlands, NL",
+  "posted": "2026-11-30",
+  "source": "lever"
  }
 ]
