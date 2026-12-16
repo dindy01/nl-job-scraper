@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-14T23:11:07+00:00",
+ "generated": "2026-12-16T01:27:58+00:00",
  "summary": {
-  "generated": "2026-12-14T23:11:07+00:00",
+  "generated": "2026-12-16T01:27:58+00:00",
   "companies_ok": 34,
   "companies_failed": 1,
-  "jobs_fetched": 2654,
-  "jobs_kept": 653,
-  "new_jobs": 28,
-  "silenced_by_seed": 0,
-  "requests": 73
+  "jobs_fetched": 2621,
+  "jobs_kept": 654,
+  "new_jobs": 32,
+  "silenced_by_seed": 3,
+  "requests": 75
  },
  "alerts": [
   "Rabobank"
@@ -16,250 +16,250 @@
  "companies": {
   "ASML": {
    "type": "sitecore",
-   "count": 93,
-   "kept_nl_non_senior": 61,
-   "previous_count": 90,
-   "checked": "2026-12-14T23:11:07+00:00",
+   "count": 109,
+   "kept_nl_non_senior": 72,
+   "previous_count": 93,
+   "checked": "2026-12-16T01:27:58+00:00",
    "status": "ok",
    "message": "",
-   "last_ok": "2026-12-14T23:11:07+00:00"
+   "last_ok": "2026-12-16T01:27:58+00:00"
   },
   "Adyen": {
    "type": "greenhouse",
-   "count": 235,
+   "count": 230,
    "kept_nl_non_senior": 13,
-   "previous_count": 240,
-   "checked": "2026-12-14T23:11:07+00:00",
+   "previous_count": 235,
+   "checked": "2026-12-16T01:27:58+00:00",
    "status": "ok",
    "message": "",
-   "last_ok": "2026-12-14T23:11:07+00:00"
+   "last_ok": "2026-12-16T01:27:58+00:00"
   },
   "Allseas": {
    "type": "html",
    "count": 57,
    "kept_nl_non_senior": 43,
-   "previous_count": 56,
-   "checked": "2026-12-14T23:11:07+00:00",
+   "previous_count": 57,
+   "checked": "2026-12-16T01:27:58+00:00",
    "status": "ok",
    "message": "",
-   "last_ok": "2026-12-14T23:11:07+00:00"
+   "last_ok": "2026-12-16T01:27:58+00:00"
   },
   "BIMcollab": {
    "type": "recruitee",
    "count": 6,
    "kept_nl_non_senior": 3,
    "previous_count": 6,
-   "checked": "2026-12-14T23:11:07+00:00",
+   "checked": "2026-12-16T01:27:58+00:00",
    "status": "ok",
    "message": "",
-   "last_ok": "2026-12-14T23:11:07+00:00"
+   "last_ok": "2026-12-16T01:27:58+00:00"
   },
   "Bloomreach": {
    "type": "greenhouse",
-   "count": 53,
-   "kept_nl_non_senior": 0,
-   "previous_count": 52,
-   "checked": "2026-12-14T23:11:07+00:00",
+   "count": 55,
+   "kept_nl_non_senior": 1,
+   "previous_count": 53,
+   "checked": "2026-12-16T01:27:58+00:00",
    "status": "ok",
    "message": "",
-   "last_ok": "2026-12-14T23:11:07+00:00"
+   "last_ok": "2026-12-16T01:27:58+00:00"
   },
   "Booking.com": {
    "type": "jibe",
-   "count": 51,
-   "kept_nl_non_senior": 17,
-   "previous_count": 49,
-   "checked": "2026-12-14T23:11:07+00:00",
+   "count": 49,
+   "kept_nl_non_senior": 14,
+   "previous_count": 51,
+   "checked": "2026-12-16T01:27:58+00:00",
    "status": "ok",
    "message": "",
-   "last_ok": "2026-12-14T23:11:07+00:00"
+   "last_ok": "2026-12-16T01:27:58+00:00"
   },
   "Bosch": {
    "type": "smartrecruiters",
    "count": 28,
    "kept_nl_non_senior": 25,
-   "previous_count": 29,
-   "checked": "2026-12-14T23:11:07+00:00",
+   "previous_count": 28,
+   "checked": "2026-12-16T01:27:58+00:00",
    "status": "ok",
    "message": "",
-   "last_ok": "2026-12-14T23:11:07+00:00"
+   "last_ok": "2026-12-16T01:27:58+00:00"
   },
   "Catawiki": {
    "type": "greenhouse",
-   "count": 24,
-   "kept_nl_non_senior": 7,
-   "previous_count": 27,
-   "checked": "2026-12-14T23:11:07+00:00",
+   "count": 23,
+   "kept_nl_non_senior": 6,
+   "previous_count": 24,
+   "checked": "2026-12-16T01:27:58+00:00",
    "status": "ok",
    "message": "",
-   "last_ok": "2026-12-14T23:11:07+00:00"
+   "last_ok": "2026-12-16T01:27:58+00:00"
   },
   "DAF Trucks": {
    "type": "html",
-   "count": 54,
-   "kept_nl_non_senior": 40,
-   "previous_count": 57,
-   "checked": "2026-12-14T23:11:07+00:00",
+   "count": 53,
+   "kept_nl_non_senior": 39,
+   "previous_count": 54,
+   "checked": "2026-12-16T01:27:58+00:00",
    "status": "ok",
    "message": "",
-   "last_ok": "2026-12-14T23:11:07+00:00"
+   "last_ok": "2026-12-16T01:27:58+00:00"
   },
   "Databricks": {
    "type": "greenhouse",
-   "count": 792,
+   "count": 789,
    "kept_nl_non_senior": 13,
-   "previous_count": 802,
-   "checked": "2026-12-14T23:11:07+00:00",
+   "previous_count": 792,
+   "checked": "2026-12-16T01:27:58+00:00",
    "status": "ok",
    "message": "",
-   "last_ok": "2026-12-14T23:11:07+00:00"
+   "last_ok": "2026-12-16T01:27:58+00:00"
   },
   "DeepHealth": {
    "type": "recruitee",
-   "count": 35,
-   "kept_nl_non_senior": 5,
-   "previous_count": 34,
-   "checked": "2026-12-14T23:11:07+00:00",
+   "count": 33,
+   "kept_nl_non_senior": 3,
+   "previous_count": 35,
+   "checked": "2026-12-16T01:27:58+00:00",
    "status": "ok",
    "message": "",
-   "last_ok": "2026-12-14T23:11:07+00:00"
+   "last_ok": "2026-12-16T01:27:58+00:00"
   },
   "Elastic": {
    "type": "greenhouse",
-   "count": 335,
+   "count": 302,
    "kept_nl_non_senior": 2,
-   "previous_count": 342,
-   "checked": "2026-12-14T23:11:07+00:00",
+   "previous_count": 335,
+   "checked": "2026-12-16T01:27:58+00:00",
    "status": "ok",
    "message": "",
-   "last_ok": "2026-12-14T23:11:07+00:00"
+   "last_ok": "2026-12-16T01:27:58+00:00"
   },
   "IMC Trading": {
    "type": "greenhouse",
-   "count": 140,
-   "kept_nl_non_senior": 17,
-   "previous_count": 138,
-   "checked": "2026-12-14T23:11:07+00:00",
+   "count": 138,
+   "kept_nl_non_senior": 16,
+   "previous_count": 140,
+   "checked": "2026-12-16T01:27:58+00:00",
    "status": "ok",
    "message": "",
-   "last_ok": "2026-12-14T23:11:07+00:00"
+   "last_ok": "2026-12-16T01:27:58+00:00"
   },
   "ING": {
    "type": "html",
-   "count": 45,
-   "kept_nl_non_senior": 29,
-   "previous_count": 47,
-   "checked": "2026-12-14T23:11:07+00:00",
+   "count": 47,
+   "kept_nl_non_senior": 28,
+   "previous_count": 45,
+   "checked": "2026-12-16T01:27:58+00:00",
    "status": "ok",
    "message": "",
-   "last_ok": "2026-12-14T23:11:07+00:00"
+   "last_ok": "2026-12-16T01:27:58+00:00"
   },
   "Infomedics": {
    "type": "recruitee",
    "count": 23,
    "kept_nl_non_senior": 16,
-   "previous_count": 22,
-   "checked": "2026-12-14T23:11:07+00:00",
+   "previous_count": 23,
+   "checked": "2026-12-16T01:27:58+00:00",
    "status": "ok",
    "message": "",
-   "last_ok": "2026-12-14T23:11:07+00:00"
+   "last_ok": "2026-12-16T01:27:58+00:00"
   },
   "Itility": {
    "type": "recruitee",
    "count": 29,
    "kept_nl_non_senior": 22,
-   "previous_count": 28,
-   "checked": "2026-12-14T23:11:07+00:00",
+   "previous_count": 29,
+   "checked": "2026-12-16T01:27:58+00:00",
    "status": "ok",
    "message": "",
-   "last_ok": "2026-12-14T23:11:07+00:00"
+   "last_ok": "2026-12-16T01:27:58+00:00"
   },
   "KPN": {
    "type": "smartrecruiters",
    "count": 43,
    "kept_nl_non_senior": 38,
-   "previous_count": 44,
-   "checked": "2026-12-14T23:11:07+00:00",
+   "previous_count": 43,
+   "checked": "2026-12-16T01:27:58+00:00",
    "status": "ok",
    "message": "",
-   "last_ok": "2026-12-14T23:11:07+00:00"
+   "last_ok": "2026-12-16T01:27:58+00:00"
   },
   "MIcompany": {
    "type": "recruitee",
    "count": 11,
    "kept_nl_non_senior": 6,
    "previous_count": 11,
-   "checked": "2026-12-14T23:11:07+00:00",
+   "checked": "2026-12-16T01:27:58+00:00",
    "status": "ok",
    "message": "",
-   "last_ok": "2026-12-14T23:11:07+00:00"
+   "last_ok": "2026-12-16T01:27:58+00:00"
   },
   "Mendix": {
    "type": "lever",
-   "count": 35,
+   "count": 34,
    "kept_nl_non_senior": 7,
-   "previous_count": 36,
-   "checked": "2026-12-14T23:11:07+00:00",
+   "previous_count": 35,
+   "checked": "2026-12-16T01:27:58+00:00",
    "status": "ok",
    "message": "",
-   "last_ok": "2026-12-14T23:11:07+00:00"
+   "last_ok": "2026-12-16T01:27:58+00:00"
   },
   "NXP": {
    "type": "workday",
-   "count": 50,
-   "kept_nl_non_senior": 31,
-   "previous_count": 48,
-   "checked": "2026-12-14T23:11:07+00:00",
+   "count": 48,
+   "kept_nl_non_senior": 29,
+   "previous_count": 50,
+   "checked": "2026-12-16T01:27:58+00:00",
    "status": "ok",
    "message": "",
-   "last_ok": "2026-12-14T23:11:07+00:00"
+   "last_ok": "2026-12-16T01:27:58+00:00"
   },
   "Optiver": {
    "type": "sitemap",
    "count": 138,
    "kept_nl_non_senior": 23,
-   "previous_count": 147,
-   "checked": "2026-12-14T23:11:07+00:00",
+   "previous_count": 138,
+   "checked": "2026-12-16T01:27:58+00:00",
    "status": "ok",
    "message": "",
-   "last_ok": "2026-12-14T23:11:07+00:00"
+   "last_ok": "2026-12-16T01:27:58+00:00"
   },
   "Philips": {
    "type": "workday",
-   "count": 47,
+   "count": 46,
    "kept_nl_non_senior": 31,
-   "previous_count": 46,
-   "checked": "2026-12-14T23:11:07+00:00",
+   "previous_count": 47,
+   "checked": "2026-12-16T01:27:58+00:00",
    "status": "ok",
    "message": "via Phenom fallback (Workday failed: HTTPError: 429 Client Error: Too Many Requests for url: https://philips.wd3.myworkdayjobs.c)",
-   "last_ok": "2026-12-14T23:11:07+00:00"
+   "last_ok": "2026-12-16T01:27:58+00:00"
   },
   "Prodrive Technologies": {
    "type": "html",
-   "count": 77,
-   "kept_nl_non_senior": 53,
-   "previous_count": 79,
-   "checked": "2026-12-14T23:11:07+00:00",
+   "count": 78,
+   "kept_nl_non_senior": 54,
+   "previous_count": 77,
+   "checked": "2026-12-16T01:27:58+00:00",
    "status": "ok",
    "message": "",
-   "last_ok": "2026-12-14T23:11:07+00:00"
+   "last_ok": "2026-12-16T01:27:58+00:00"
   },
   "Prosus": {
    "type": "ashby",
-   "count": 12,
+   "count": 11,
    "kept_nl_non_senior": 1,
    "previous_count": 12,
-   "checked": "2026-12-14T23:11:07+00:00",
+   "checked": "2026-12-16T01:27:58+00:00",
    "status": "ok",
    "message": "",
-   "last_ok": "2026-12-14T23:11:07+00:00"
+   "last_ok": "2026-12-16T01:27:58+00:00"
   },
   "Rabobank": {
    "type": "workday",
    "count": null,
    "kept_nl_non_senior": null,
    "previous_count": null,
-   "checked": "2026-12-14T23:11:07+00:00",
+   "checked": "2026-12-16T01:27:58+00:00",
    "status": "error",
    "message": "HTTPError: 429 Client Error: Too Many Requests for url: https://rabobank.wd3.myworkdayjobs.com/wday/cxs/rabobank/jobs/jobs",
    "last_ok": "2026-12-04T17:48:28+00:00"
@@ -269,100 +269,100 @@
    "count": 13,
    "kept_nl_non_senior": 8,
    "previous_count": 13,
-   "checked": "2026-12-14T23:11:07+00:00",
+   "checked": "2026-12-16T01:27:58+00:00",
    "status": "ok",
    "message": "",
-   "last_ok": "2026-12-14T23:11:07+00:00"
+   "last_ok": "2026-12-16T01:27:58+00:00"
   },
   "Signify": {
    "type": "workday",
    "count": 21,
    "kept_nl_non_senior": 17,
    "previous_count": 21,
-   "checked": "2026-12-14T23:11:07+00:00",
+   "checked": "2026-12-16T01:27:58+00:00",
    "status": "ok",
    "message": "via Phenom fallback (Workday failed: HTTPError: 429 Client Error: Too Many Requests for url: https://lighting.wd3.myworkdayjobs.)",
-   "last_ok": "2026-12-14T23:11:07+00:00"
+   "last_ok": "2026-12-16T01:27:58+00:00"
   },
   "Sioux Technologies": {
    "type": "html",
-   "count": 67,
+   "count": 66,
    "kept_nl_non_senior": 39,
    "previous_count": 67,
-   "checked": "2026-12-14T23:11:07+00:00",
+   "checked": "2026-12-16T01:27:58+00:00",
    "status": "ok",
    "message": "",
-   "last_ok": "2026-12-14T23:11:07+00:00"
+   "last_ok": "2026-12-16T01:27:58+00:00"
   },
   "Sqills": {
    "type": "recruitee",
    "count": 9,
    "kept_nl_non_senior": 4,
    "previous_count": 9,
-   "checked": "2026-12-14T23:11:07+00:00",
+   "checked": "2026-12-16T01:27:58+00:00",
    "status": "ok",
    "message": "",
-   "last_ok": "2026-12-14T23:11:07+00:00"
+   "last_ok": "2026-12-16T01:27:58+00:00"
   },
   "Thales": {
    "type": "workday",
-   "count": 72,
-   "kept_nl_non_senior": 59,
-   "previous_count": 71,
-   "checked": "2026-12-14T23:11:07+00:00",
+   "count": 71,
+   "kept_nl_non_senior": 58,
+   "previous_count": 72,
+   "checked": "2026-12-16T01:27:58+00:00",
    "status": "ok",
    "message": "via Phenom fallback (Workday failed: HTTPError: 429 Client Error: Too Many Requests for url: https://thales.wd3.myworkdayjobs.co)",
-   "last_ok": "2026-12-14T23:11:07+00:00"
+   "last_ok": "2026-12-16T01:27:58+00:00"
   },
   "TomTom": {
    "type": "lever",
    "count": 18,
-   "kept_nl_non_senior": 3,
-   "previous_count": 19,
-   "checked": "2026-12-14T23:11:07+00:00",
+   "kept_nl_non_senior": 2,
+   "previous_count": 18,
+   "checked": "2026-12-16T01:27:58+00:00",
    "status": "ok",
    "message": "",
-   "last_ok": "2026-12-14T23:11:07+00:00"
+   "last_ok": "2026-12-16T01:27:58+00:00"
   },
   "VDL": {
    "type": "getnoticed",
-   "count": 7,
-   "kept_nl_non_senior": 6,
+   "count": 8,
+   "kept_nl_non_senior": 7,
    "previous_count": 7,
-   "checked": "2026-12-14T23:11:07+00:00",
+   "checked": "2026-12-16T01:27:58+00:00",
    "status": "ok",
    "message": "",
-   "last_ok": "2026-12-14T23:11:07+00:00"
+   "last_ok": "2026-12-16T01:27:58+00:00"
   },
   "Vesper": {
    "type": "recruitee",
    "count": 9,
    "kept_nl_non_senior": 5,
    "previous_count": 9,
-   "checked": "2026-12-14T23:11:07+00:00",
+   "checked": "2026-12-16T01:27:58+00:00",
    "status": "ok",
    "message": "",
-   "last_ok": "2026-12-14T23:11:07+00:00"
+   "last_ok": "2026-12-16T01:27:58+00:00"
   },
   "Wolfpack": {
    "type": "recruitee",
    "count": 5,
    "kept_nl_non_senior": 2,
    "previous_count": 5,
-   "checked": "2026-12-14T23:11:07+00:00",
+   "checked": "2026-12-16T01:27:58+00:00",
    "status": "ok",
    "message": "",
-   "last_ok": "2026-12-14T23:11:07+00:00"
+   "last_ok": "2026-12-16T01:27:58+00:00"
   },
   "bunq": {
    "type": "recruitee",
-   "count": 20,
+   "count": 21,
    "kept_nl_non_senior": 7,
-   "previous_count": 21,
-   "checked": "2026-12-14T23:11:07+00:00",
+   "previous_count": 20,
+   "checked": "2026-12-16T01:27:58+00:00",
    "status": "ok",
    "message": "",
-   "last_ok": "2026-12-14T23:11:07+00:00"
+   "last_ok": "2026-12-16T01:27:58+00:00"
   }
  },
  "manual": {
