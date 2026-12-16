@@ -1,290 +1,218 @@
 [
  {
-  "id": "sitecore:ASML:J-00355915",
-  "company": "ASML",
-  "title": "Computer Systems and Linux Engineer",
-  "url": "https://www.asml.com/en/careers/find-your-job/computer-systems-and-linux-engineer-j00355915",
-  "location": "Eindhoven, Netherlands",
-  "posted": "2026-12-15",
-  "source": "sitecore"
- },
- {
-  "id": "sitecore:ASML:J-00355896",
-  "company": "ASML",
-  "title": "EUV Electrical engineer",
-  "url": "https://www.asml.com/en/careers/find-your-job/euv-electrical-engineer-j00355896",
-  "location": "Veldhoven, Netherlands",
-  "posted": "2026-12-15",
-  "source": "sitecore"
- },
- {
-  "id": "sitecore:ASML:J-00355906",
-  "company": "ASML",
-  "title": "EUV MSD engineer",
-  "url": "https://www.asml.com/en/careers/find-your-job/euv-msd-engineer-j00355906",
-  "location": "Veldhoven, Netherlands",
-  "posted": "2026-12-15",
-  "source": "sitecore"
- },
- {
-  "id": "sitecore:ASML:J-00354391",
-  "company": "ASML",
-  "title": "Innovation Management | Datascience internship: innovation partnerships & incentives",
-  "url": "https://www.asml.com/en/careers/find-your-job/innovation-management--datascience-internship-innovation-partnerships-incentives-j00354391",
-  "location": "Veldhoven, Netherlands",
-  "posted": "2026-12-15",
-  "source": "sitecore"
- },
- {
-  "id": "sitecore:ASML:J-00355867",
-  "company": "ASML",
-  "title": "MDU DUV Body & Infra Electrical Engineer",
-  "url": "https://www.asml.com/en/careers/find-your-job/mdu-duv-body-infra-electrical-engineer-j00355867",
-  "location": "Veldhoven, Netherlands",
-  "posted": "2026-12-15",
-  "source": "sitecore"
- },
- {
-  "id": "sitecore:ASML:J-00355874",
-  "company": "ASML",
-  "title": "MDU Wafer Table IB Mechatronics Engineer/MDU Wafer Table IB Analyst",
-  "url": "https://www.asml.com/en/careers/find-your-job/mdu-wafer-table-ib-mechatronics-engineermdu-wafer-table-ib-analyst-j00355874",
-  "location": "Veldhoven, Netherlands",
-  "posted": "2026-12-15",
-  "source": "sitecore"
- },
- {
-  "id": "sitecore:ASML:J-00355824",
-  "company": "ASML",
-  "title": "Mechatronics engineers - YieldStar Wafer Stage",
-  "url": "https://www.asml.com/en/careers/find-your-job/mechatronics-engineers-yieldstar-wafer-stage-j00355824",
-  "location": "Veldhoven, Netherlands",
-  "posted": "2026-12-15",
-  "source": "sitecore"
- },
- {
-  "id": "sitecore:ASML:J-00355909",
-  "company": "ASML",
-  "title": "Optical design & integration engineer",
-  "url": "https://www.asml.com/en/careers/find-your-job/optical-design-integration-engineer-j00355909",
-  "location": "Veldhoven, Netherlands",
-  "posted": "2026-12-15",
-  "source": "sitecore"
- },
- {
-  "id": "sitecore:ASML:J-00355913",
-  "company": "ASML",
-  "title": "Physics & optical systems engineer",
-  "url": "https://www.asml.com/en/careers/find-your-job/physics-optical-systems-engineer-j00355913",
-  "location": "Veldhoven, Netherlands",
-  "posted": "2026-12-15",
-  "source": "sitecore"
- },
- {
-  "id": "sitecore:ASML:J-00355822",
-  "company": "ASML",
-  "title": "Platform Software Engineer VCP",
-  "url": "https://www.asml.com/en/careers/find-your-job/platform-software-engineer-vcp-j00355822",
-  "location": "Veldhoven, Netherlands",
-  "posted": "2026-12-15",
-  "source": "sitecore"
- },
- {
-  "id": "sitecore:ASML:J-00355862",
-  "company": "ASML",
-  "title": "Power Electronics Design Engineer",
-  "url": "https://www.asml.com/en/careers/find-your-job/power-electronics-design-engineer-j00355862",
-  "location": "Veldhoven, Netherlands",
-  "posted": "2026-12-15",
-  "source": "sitecore"
- },
- {
-  "id": "sitecore:ASML:J-00355866",
-  "company": "ASML",
-  "title": "Simulation Experts",
-  "url": "https://www.asml.com/en/careers/find-your-job/simulation-experts-j00355866",
-  "location": "Veldhoven, Netherlands",
-  "posted": "2026-12-15",
-  "source": "sitecore"
- },
- {
-  "id": "sitecore:ASML:J-00353881",
-  "company": "ASML",
-  "title": "Software Design Engineer - Leveling",
-  "url": "https://www.asml.com/en/careers/find-your-job/software-design-engineer-leveling-j00353881",
-  "location": "Veldhoven, Netherlands",
-  "posted": "2026-12-15",
-  "source": "sitecore"
- },
- {
-  "id": "sitecore:ASML:J-00355823",
-  "company": "ASML",
-  "title": "Software Engineer for Ecosystem Integration",
-  "url": "https://www.asml.com/en/careers/find-your-job/software-engineer-for-ecosystem-integration-j00355823",
-  "location": "Veldhoven, Netherlands",
-  "posted": "2026-12-15",
-  "source": "sitecore"
- },
- {
-  "id": "sitecore:ASML:J-00357849",
-  "company": "ASML",
-  "title": "TF LAB SPC Engineer",
-  "url": "https://www.asml.com/en/careers/find-your-job/tf-lab-spc-engineer-j00357849",
-  "location": "Veldhoven, Netherlands",
-  "posted": "2026-12-15",
-  "source": "sitecore"
- },
- {
-  "id": "greenhouse:Bloomreach:8487128",
-  "company": "Bloomreach",
-  "title": "Sales Development Representative (DACH)",
-  "url": "https://job-boards.greenhouse.io/bloomreach/jobs/8487128",
-  "location": "The Netherlands",
-  "posted": "2026-12-15",
+  "id": "greenhouse:Adyen:8456320",
+  "company": "Adyen",
+  "title": "HR Business Partner - Operations",
+  "url": "https://job-boards.greenhouse.io/adyen/jobs/8456320",
+  "location": "Amsterdam",
+  "posted": "2026-12-16",
   "source": "greenhouse"
  },
  {
-  "id": "smartrecruiters:Bosch:744000167304165",
-  "company": "Bosch",
-  "title": "Commercial Operations Specialist",
-  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167304165",
-  "location": "Tilburg, NL",
-  "posted": "2026-12-15",
+  "id": "sitecore:ASML:J-00344311",
+  "company": "ASML",
+  "title": "Data Science Internship: Industrialize Robust Design AI agent",
+  "url": "https://www.asml.com/en/careers/find-your-job/data-science-internship-industrialize-robust-design-ai-agent-j00344311",
+  "location": "Veldhoven, Netherlands",
+  "posted": "2026-12-16",
+  "source": "sitecore"
+ },
+ {
+  "id": "sitecore:ASML:J-00358679",
+  "company": "ASML",
+  "title": "Data Science | Industrial Engineering internship: AI and automation",
+  "url": "https://www.asml.com/en/careers/find-your-job/data-science--industrial-engineering-internship-ai-and-automation-j00358679",
+  "location": "Veldhoven, Netherlands",
+  "posted": "2026-12-16",
+  "source": "sitecore"
+ },
+ {
+  "id": "sitecore:ASML:J-00355272",
+  "company": "ASML",
+  "title": "Domain Architect Low Code & No Code Automation",
+  "url": "https://www.asml.com/en/careers/find-your-job/domain-architect-low-code-no-code-automation-j00355272",
+  "location": "Veldhoven, Netherlands",
+  "posted": "2026-12-16",
+  "source": "sitecore"
+ },
+ {
+  "id": "sitecore:ASML:J-00359828",
+  "company": "ASML",
+  "title": "Finance internship: Tax & Technology",
+  "url": "https://www.asml.com/en/careers/find-your-job/finance-internship-tax-technology-j00359828",
+  "location": "Veldhoven, Netherlands",
+  "posted": "2026-12-16",
+  "source": "sitecore"
+ },
+ {
+  "id": "recruitee:BIMcollab:2874725",
+  "company": "BIMcollab",
+  "title": "HR Adviseur",
+  "url": "https://jobs.bimcollab.com/o/hr-adviseur",
+  "location": "Eindhoven, Noord-Brabant, Netherlands, NL",
+  "posted": "2026-12-16",
+  "source": "recruitee"
+ },
+ {
+  "id": "jibe:Booking.com:32253",
+  "company": "Booking.com",
+  "title": "Executive Business Partner",
+  "url": "https://jobs.booking.com/booking/jobs/32253",
+  "location": "Amsterdam, Netherlands",
+  "posted": "2026-12-16",
+  "source": "jibe"
+ },
+ {
+  "id": "jibe:Booking.com:13402",
+  "company": "Booking.com",
+  "title": "Full Stack Software Engineer II",
+  "url": "https://jobs.booking.com/booking/jobs/13402",
+  "location": "Amsterdam, Netherlands",
+  "posted": "2026-12-16",
+  "source": "jibe"
+ },
+ {
+  "id": "greenhouse:Databricks:8988324002",
+  "company": "Databricks",
+  "title": "Solutions Architect, CustomerLake",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8988324002",
+  "location": "Amsterdam, Netherlands",
+  "posted": "2026-12-16",
+  "source": "greenhouse"
+ },
+ {
+  "id": "smartrecruiters:KPN:744000167455805",
+  "company": "KPN",
+  "title": "Specialist administratie",
+  "url": "https://jobs.smartrecruiters.com/KPN/744000167455805",
+  "location": "Rotterdam, NL",
+  "posted": "2026-12-16",
   "source": "smartrecruiters"
  },
  {
-  "id": "html:DAF Trucks:bachelor-internship-credit-process-analyst",
-  "company": "DAF Trucks",
-  "title": "Bachelor Internship: Credit Process Analyst",
-  "url": "https://www.daf.com/en/working-at-daf/vacancies/bachelor-internship-credit-process-analyst",
-  "location": "Eindhoven (NL)",
+  "id": "html:Prodrive Technologies:electronics-engineer-product-owner-lifecycle-management-lcm",
+  "company": "Prodrive Technologies",
+  "title": "Electronics Engineer - Product Owner",
+  "url": "https://careers.prodrive-technologies.com/vacancies/electronics-engineer-product-owner-lifecycle-management-lcm",
+  "location": "The Netherlands - Eindhoven",
   "posted": null,
   "source": "html"
  },
  {
-  "id": "html:DAF Trucks:it-quality-officer",
-  "company": "DAF Trucks",
-  "title": "IT Quality Officer",
-  "url": "https://www.daf.com/en/working-at-daf/vacancies/it-quality-officer",
-  "location": "Eindhoven (NL)",
+  "id": "html:Prodrive Technologies:electronics-engineer-npi",
+  "company": "Prodrive Technologies",
+  "title": "Electronics Engineer NPI",
+  "url": "https://careers.prodrive-technologies.com/vacancies/electronics-engineer-npi",
+  "location": "The Netherlands - Eindhoven",
   "posted": null,
   "source": "html"
  },
  {
-  "id": "html:DAF Trucks:production-engineer-truck-assemblage",
-  "company": "DAF Trucks",
-  "title": "Production Engineer Truck Assemblage",
-  "url": "https://www.daf.com/en/working-at-daf/vacancies/production-engineer-truck-assemblage",
-  "location": "Eindhoven (NL)",
+  "id": "html:Prodrive Technologies:production-quality-engineer-pcba",
+  "company": "Prodrive Technologies",
+  "title": "Production Quality Engineer PCBA",
+  "url": "https://careers.prodrive-technologies.com/vacancies/production-quality-engineer-pcba",
+  "location": "The Netherlands - Eindhoven",
   "posted": null,
   "source": "html"
  },
  {
-  "id": "html:DAF Trucks:supervisor-operations-truckfabriek",
-  "company": "DAF Trucks",
-  "title": "Supervisor Operations Truckfabriek",
-  "url": "https://www.daf.com/en/working-at-daf/vacancies/supervisor-operations-truckfabriek",
-  "location": "Eindhoven (NL)",
+  "id": "html:Prodrive Technologies:test-engineer-ev-charging",
+  "company": "Prodrive Technologies",
+  "title": "Test Engineer- EV charging",
+  "url": "https://careers.prodrive-technologies.com/vacancies/test-engineer-ev-charging",
+  "location": "The Netherlands - Eindhoven",
   "posted": null,
   "source": "html"
  },
  {
-  "id": "html:ING:47798313024",
-  "company": "ING",
-  "title": "HR Talent Data Analyst",
-  "url": "https://careers.ing.com/en/job/amsterdam/hr-talent-data-analyst/3121/47798313024",
-  "location": "Amsterdam, Netherlands",
+  "id": "ashby:Prosus:0e900995-e270-4dbd-9c92-448af821b442",
+  "company": "Prosus",
+  "title": "AI Automation Intern (Sustainability)",
+  "url": "https://jobs.ashbyhq.com/prosus/0e900995-e270-4dbd-9c92-448af821b442",
+  "location": "Amsterdam / Netherlands (remote)",
+  "posted": "2026-12-16",
+  "source": "ashby"
+ },
+ {
+  "id": "html:Ridder:interim-management-assistent",
+  "company": "Ridder",
+  "title": "Interim Management Assistent",
+  "url": "https://ridder.com/about-us/careers/detail/interim-management-assistent",
+  "location": "Harderwijk, Netherlands",
   "posted": null,
   "source": "html"
  },
  {
-  "id": "html:ING:47802569984",
-  "company": "ING",
-  "title": "Internship ING Global Events & Experiences - Global Communications, Brand and MarCom",
-  "url": "https://careers.ing.com/en/job/amsterdam/internship-ing-global-events-and-experiences-global-communications-brand-and-marcom/3121/47802569984",
-  "location": "Amsterdam, Netherlands",
-  "posted": null,
-  "source": "html"
- },
- {
-  "id": "html:ING:47792745344",
-  "company": "ING",
-  "title": "Stagiaire Fraude NL-5",
-  "url": "https://careers.ing.com/en/job/leeuwarden/stagiaire-fraude-nl-5/3121/47792745344",
-  "location": "Leeuwarden, Netherlands",
-  "posted": null,
-  "source": "html"
- },
- {
-  "id": "workday:NXP:R-10064096",
-  "company": "NXP",
-  "title": "Digital Verification Engineer Intern",
-  "url": "https://nxp.myworkdayjobs.com/careers/job/Nijmegen/Digital-Verification-Engineer-Intern_R-10064096",
-  "location": "Nijmegen (Netherlands)",
+  "id": "workday:Signify:367517",
+  "company": "Signify",
+  "title": "Legal Compliance Intern",
+  "url": "https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Amsterdam/Legal-Compliance-Intern_367517",
+  "location": "Amsterdam, North Holland, Netherlands",
   "posted": "2026-12-16",
   "source": "workday"
  },
  {
-  "id": "workday:Philips:587984",
-  "company": "Philips",
-  "title": "BBL Production Worker",
-  "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Best/BBL-Production-Worker_587984",
-  "location": "Best, Noord-Brabant, Netherlands",
-  "posted": "2026-12-15",
-  "source": "workday"
- },
- {
-  "id": "workday:Philips:593356",
-  "company": "Philips",
-  "title": "Data Governance Leader",
-  "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Amsterdam/Data-Governance-Leader_593356-2",
-  "location": "Amsterdam, Noord-Holland, Netherlands (+1 more)",
-  "posted": "2026-12-15",
-  "source": "workday"
- },
- {
-  "id": "workday:Philips:595447",
-  "company": "Philips",
-  "title": "Global SME - People & Technology Solutions",
-  "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Global-SME----People---Technology-Solutions_595447-1",
-  "location": "Eindhoven, Noord-Brabant, Netherlands",
-  "posted": "2026-12-15",
-  "source": "workday"
- },
- {
-  "id": "html:Prodrive Technologies:electronics-architect",
-  "company": "Prodrive Technologies",
+  "id": "html:Sioux Technologies:357791",
+  "company": "Sioux Technologies",
   "title": "Electronics Architect",
-  "url": "https://careers.prodrive-technologies.com/vacancies/electronics-architect",
-  "location": "The Netherlands - Eindhoven",
+  "url": "https://vacancy.sioux.eu/vacancies/vacancy_electronics_architect_357791_31.html",
+  "location": "Eindhoven",
   "posted": null,
   "source": "html"
  },
  {
-  "id": "html:Prodrive Technologies:hr-business-partner",
-  "company": "Prodrive Technologies",
-  "title": "HR Business Partner",
-  "url": "https://careers.prodrive-technologies.com/vacancies/hr-business-partner",
-  "location": "The Netherlands - Eindhoven",
+  "id": "html:Sioux Technologies:357804",
+  "company": "Sioux Technologies",
+  "title": "High-Voltage Hardware Designer",
+  "url": "https://vacancy.sioux.eu/vacancies/vacancy_high_voltage_hardware_designer_357804_31.html",
+  "location": "Eindhoven",
   "posted": null,
   "source": "html"
  },
  {
-  "id": "html:Prodrive Technologies:production-planner-assembly",
-  "company": "Prodrive Technologies",
-  "title": "Production Planner Assembly",
-  "url": "https://careers.prodrive-technologies.com/vacancies/production-planner-assembly",
-  "location": "The Netherlands - Eindhoven",
+  "id": "html:Sioux Technologies:357794",
+  "company": "Sioux Technologies",
+  "title": "High-Voltage System Architect",
+  "url": "https://vacancy.sioux.eu/vacancies/vacancy_high_voltage_system_architect_357794_31.html",
+  "location": "Eindhoven",
   "posted": null,
   "source": "html"
  },
  {
-  "id": "getnoticed:VDL:9322",
-  "company": "VDL",
-  "title": "Electronics Architect",
-  "url": "https://www.werkenbijvdl.nl/en/vacancies/9322/electronics-architect-3",
-  "location": "Eindhoven, Nederland",
-  "posted": "2026-12-15",
-  "source": "getnoticed"
+  "id": "workday:Thales:R0349863",
+  "company": "Thales",
+  "title": "Infrastructure Engineer",
+  "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/Infrastructure-Engineer---Network---Security_R0349863",
+  "location": "Hengelo (Netherlands)",
+  "posted": "2026-12-16",
+  "source": "workday"
+ },
+ {
+  "id": "workday:Thales:R0351726",
+  "company": "Thales",
+  "title": "Pre-Sales Consultant IAM",
+  "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Amersfoort-CDI/Pre-Sales-Consultant-IAM_R0351726",
+  "location": "Amersfoort CDI (Netherlands)",
+  "posted": "2026-12-16",
+  "source": "workday"
+ },
+ {
+  "id": "workday:Thales:R0351782",
+  "company": "Thales",
+  "title": "Solution IVVQ Engineer",
+  "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/Solution-IVVQ-Engineer_R0351782",
+  "location": "Hengelo (Netherlands)",
+  "posted": "2026-12-16",
+  "source": "workday"
+ },
+ {
+  "id": "recruitee:Vesper:2874411",
+  "company": "Vesper",
+  "title": "Product Management (Data) - Part-time (Temporary, up to 6 months)",
+  "url": "https://jobs.vespertool.com/o/product-management-data-part-time-temporary-up-to-6-months",
+  "location": "Amsterdam, Noord-Holland, Netherlands, NL",
+  "posted": "2026-12-16",
+  "source": "recruitee"
  }
 ]
