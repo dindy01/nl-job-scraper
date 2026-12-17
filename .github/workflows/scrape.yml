@@ -3,6 +3,7 @@ name: scrape
 on:
   schedule:
     - cron: "30 5 * * 1-5"     # Mon-Fri 05:30 UTC
+    - cron: "17 1 * * 1-5"     # extra early slot: GitHub often starts scheduled runs hours late
   workflow_dispatch:
 
 permissions:
