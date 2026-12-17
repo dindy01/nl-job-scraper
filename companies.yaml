@@ -130,7 +130,14 @@ companies:
     facets: {Country: ["1ece61cb100301ee521400047941651f"]}   # The Netherlands
     location_hint: Netherlands
     nl_only: true
-    verified: 2026-12-04
+    # Workday 429s the GitHub runner every day since 4 Dec 2026; rabobank.jobs' own
+    # sitemap lists every job (all countries, no locations) with the same JR_ ids.
+    sitemap_fallback:
+      url: https://rabobank.jobs/sitemap.xml
+      pattern: "/(?:en/job|nl/vacature)/(?P<slug>[a-z0-9-]+)/(?P<id>JR_\\d+)/?$"
+      prefer: /en/job/
+      location: "Location unknown (Rabobank sitemap, may be outside NL)"
+    verified: 2026-12-17
 
   - name: Databricks
     type: greenhouse

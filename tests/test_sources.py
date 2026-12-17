@@ -233,3 +233,26 @@ def test_workday_without_fallback_raises():
     company = {k: v for k, v in PHENOM_COMPANY.items() if k != "phenom"}
     with pytest.raises(requests.HTTPError):
         workday.fetch(company, http)
+
+
+RABO_COMPANY = {"name": "Rabobank", "host": "rabobank.wd3.myworkdayjobs.com", "tenant": "rabobank",
+                "site": "jobs", "nl_only": True,
+                "sitemap_fallback": {"url": "https://rabobank.jobs/sitemap.xml",
+                                     "pattern": r"/(?:en/job|nl/vacature)/(?P<slug>[a-z0-9-]+)/(?P<id>JR_\d+)/?$",
+                                     "prefer": "/en/job/", "location": "Location unknown"}}
+
+
+def test_workday_falls_back_to_sitemap_on_429():
+    import requests
+    err = requests.HTTPError("429 Client Error: Too Many Requests")
+    http = FakeHttp({"/wday/cxs/": err, "rabobank.jobs/sitemap.xml": fixture_text("sitemap_rabobank.xml")})
+    company = dict(RABO_COMPANY)
+    jobs = workday.fetch(company, http)
+    check(jobs, "workday", "Rabobank", 2)   # nl+en copies merged, Portuguese postings and non-job URLs dropped
+    by_id = {j["id"]: j for j in jobs}
+    # same ids as the Workday API, so already-seen jobs don't come back as new
+    assert set(by_id) == {"workday:Rabobank:JR_00148785", "workday:Rabobank:JR_00149238"}
+    de = by_id["workday:Rabobank:JR_00148785"]
+    assert de["url"] == "https://rabobank.jobs/en/job/junior-data-engineer-ecp/JR_00148785/"
+    assert de["title"] == "Junior data engineer ecp" and de["posted"] == "2026-12-15"
+    assert "sitemap fallback" in company["_via"] and "429" in company["_via"]

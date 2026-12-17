@@ -16,16 +16,63 @@ MAX_JOBS = 2000
 
 
 def fetch(company: dict, http) -> list[dict]:
-    """Workday first; if it fails and the company has a Phenom front end, use that."""
+    """Workday first; if it fails, use the company's Phenom front end or its
+    careers-site sitemap (whichever is configured)."""
     try:
         return fetch_workday(company, http)
     except Exception as exc:
-        if not company.get("phenom"):
-            raise
-        from . import phenom
-        jobs = phenom.fetch(company, http)
-        company["_via"] = f"via Phenom fallback (Workday failed: {type(exc).__name__}: {str(exc)[:80]})"
-        return jobs
+        why = f"Workday failed: {type(exc).__name__}: {str(exc)[:80]}"
+        if company.get("phenom"):
+            from . import phenom
+            jobs = phenom.fetch(company, http)
+            company["_via"] = f"via Phenom fallback ({why})"
+            return jobs
+        if company.get("sitemap_fallback"):
+            jobs = fetch_sitemap_fallback(company, http)
+            company["_via"] = f"via sitemap fallback, locations unknown ({why})"
+            return jobs
+        raise
+
+
+# Words that mark a Rabobank-style sitemap slug as a Latin-American posting
+# (the sitemap has every country and no locations).
+FOREIGN_SLUG_RE = re.compile(
+    r"(?:^|-)(estagi\w*|estagio|analista|gerente|practicante|arquitet\w*|coordenador\w*|"
+    r"especialista|assistente|desenvolvedor\w*|engenheir\w*|pleno|ejecutiv\w*|"
+    r"superintendente|consultor|tecnico|supervisor-de)(?:-|$)", re.I)
+
+
+def fetch_sitemap_fallback(company: dict, http) -> list[dict]:
+    """Job URLs from the employer's own sitemap, keyed by the Workday req id so
+    seen-ids stay the same as with the Workday API.
+
+    companies.yaml: sitemap_fallback: {url: ..., pattern: regex with named groups
+    `slug` and `id`, prefer: substring of the URL to keep when an id appears twice}.
+    """
+    cfg = company["sitemap_fallback"]
+    xml = http.get_text(cfg["url"])
+    pat = re.compile(cfg["pattern"])
+    prefer = cfg.get("prefer", "")
+    best: dict[str, tuple[str, str, str | None]] = {}
+    for block in re.findall(r"<url>(.*?)</url>", xml, re.S):
+        loc_m = re.search(r"<loc>\s*([^<]+?)\s*</loc>", block)
+        if not loc_m:
+            continue
+        url = loc_m.group(1)
+        m = pat.search(url)
+        if not m:
+            continue
+        slug, job_id = m.group("slug"), m.group("id")
+        if FOREIGN_SLUG_RE.search(slug):
+            continue
+        lastmod = re.search(r"<lastmod>([^<]+)</lastmod>", block)
+        if job_id not in best or (prefer and prefer in url and prefer not in best[job_id][1]):
+            best[job_id] = (slug, url, lastmod.group(1) if lastmod else None)
+    from ..models import iso_date
+    hint = cfg.get("location", "Location unknown - check")
+    return [make_job(SOURCE, company["name"], job_id, slug.replace("-", " ").strip().capitalize(),
+                     url, hint, iso_date(lastmod))
+            for job_id, (slug, url, lastmod) in best.items()]
 
 
 def fetch_workday(company: dict, http) -> list[dict]:
