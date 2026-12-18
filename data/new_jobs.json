@@ -1,119 +1,119 @@
 [
  {
-  "id": "smartrecruiters:Bosch:744000167696489",
+  "id": "greenhouse:Adyen:8201457",
+  "company": "Adyen",
+  "title": "AML Compliance Officer Customer Risk",
+  "url": "https://job-boards.greenhouse.io/adyen/jobs/8201457",
+  "location": "Amsterdam",
+  "posted": "2026-10-28",
+  "source": "greenhouse"
+ },
+ {
+  "id": "sitecore:ASML:J-00362634",
+  "company": "ASML",
+  "title": "Electrical design engineer",
+  "url": "https://www.asml.com/en/careers/find-your-job/electrical-design-engineer-j00362634",
+  "location": "Veldhoven, Netherlands",
+  "posted": "2026-12-18",
+  "source": "sitecore"
+ },
+ {
+  "id": "sitecore:ASML:J-00352810",
+  "company": "ASML",
+  "title": "UVM Verification Engineer",
+  "url": "https://www.asml.com/en/careers/find-your-job/uvm-verification-engineer-j00352810",
+  "location": "Eindhoven, Netherlands",
+  "posted": "2026-12-18",
+  "source": "sitecore"
+ },
+ {
+  "id": "smartrecruiters:Bosch:744000167849693",
+  "company": "Bosch",
+  "title": "Commercial Operations Specialist",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167849693",
+  "location": "Tilburg, NL",
+  "posted": "2026-12-18",
+  "source": "smartrecruiters"
+ },
+ {
+  "id": "smartrecruiters:Bosch:744000167851959",
   "company": "Bosch",
   "title": "Facility Engineer – Electrotechnicus",
-  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167696489",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167851959",
   "location": "Tilburg, NL",
-  "posted": "2026-12-17",
+  "posted": "2026-12-18",
   "source": "smartrecruiters"
  },
  {
-  "id": "html:DAF Trucks:engineer-werktuigbouw-sites-buildings",
+  "id": "smartrecruiters:Bosch:744000167842060",
+  "company": "Bosch",
+  "title": "Stage / Afstudeeropdracht | Business Line Remote Monitoring & Connectivity",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167842060",
+  "location": "Nieuwegein, NL",
+  "posted": "2026-12-18",
+  "source": "smartrecruiters"
+ },
+ {
+  "id": "html:DAF Trucks:bachelor-master-internship-or-graduation-assignment-tooling-support-engineer",
   "company": "DAF Trucks",
-  "title": "Engineer Werktuigbouw Sites & Buildings",
-  "url": "https://www.daf.com/en/working-at-daf/vacancies/engineer-werktuigbouw-sites-buildings",
+  "title": "Bachelor/Master Internship or Graduation Assignment: Tooling support engineer",
+  "url": "https://www.daf.com/en/working-at-daf/vacancies/bachelor-master-internship-or-graduation-assignment-tooling-support-engineer",
   "location": "Eindhoven (NL)",
   "posted": null,
   "source": "html"
  },
  {
-  "id": "html:DAF Trucks:hbo-wo-internship-–-arxml-converter-script",
+  "id": "html:DAF Trucks:bachelor-master-internship-arxml-converter-script",
   "company": "DAF Trucks",
-  "title": "HBO/WO Internship – ARXML Converter Script",
-  "url": "https://www.daf.com/en/working-at-daf/vacancies/hbo-wo-internship-–-arxml-converter-script",
+  "title": "Bachelor/Master Internship: ARXML Converter Script",
+  "url": "https://www.daf.com/en/working-at-daf/vacancies/bachelor-master-internship-arxml-converter-script",
   "location": "Eindhoven (NL)",
   "posted": null,
   "source": "html"
  },
  {
-  "id": "html:DAF Trucks:hbo-wo-internship-–-dynamic-system-exploration-part-ii",
+  "id": "html:DAF Trucks:intune-mecm-administrator",
   "company": "DAF Trucks",
-  "title": "HBO/WO Internship – Dynamic System Exploration Part II",
-  "url": "https://www.daf.com/en/working-at-daf/vacancies/hbo-wo-internship-–-dynamic-system-exploration-part-ii",
+  "title": "Intune & MECM Administrator",
+  "url": "https://www.daf.com/en/working-at-daf/vacancies/intune-mecm-administrator",
   "location": "Eindhoven (NL)",
   "posted": null,
   "source": "html"
  },
  {
-  "id": "html:ING:47846552064",
-  "company": "ING",
-  "title": "Internship: AI adoption consultant",
-  "url": "https://careers.ing.com/en/job/amsterdam/internship-ai-adoption-consultant/3121/47846552064",
-  "location": "Amsterdam, Netherlands",
-  "posted": null,
-  "source": "html"
- },
- {
-  "id": "html:ING:47856244864",
-  "company": "ING",
-  "title": "Product Owner for Savings",
-  "url": "https://careers.ing.com/en/job/amsterdam/product-owner-for-savings/3121/47856244864",
-  "location": "Amsterdam, Netherlands",
-  "posted": null,
-  "source": "html"
- },
- {
-  "id": "html:ING:47852039616",
-  "company": "ING",
-  "title": "Product Owner – Operational Excellence | Collections",
-  "url": "https://careers.ing.com/en/job/amsterdam/product-owner-operational-excellence-collections/3121/47852039616",
-  "location": "Multiple Locations",
-  "posted": null,
-  "source": "html"
- },
- {
-  "id": "smartrecruiters:KPN:744000167671605",
+  "id": "smartrecruiters:KPN:744000167827525",
   "company": "KPN",
-  "title": "Cloud Engineer/DevOps Engineer",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000167671605",
-  "location": "Amersfoort, NL",
-  "posted": "2026-12-17",
-  "source": "smartrecruiters"
- },
- {
-  "id": "smartrecruiters:KPN:744000167673059",
-  "company": "KPN",
-  "title": "Medior Platform Engineer OpenShift",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000167673059",
-  "location": "Amersfoort, NL",
-  "posted": "2026-12-17",
-  "source": "smartrecruiters"
- },
- {
-  "id": "smartrecruiters:KPN:744000167673799",
-  "company": "KPN",
-  "title": "Stage Legal",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000167673799",
+  "title": "Business Controller Grootzakelijk Platforms & Operations",
+  "url": "https://jobs.smartrecruiters.com/KPN/744000167827525",
   "location": "Rotterdam, NL",
-  "posted": "2026-12-17",
+  "posted": "2026-12-18",
   "source": "smartrecruiters"
  },
  {
-  "id": "workday:Philips:597042",
-  "company": "Philips",
-  "title": "Internship: Mechanical and Mechatronics Development",
-  "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Drachten/Internship--Mechanical-and-Mechatronics-Development_597042",
-  "location": "Drachten, Friesland, Netherlands",
-  "posted": "2026-12-17",
+  "id": "smartrecruiters:KPN:744000167858905",
+  "company": "KPN",
+  "title": "Meewerkstage Content Creator",
+  "url": "https://jobs.smartrecruiters.com/KPN/744000167858905",
+  "location": "Amsterdam, NL",
+  "posted": "2026-12-18",
+  "source": "smartrecruiters"
+ },
+ {
+  "id": "smartrecruiters:KPN:744000167840169",
+  "company": "KPN",
+  "title": "Stage AI Governance bij KPN",
+  "url": "https://jobs.smartrecruiters.com/KPN/744000167840169",
+  "location": "Amsterdam, NL",
+  "posted": "2026-12-18",
+  "source": "smartrecruiters"
+ },
+ {
+  "id": "workday:Thales:R0349061",
+  "company": "Thales",
+  "title": "Software System Engineer (AWW-FCS)",
+  "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/Software-System-Engineer--AWW-FCS-_R0349061",
+  "location": "Hengelo (Netherlands)",
+  "posted": "2026-12-18",
   "source": "workday"
- },
- {
-  "id": "html:Prodrive Technologies:data-engineer",
-  "company": "Prodrive Technologies",
-  "title": "Data Engineer",
-  "url": "https://careers.prodrive-technologies.com/vacancies/data-engineer",
-  "location": "The Netherlands - Eindhoven",
-  "posted": null,
-  "source": "html"
- },
- {
-  "id": "html:Sioux Technologies:357879",
-  "company": "Sioux Technologies",
-  "title": "Software Project Leader",
-  "url": "https://vacancy.sioux.eu/vacancies/vacancy_software_project_leader_357879_31.html",
-  "location": "Eindhoven",
-  "posted": null,
-  "source": "html"
  }
 ]
