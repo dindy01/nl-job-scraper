@@ -1,99 +1,117 @@
 [
  {
-  "id": "smartrecruiters:Bosch:744000167649929",
+  "id": "smartrecruiters:Bosch:744000167696489",
   "company": "Bosch",
-  "title": "Commercial Operations Specialist",
-  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167649929",
+  "title": "Facility Engineer – Electrotechnicus",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167696489",
   "location": "Tilburg, NL",
   "posted": "2026-12-17",
   "source": "smartrecruiters"
  },
  {
-  "id": "html:ING:47825003328",
+  "id": "html:DAF Trucks:engineer-werktuigbouw-sites-buildings",
+  "company": "DAF Trucks",
+  "title": "Engineer Werktuigbouw Sites & Buildings",
+  "url": "https://www.daf.com/en/working-at-daf/vacancies/engineer-werktuigbouw-sites-buildings",
+  "location": "Eindhoven (NL)",
+  "posted": null,
+  "source": "html"
+ },
+ {
+  "id": "html:DAF Trucks:hbo-wo-internship-–-arxml-converter-script",
+  "company": "DAF Trucks",
+  "title": "HBO/WO Internship – ARXML Converter Script",
+  "url": "https://www.daf.com/en/working-at-daf/vacancies/hbo-wo-internship-–-arxml-converter-script",
+  "location": "Eindhoven (NL)",
+  "posted": null,
+  "source": "html"
+ },
+ {
+  "id": "html:DAF Trucks:hbo-wo-internship-–-dynamic-system-exploration-part-ii",
+  "company": "DAF Trucks",
+  "title": "HBO/WO Internship – Dynamic System Exploration Part II",
+  "url": "https://www.daf.com/en/working-at-daf/vacancies/hbo-wo-internship-–-dynamic-system-exploration-part-ii",
+  "location": "Eindhoven (NL)",
+  "posted": null,
+  "source": "html"
+ },
+ {
+  "id": "html:ING:47846552064",
   "company": "ING",
-  "title": "Internship Portfoliomanagement Business Banking",
-  "url": "https://careers.ing.com/en/job/amsterdam/internship-portfoliomanagement-business-banking/3121/47825003328",
+  "title": "Internship: AI adoption consultant",
+  "url": "https://careers.ing.com/en/job/amsterdam/internship-ai-adoption-consultant/3121/47846552064",
   "location": "Amsterdam, Netherlands",
   "posted": null,
   "source": "html"
  },
  {
-  "id": "html:ING:47226064128",
+  "id": "html:ING:47856244864",
   "company": "ING",
-  "title": "Threat Engineer in Threat Management",
-  "url": "https://careers.ing.com/en/job/amsterdam/threat-engineer-in-threat-management/3121/47226064128",
+  "title": "Product Owner for Savings",
+  "url": "https://careers.ing.com/en/job/amsterdam/product-owner-for-savings/3121/47856244864",
   "location": "Amsterdam, Netherlands",
   "posted": null,
   "source": "html"
  },
  {
-  "id": "smartrecruiters:KPN:744000167642610",
+  "id": "html:ING:47852039616",
+  "company": "ING",
+  "title": "Product Owner – Operational Excellence | Collections",
+  "url": "https://careers.ing.com/en/job/amsterdam/product-owner-operational-excellence-collections/3121/47852039616",
+  "location": "Multiple Locations",
+  "posted": null,
+  "source": "html"
+ },
+ {
+  "id": "smartrecruiters:KPN:744000167671605",
   "company": "KPN",
-  "title": "Internship Shape the Future of Mobile Networks",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000167642610",
+  "title": "Cloud Engineer/DevOps Engineer",
+  "url": "https://jobs.smartrecruiters.com/KPN/744000167671605",
+  "location": "Amersfoort, NL",
+  "posted": "2026-12-17",
+  "source": "smartrecruiters"
+ },
+ {
+  "id": "smartrecruiters:KPN:744000167673059",
+  "company": "KPN",
+  "title": "Medior Platform Engineer OpenShift",
+  "url": "https://jobs.smartrecruiters.com/KPN/744000167673059",
+  "location": "Amersfoort, NL",
+  "posted": "2026-12-17",
+  "source": "smartrecruiters"
+ },
+ {
+  "id": "smartrecruiters:KPN:744000167673799",
+  "company": "KPN",
+  "title": "Stage Legal",
+  "url": "https://jobs.smartrecruiters.com/KPN/744000167673799",
   "location": "Rotterdam, NL",
   "posted": "2026-12-17",
   "source": "smartrecruiters"
  },
  {
-  "id": "smartrecruiters:KPN:744000167641740",
-  "company": "KPN",
-  "title": "Meewerkstage 5G & mobiele netwerken",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000167641740",
-  "location": "Rotterdam, NL",
-  "posted": "2026-12-17",
-  "source": "smartrecruiters"
- },
- {
-  "id": "smartrecruiters:KPN:744000167639932",
-  "company": "KPN",
-  "title": "Specialist administratie",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000167639932",
-  "location": "Rotterdam, NL",
-  "posted": "2026-12-17",
-  "source": "smartrecruiters"
- },
- {
-  "id": "smartrecruiters:KPN:744000167641690",
-  "company": "KPN",
-  "title": "Tech Talent Program",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000167641690",
-  "location": "Amsterdam, NL",
-  "posted": "2026-12-17",
-  "source": "smartrecruiters"
- },
- {
-  "id": "workday:Philips:596151",
+  "id": "workday:Philips:597042",
   "company": "Philips",
-  "title": "Usability Designer",
-  "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Usability-Designer_596151-1",
-  "location": "Best, Noord-Brabant, Netherlands (+1 more)",
+  "title": "Internship: Mechanical and Mechatronics Development",
+  "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Drachten/Internship--Mechanical-and-Mechatronics-Development_597042",
+  "location": "Drachten, Friesland, Netherlands",
   "posted": "2026-12-17",
   "source": "workday"
  },
  {
-  "id": "html:Prodrive Technologies:business-controller",
+  "id": "html:Prodrive Technologies:data-engineer",
   "company": "Prodrive Technologies",
-  "title": "Business Controller",
-  "url": "https://careers.prodrive-technologies.com/vacancies/business-controller",
+  "title": "Data Engineer",
+  "url": "https://careers.prodrive-technologies.com/vacancies/data-engineer",
   "location": "The Netherlands - Eindhoven",
   "posted": null,
   "source": "html"
  },
  {
-  "id": "html:Prodrive Technologies:junior-precision-mechanics-engineer",
-  "company": "Prodrive Technologies",
-  "title": "Precision Mechanics Engineer",
-  "url": "https://careers.prodrive-technologies.com/vacancies/junior-precision-mechanics-engineer",
-  "location": "The Netherlands - Eindhoven",
-  "posted": null,
-  "source": "html"
- },
- {
-  "id": "html:Sioux Technologies:357845",
+  "id": "html:Sioux Technologies:357879",
   "company": "Sioux Technologies",
-  "title": "Electronics Designer Power Supplies",
-  "url": "https://vacancy.sioux.eu/vacancies/vacancy_electronics_designer_power_supplies_357845_31.html",
+  "title": "Software Project Leader",
+  "url": "https://vacancy.sioux.eu/vacancies/vacancy_software_project_leader_357879_31.html",
   "location": "Eindhoven",
   "posted": null,
   "source": "html"
