@@ -1,191 +1,38 @@
 [
  {
-  "id": "sitecore:ASML:J-00358040",
+  "id": "sitecore:ASML:J-00362903",
   "company": "ASML",
-  "title": "CNC Manufacturing Specialist",
-  "url": "https://www.asml.com/en/careers/find-your-job/cnc-manufacturing-specialist-j00358040",
+  "title": "BBL mechatronica monteur niveau 3",
+  "url": "https://www.asml.com/en/careers/find-your-job/bbl-mechatronica-monteur-niveau-3-j00362903",
   "location": "Veldhoven, Netherlands",
-  "posted": "2026-12-21",
+  "posted": "2026-12-22",
   "source": "sitecore"
  },
  {
-  "id": "sitecore:ASML:J-00357072",
-  "company": "ASML",
-  "title": "Communications Internship: ASML Business Services (ABS)",
-  "url": "https://www.asml.com/en/careers/find-your-job/communications-internship-asml-business-services-abs-j00357072",
-  "location": "Veldhoven, Netherlands",
-  "posted": "2026-12-21",
-  "source": "sitecore"
- },
- {
-  "id": "html:ING:47961589312",
-  "company": "ING",
-  "title": "Change & Growth Consultant",
-  "url": "https://careers.ing.com/en/job/amsterdam/change-and-growth-consultant/3121/47961589312",
-  "location": "Amsterdam, Netherlands",
-  "posted": null,
-  "source": "html"
- },
- {
-  "id": "html:ING:47967440576",
-  "company": "ING",
-  "title": "Internship - Generative AI Product Testing",
-  "url": "https://careers.ing.com/en/job/amsterdam/internship-generative-ai-product-testing/3121/47967440576",
-  "location": "Amsterdam, Netherlands",
-  "posted": null,
-  "source": "html"
- },
- {
-  "id": "html:ING:47961590528",
-  "company": "ING",
-  "title": "Internship - Mechanical Engineering - AI-Ready Data Centre Cooling",
-  "url": "https://careers.ing.com/en/job/rotterdam/internship-mechanical-engineering-ai-ready-data-centre-cooling/3121/47961590528",
-  "location": "Rotterdam, Netherlands",
-  "posted": null,
-  "source": "html"
- },
- {
-  "id": "html:ING:47967441536",
-  "company": "ING",
-  "title": "Internship - Robust and Stable Evidence Retrieval in Retrieval-Augmented Generation",
-  "url": "https://careers.ing.com/en/job/amsterdam/internship-robust-and-stable-evidence-retrieval-in-retrieval-augmented-generation/3121/47967441536",
-  "location": "Amsterdam, Netherlands",
-  "posted": null,
-  "source": "html"
- },
- {
-  "id": "html:ING:47967440320",
-  "company": "ING",
-  "title": "Internship – Financial Risk Capital and Analysis",
-  "url": "https://careers.ing.com/en/job/amsterdam/internship-financial-risk-capital-and-analysis/3121/47967440320",
-  "location": "Amsterdam, Netherlands",
-  "posted": null,
-  "source": "html"
- },
- {
-  "id": "html:ING:47967441728",
-  "company": "ING",
-  "title": "Internship – Project Management - Sustainability & Circularity | CREFS NL",
-  "url": "https://careers.ing.com/en/job/amsterdam/internship-project-management-sustainability-and-circularity-crefs-nl/3121/47967441728",
-  "location": "Amsterdam, Netherlands",
-  "posted": null,
-  "source": "html"
- },
- {
-  "id": "html:ING:47967440448",
-  "company": "ING",
-  "title": "Meewerkstage Structured Acquisition Finance Small and Medium-sized Enterprise (SAF SME)",
-  "url": "https://careers.ing.com/en/job/amsterdam/meewerkstage-structured-acquisition-finance-small-and-medium-sized-enterprise-saf-sme/3121/47967440448",
-  "location": "Amsterdam, Netherlands",
-  "posted": null,
-  "source": "html"
- },
- {
-  "id": "html:ING:47967441792",
-  "company": "ING",
-  "title": "Stagiair Accountmanagement Private Banking NO",
-  "url": "https://careers.ing.com/en/job/zwolle/stagiair-accountmanagement-private-banking-no/3121/47967441792",
-  "location": "Zwolle, Netherlands",
-  "posted": null,
-  "source": "html"
- },
- {
-  "id": "smartrecruiters:KPN:744000168238900",
+  "id": "smartrecruiters:KPN:744000168505069",
   "company": "KPN",
-  "title": "Internship Shape the Future of Mobile Networks",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000168238900",
-  "location": "Rotterdam, NL",
-  "posted": "2026-12-21",
+  "title": "Medewerker Klantbehoud & Service",
+  "url": "https://jobs.smartrecruiters.com/KPN/744000168505069",
+  "location": "Amsterdam, NL",
+  "posted": "2026-12-22",
   "source": "smartrecruiters"
  },
  {
-  "id": "workday:NXP:R-10068398",
-  "company": "NXP",
-  "title": "Executive Recruitment Specialist (f/m/d)",
-  "url": "https://nxp.myworkdayjobs.com/careers/job/Munich/Executive-Recruitment-Specialist--f-m-d-_R-10068398",
-  "location": "Munich (+6 more) (Netherlands)",
+  "id": "smartrecruiters:KPN:744000168501165",
+  "company": "KPN",
+  "title": "XS4ALL Klantenservice",
+  "url": "https://jobs.smartrecruiters.com/KPN/744000168501165",
+  "location": "Amsterdam, NL",
   "posted": "2026-12-22",
-  "source": "workday"
+  "source": "smartrecruiters"
  },
  {
-  "id": "workday:Philips:597433",
-  "company": "Philips",
-  "title": "Intern",
-  "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Drachten/Intern_597433",
-  "location": "Drachten, Friesland, Netherlands",
-  "posted": "2026-12-21",
-  "source": "workday"
- },
- {
-  "id": "workday:Philips:597122",
-  "company": "Philips",
-  "title": "Internship System Test Automation",
-  "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Best/Internship-System-Test-Automation_597122",
-  "location": "Best, Noord-Brabant, Netherlands",
-  "posted": "2026-12-21",
-  "source": "workday"
- },
- {
-  "id": "workday:Philips:593344",
-  "company": "Philips",
-  "title": "Technologist & AD Project Leader X-Ray Components",
-  "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Best/Technologist---AD-Project-Leader-X-Ray-Components_593344",
-  "location": "Best, Noord-Brabant, Netherlands",
-  "posted": "2026-12-22",
-  "source": "workday"
- },
- {
-  "id": "html:Sioux Technologies:358152",
+  "id": "html:Sioux Technologies:358193",
   "company": "Sioux Technologies",
-  "title": "System Architect Mechatronics",
-  "url": "https://vacancy.sioux.eu/vacancies/vacancy_system_architect_mechatronics_358152_31.html",
+  "title": "Software Designer C++/C#/ Python",
+  "url": "https://vacancy.sioux.eu/vacancies/vacancy_software_designer_c_c_python_358193_31.html",
   "location": "Eindhoven",
   "posted": null,
   "source": "html"
- },
- {
-  "id": "workday:Thales:R0352474",
-  "company": "Thales",
-  "title": "Evaluating Thermal Infrared and Daylight Synthetic Video Generation Tools",
-  "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/Evaluating-Thermal-Infrared-and-Daylight-Synthetic-Video-Generation-Tools_R0352474",
-  "location": "Hengelo, Overijssel, 7554 RR (Netherlands)",
-  "posted": "2026-12-21",
-  "source": "workday"
- },
- {
-  "id": "workday:Thales:R0349284",
-  "company": "Thales",
-  "title": "Software Test Engineer (AWW-FCS )",
-  "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/Software-Test-Engineer--AWW-FCS--_R0349284",
-  "location": "Hengelo, Overijssel, 7554 RR (Netherlands)",
-  "posted": "2026-12-21",
-  "source": "workday"
- },
- {
-  "id": "workday:Thales:R0350592",
-  "company": "Thales",
-  "title": "SOFTWARE TEST ENGINEER (AWW-FCS)",
-  "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/SOFTWARE-TEST-ENGINEER--AWW-FCS-_R0350592",
-  "location": "Hengelo, Overijssel, 7554 RR (Netherlands)",
-  "posted": "2026-12-21",
-  "source": "workday"
- },
- {
-  "id": "workday:Thales:R0350346",
-  "company": "Thales",
-  "title": "Software Test Engineer (Team Obelisk)",
-  "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/Software-Test-Engineer--Team-Obelisk-_R0350346",
-  "location": "Hengelo, Overijssel, 7554 RR (Netherlands)",
-  "posted": "2026-12-21",
-  "source": "workday"
- },
- {
-  "id": "workday:Thales:R0352042",
-  "company": "Thales",
-  "title": "System Test Engineer",
-  "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/System-Test-Engineer_R0352042",
-  "location": "Hengelo, Overijssel, 7554 RR (Netherlands)",
-  "posted": "2026-12-21",
-  "source": "workday"
  }
 ]
