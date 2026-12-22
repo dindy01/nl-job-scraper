@@ -1,92 +1,191 @@
 [
  {
-  "id": "html:Allseas:1165564355",
-  "company": "Allseas",
-  "title": "CAD Engineer",
-  "url": "https://careers.allseas.com/job/DELFT-CAD-Engineer-ZH-2612-PA/1165564355/",
-  "location": "Delft-Cad, Netherlands",
-  "posted": null,
-  "source": "html"
- },
- {
-  "id": "sitecore:ASML:J-00359353",
+  "id": "sitecore:ASML:J-00358040",
   "company": "ASML",
-  "title": "Business Process Expert – Finance / SAP Revenue Accounting and Reporting (RAR)",
-  "url": "https://www.asml.com/en/careers/find-your-job/business-process-expert--finance--sap-revenue-accounting-and-reporting-rar-j00359353",
+  "title": "CNC Manufacturing Specialist",
+  "url": "https://www.asml.com/en/careers/find-your-job/cnc-manufacturing-specialist-j00358040",
   "location": "Veldhoven, Netherlands",
   "posted": "2026-12-21",
   "source": "sitecore"
  },
  {
-  "id": "sitecore:ASML:J-00361762",
+  "id": "sitecore:ASML:J-00357072",
   "company": "ASML",
-  "title": "Warehousing Data Analyst",
-  "url": "https://www.asml.com/en/careers/find-your-job/warehousing-data-analyst-j00361762",
-  "location": "Eindhoven, Netherlands",
+  "title": "Communications Internship: ASML Business Services (ABS)",
+  "url": "https://www.asml.com/en/careers/find-your-job/communications-internship-asml-business-services-abs-j00357072",
+  "location": "Veldhoven, Netherlands",
   "posted": "2026-12-21",
   "source": "sitecore"
  },
  {
-  "id": "smartrecruiters:Bosch:744000168178445",
-  "company": "Bosch",
-  "title": "Design & Implementation Engineer",
-  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168178445",
-  "location": "Tilburg, NL",
-  "posted": "2026-12-21",
-  "source": "smartrecruiters"
- },
- {
-  "id": "html:DAF Trucks:hbo-wo-internship-dynamic-system-exploration-part-ii",
-  "company": "DAF Trucks",
-  "title": "HBO/WO Internship: Dynamic System Exploration Part II",
-  "url": "https://www.daf.com/en/working-at-daf/vacancies/hbo-wo-internship-dynamic-system-exploration-part-ii",
-  "location": "Eindhoven (NL)",
-  "posted": null,
-  "source": "html"
- },
- {
-  "id": "html:DAF Trucks:logistics-operations-supervisor-truckfabriek",
-  "company": "DAF Trucks",
-  "title": "Logistics Operations Supervisor Truckfabriek",
-  "url": "https://www.daf.com/en/working-at-daf/vacancies/logistics-operations-supervisor-truckfabriek",
-  "location": "Eindhoven (NL)",
-  "posted": null,
-  "source": "html"
- },
- {
-  "id": "greenhouse:Databricks:8569531002",
-  "company": "Databricks",
-  "title": "Lakebase Sales Specialist, Benelux",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569531002",
+  "id": "html:ING:47961589312",
+  "company": "ING",
+  "title": "Change & Growth Consultant",
+  "url": "https://careers.ing.com/en/job/amsterdam/change-and-growth-consultant/3121/47961589312",
   "location": "Amsterdam, Netherlands",
-  "posted": "2026-12-21",
-  "source": "greenhouse"
+  "posted": null,
+  "source": "html"
  },
  {
-  "id": "smartrecruiters:KPN:744000168181429",
+  "id": "html:ING:47967440576",
+  "company": "ING",
+  "title": "Internship - Generative AI Product Testing",
+  "url": "https://careers.ing.com/en/job/amsterdam/internship-generative-ai-product-testing/3121/47967440576",
+  "location": "Amsterdam, Netherlands",
+  "posted": null,
+  "source": "html"
+ },
+ {
+  "id": "html:ING:47961590528",
+  "company": "ING",
+  "title": "Internship - Mechanical Engineering - AI-Ready Data Centre Cooling",
+  "url": "https://careers.ing.com/en/job/rotterdam/internship-mechanical-engineering-ai-ready-data-centre-cooling/3121/47961590528",
+  "location": "Rotterdam, Netherlands",
+  "posted": null,
+  "source": "html"
+ },
+ {
+  "id": "html:ING:47967441536",
+  "company": "ING",
+  "title": "Internship - Robust and Stable Evidence Retrieval in Retrieval-Augmented Generation",
+  "url": "https://careers.ing.com/en/job/amsterdam/internship-robust-and-stable-evidence-retrieval-in-retrieval-augmented-generation/3121/47967441536",
+  "location": "Amsterdam, Netherlands",
+  "posted": null,
+  "source": "html"
+ },
+ {
+  "id": "html:ING:47967440320",
+  "company": "ING",
+  "title": "Internship – Financial Risk Capital and Analysis",
+  "url": "https://careers.ing.com/en/job/amsterdam/internship-financial-risk-capital-and-analysis/3121/47967440320",
+  "location": "Amsterdam, Netherlands",
+  "posted": null,
+  "source": "html"
+ },
+ {
+  "id": "html:ING:47967441728",
+  "company": "ING",
+  "title": "Internship – Project Management - Sustainability & Circularity | CREFS NL",
+  "url": "https://careers.ing.com/en/job/amsterdam/internship-project-management-sustainability-and-circularity-crefs-nl/3121/47967441728",
+  "location": "Amsterdam, Netherlands",
+  "posted": null,
+  "source": "html"
+ },
+ {
+  "id": "html:ING:47967440448",
+  "company": "ING",
+  "title": "Meewerkstage Structured Acquisition Finance Small and Medium-sized Enterprise (SAF SME)",
+  "url": "https://careers.ing.com/en/job/amsterdam/meewerkstage-structured-acquisition-finance-small-and-medium-sized-enterprise-saf-sme/3121/47967440448",
+  "location": "Amsterdam, Netherlands",
+  "posted": null,
+  "source": "html"
+ },
+ {
+  "id": "html:ING:47967441792",
+  "company": "ING",
+  "title": "Stagiair Accountmanagement Private Banking NO",
+  "url": "https://careers.ing.com/en/job/zwolle/stagiair-accountmanagement-private-banking-no/3121/47967441792",
+  "location": "Zwolle, Netherlands",
+  "posted": null,
+  "source": "html"
+ },
+ {
+  "id": "smartrecruiters:KPN:744000168238900",
   "company": "KPN",
-  "title": "International IOT Sales Executive",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000168181429",
+  "title": "Internship Shape the Future of Mobile Networks",
+  "url": "https://jobs.smartrecruiters.com/KPN/744000168238900",
   "location": "Rotterdam, NL",
   "posted": "2026-12-21",
   "source": "smartrecruiters"
  },
  {
-  "id": "workday:NXP:R-10068035",
+  "id": "workday:NXP:R-10068398",
   "company": "NXP",
-  "title": "Technician Area 2",
-  "url": "https://nxp.myworkdayjobs.com/careers/job/Nijmegen/Technician-Area-2_R-10068035",
-  "location": "Nijmegen (Netherlands)",
+  "title": "Executive Recruitment Specialist (f/m/d)",
+  "url": "https://nxp.myworkdayjobs.com/careers/job/Munich/Executive-Recruitment-Specialist--f-m-d-_R-10068398",
+  "location": "Munich (+6 more) (Netherlands)",
+  "posted": "2026-12-22",
+  "source": "workday"
+ },
+ {
+  "id": "workday:Philips:597433",
+  "company": "Philips",
+  "title": "Intern",
+  "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Drachten/Intern_597433",
+  "location": "Drachten, Friesland, Netherlands",
   "posted": "2026-12-21",
   "source": "workday"
  },
  {
-  "id": "lever:TomTom:f5e19f71-f6aa-4d7b-8ef5-11237904ad39",
-  "company": "TomTom",
-  "title": "Legal Counsel",
-  "url": "https://jobs.eu.lever.co/tomtom/f5e19f71-f6aa-4d7b-8ef5-11237904ad39",
-  "location": "Amsterdam, The Netherlands, NL",
-  "posted": "2026-12-18",
-  "source": "lever"
+  "id": "workday:Philips:597122",
+  "company": "Philips",
+  "title": "Internship System Test Automation",
+  "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Best/Internship-System-Test-Automation_597122",
+  "location": "Best, Noord-Brabant, Netherlands",
+  "posted": "2026-12-21",
+  "source": "workday"
+ },
+ {
+  "id": "workday:Philips:593344",
+  "company": "Philips",
+  "title": "Technologist & AD Project Leader X-Ray Components",
+  "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Best/Technologist---AD-Project-Leader-X-Ray-Components_593344",
+  "location": "Best, Noord-Brabant, Netherlands",
+  "posted": "2026-12-22",
+  "source": "workday"
+ },
+ {
+  "id": "html:Sioux Technologies:358152",
+  "company": "Sioux Technologies",
+  "title": "System Architect Mechatronics",
+  "url": "https://vacancy.sioux.eu/vacancies/vacancy_system_architect_mechatronics_358152_31.html",
+  "location": "Eindhoven",
+  "posted": null,
+  "source": "html"
+ },
+ {
+  "id": "workday:Thales:R0352474",
+  "company": "Thales",
+  "title": "Evaluating Thermal Infrared and Daylight Synthetic Video Generation Tools",
+  "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/Evaluating-Thermal-Infrared-and-Daylight-Synthetic-Video-Generation-Tools_R0352474",
+  "location": "Hengelo, Overijssel, 7554 RR (Netherlands)",
+  "posted": "2026-12-21",
+  "source": "workday"
+ },
+ {
+  "id": "workday:Thales:R0349284",
+  "company": "Thales",
+  "title": "Software Test Engineer (AWW-FCS )",
+  "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/Software-Test-Engineer--AWW-FCS--_R0349284",
+  "location": "Hengelo, Overijssel, 7554 RR (Netherlands)",
+  "posted": "2026-12-21",
+  "source": "workday"
+ },
+ {
+  "id": "workday:Thales:R0350592",
+  "company": "Thales",
+  "title": "SOFTWARE TEST ENGINEER (AWW-FCS)",
+  "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/SOFTWARE-TEST-ENGINEER--AWW-FCS-_R0350592",
+  "location": "Hengelo, Overijssel, 7554 RR (Netherlands)",
+  "posted": "2026-12-21",
+  "source": "workday"
+ },
+ {
+  "id": "workday:Thales:R0350346",
+  "company": "Thales",
+  "title": "Software Test Engineer (Team Obelisk)",
+  "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/Software-Test-Engineer--Team-Obelisk-_R0350346",
+  "location": "Hengelo, Overijssel, 7554 RR (Netherlands)",
+  "posted": "2026-12-21",
+  "source": "workday"
+ },
+ {
+  "id": "workday:Thales:R0352042",
+  "company": "Thales",
+  "title": "System Test Engineer",
+  "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/System-Test-Engineer_R0352042",
+  "location": "Hengelo, Overijssel, 7554 RR (Netherlands)",
+  "posted": "2026-12-21",
+  "source": "workday"
  }
 ]
