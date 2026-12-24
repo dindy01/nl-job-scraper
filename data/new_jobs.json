@@ -1,200 +1,92 @@
 [
  {
-  "id": "sitecore:ASML:J-00358072",
+  "id": "sitecore:ASML:J-00357695",
   "company": "ASML",
-  "title": "MFS Safety Coach",
-  "url": "https://www.asml.com/en/careers/find-your-job/mfs-safety-coach-j00358072",
+  "title": "Business Administration | Finance internship: travel expense auditing",
+  "url": "https://www.asml.com/en/careers/find-your-job/business-administration--finance-internship-travel-expense-auditing-j00357695",
   "location": "Veldhoven, Netherlands",
   "posted": "2026-12-23",
   "source": "sitecore"
  },
  {
-  "id": "greenhouse:IMC Trading:5087619101",
-  "company": "IMC Trading",
-  "title": "Network Engineer",
-  "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5087619101",
-  "location": "Amsterdam, Netherlands",
+  "id": "sitecore:ASML:J-00356893",
+  "company": "ASML",
+  "title": "Law internship: Corporate & ESG",
+  "url": "https://www.asml.com/en/careers/find-your-job/law-internship-corporate-esg-j00356893",
+  "location": "Veldhoven, Netherlands",
   "posted": "2026-12-23",
-  "source": "greenhouse"
+  "source": "sitecore"
  },
  {
-  "id": "html:ING:41138339968",
+  "id": "html:DAF Trucks:compliance-officer-pfe",
+  "company": "DAF Trucks",
+  "title": "Compliance Officer PFE",
+  "url": "https://www.daf.com/en/working-at-daf/vacancies/compliance-officer-pfe",
+  "location": "Eindhoven (NL)",
+  "posted": null,
+  "source": "html"
+ },
+ {
+  "id": "recruitee:DeepHealth:2787175",
+  "company": "DeepHealth",
+  "title": "Data Privacy Compliance Specialist",
+  "url": "https://deephealth.recruitee.com/o/data-privacy-compliance-specialist",
+  "location": "Remote job, NL (remote)",
+  "posted": "2026-12-23",
+  "source": "recruitee"
+ },
+ {
+  "id": "html:ING:48026135744",
   "company": "ING",
-  "title": "Stage Klantcommunicatie Jeugd & Beleggen",
-  "url": "https://careers.ing.com/en/job/amsterdam/stage-klantcommunicatie-jeugd-and-beleggen/3121/41138339968",
+  "title": "Internship Model Validation, Agentic AI & Data Science Research",
+  "url": "https://careers.ing.com/en/job/amsterdam/internship-model-validation-agentic-ai-and-data-science-research/3121/48026135744",
   "location": "Amsterdam, Netherlands",
   "posted": null,
   "source": "html"
  },
  {
-  "id": "smartrecruiters:KPN:744000168706759",
+  "id": "smartrecruiters:KPN:744000168744880",
   "company": "KPN",
-  "title": "Business Controller Grootzakelijk Platforms & Operations",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000168706759",
+  "title": "International IOT Sales Executive",
+  "url": "https://jobs.smartrecruiters.com/KPN/744000168744880",
   "location": "Rotterdam, NL",
   "posted": "2026-12-23",
   "source": "smartrecruiters"
  },
  {
-  "id": "smartrecruiters:KPN:744000168704800",
-  "company": "KPN",
-  "title": "Business Controller ITS - Cloud & Platforms",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000168704800",
-  "location": "Rotterdam, NL",
-  "posted": "2026-12-23",
-  "source": "smartrecruiters"
- },
- {
-  "id": "smartrecruiters:KPN:744000168704474",
-  "company": "KPN",
-  "title": "Commercieel Klantadviseur",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000168704474",
-  "location": "Groningen, NL",
-  "posted": "2026-12-23",
-  "source": "smartrecruiters"
- },
- {
-  "id": "smartrecruiters:KPN:744000168719930",
-  "company": "KPN",
-  "title": "ICT stagiair(e) bij KPN Onsite Servicedesk in Diemen",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000168719930",
-  "location": "Diemen, NL",
-  "posted": "2026-12-23",
-  "source": "smartrecruiters"
- },
- {
-  "id": "smartrecruiters:KPN:744000168715876",
+  "id": "smartrecruiters:KPN:744000168751659",
   "company": "KPN",
   "title": "Internship Shape the Future of Mobile Networks",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000168715876",
+  "url": "https://jobs.smartrecruiters.com/KPN/744000168751659",
   "location": "Rotterdam, NL",
   "posted": "2026-12-23",
   "source": "smartrecruiters"
  },
  {
-  "id": "smartrecruiters:KPN:744000168706800",
-  "company": "KPN",
-  "title": "Medewerker Klantbehoud & Service",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000168706800",
-  "location": "Amsterdam, NL",
-  "posted": "2026-12-23",
-  "source": "smartrecruiters"
- },
- {
-  "id": "smartrecruiters:KPN:744000168719359",
-  "company": "KPN",
-  "title": "Meewerkstage 5G & mobiele netwerken",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000168719359",
-  "location": "Rotterdam, NL",
-  "posted": "2026-12-23",
-  "source": "smartrecruiters"
- },
- {
-  "id": "smartrecruiters:KPN:744000168719839",
-  "company": "KPN",
-  "title": "Meewerkstage KPN Experience Store Rotterdam",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000168719839",
-  "location": "Rotterdam, NL",
-  "posted": "2026-12-23",
-  "source": "smartrecruiters"
- },
- {
-  "id": "smartrecruiters:KPN:744000168717620",
-  "company": "KPN",
-  "title": "Meewerkstage KPN winkel Gouda",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000168717620",
-  "location": "Gouda, NL",
-  "posted": "2026-12-23",
-  "source": "smartrecruiters"
- },
- {
-  "id": "smartrecruiters:KPN:744000168705964",
-  "company": "KPN",
-  "title": "Rewards- en Functiewaarderingsadviseur",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000168705964",
-  "location": "Rotterdam, NL",
-  "posted": "2026-12-23",
-  "source": "smartrecruiters"
- },
- {
-  "id": "smartrecruiters:KPN:744000168700929",
-  "company": "KPN",
-  "title": "Sales & Support Specialist",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000168700929",
-  "location": "Enschede, NL",
-  "posted": "2026-12-23",
-  "source": "smartrecruiters"
- },
- {
-  "id": "smartrecruiters:KPN:744000168700249",
-  "company": "KPN",
-  "title": "Sales & Support Specialist",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000168700249",
-  "location": "Groningen, NL",
-  "posted": "2026-12-23",
-  "source": "smartrecruiters"
- },
- {
-  "id": "smartrecruiters:KPN:744000168715496",
-  "company": "KPN",
-  "title": "Stage Legal",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000168715496",
-  "location": "Rotterdam, NL",
-  "posted": "2026-12-23",
-  "source": "smartrecruiters"
- },
- {
-  "id": "smartrecruiters:KPN:744000168708880",
+  "id": "smartrecruiters:KPN:744000168772829",
   "company": "KPN",
   "title": "Tech Talent Program",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000168708880",
+  "url": "https://jobs.smartrecruiters.com/KPN/744000168772829",
   "location": "Amsterdam, NL",
   "posted": "2026-12-23",
   "source": "smartrecruiters"
  },
  {
-  "id": "smartrecruiters:KPN:744000168706240",
-  "company": "KPN",
-  "title": "Technisch Klantenservice Medewerker",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000168706240",
-  "location": "Enschede, NL",
-  "posted": "2026-12-23",
-  "source": "smartrecruiters"
+  "id": "html:Ridder:front-end-developer-react",
+  "company": "Ridder",
+  "title": "Front-end Developer (React)",
+  "url": "https://ridder.com/about-us/careers/detail/front-end-developer-react",
+  "location": "Maasdijk, Netherlands",
+  "posted": null,
+  "source": "html"
  },
  {
-  "id": "smartrecruiters:KPN:744000168700133",
-  "company": "KPN",
-  "title": "Technisch Klantenservice Medewerker",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000168700133",
-  "location": "Groningen, NL",
-  "posted": "2026-12-23",
-  "source": "smartrecruiters"
- },
- {
-  "id": "smartrecruiters:KPN:744000168699344",
-  "company": "KPN",
-  "title": "Technisch Klantenservice Medewerker",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000168699344",
-  "location": "Amsterdam, NL",
-  "posted": "2026-12-23",
-  "source": "smartrecruiters"
- },
- {
-  "id": "workday:NXP:R-10068722",
-  "company": "NXP",
-  "title": "Intern - Manufacturing Engineer",
-  "url": "https://nxp.myworkdayjobs.com/careers/job/Nijmegen/Intern---Manufacturing-Engineer_R-10068722",
-  "location": "Nijmegen (Netherlands)",
-  "posted": "2026-12-23",
-  "source": "workday"
- },
- {
-  "id": "workday:NXP:R-10068695",
-  "company": "NXP",
-  "title": "Intern EHS",
-  "url": "https://nxp.myworkdayjobs.com/careers/job/Nijmegen/Intern-EHS_R-10068695",
-  "location": "Nijmegen (Netherlands)",
-  "posted": "2026-12-23",
-  "source": "workday"
+  "id": "getnoticed:VDL:9356",
+  "company": "VDL",
+  "title": "Management Trainee",
+  "url": "https://www.werkenbijvdl.nl/en/vacancies/9356/management-trainee-5",
+  "location": "Eindhoven",
+  "posted": "2026-12-22",
+  "source": "getnoticed"
  }
 ]
