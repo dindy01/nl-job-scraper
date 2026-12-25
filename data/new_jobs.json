@@ -1,65 +1,38 @@
 [
  {
-  "id": "html:Allseas:1458524774",
+  "id": "html:Allseas:1458525574",
   "company": "Allseas",
-  "title": "Internship - Data Analytics - IT Department",
-  "url": "https://careers.allseas.com/job/DELFT-Internship-Data-Analytics-IT-Department-ZH-2612-PA/1458524774/",
+  "title": "Internship / Graduation Project - Nuclear Power",
+  "url": "https://careers.allseas.com/job/DELFT-Internship-Graduation-Project-Nuclear-Power-ZH-2612-PA/1458525574/",
   "location": "Delft, Netherlands",
   "posted": null,
   "source": "html"
  },
  {
-  "id": "recruitee:BIMcollab:2888947",
-  "company": "BIMcollab",
-  "title": "Business Development Executive - Netherlands",
-  "url": "https://jobs.bimcollab.com/o/business-development-executive-netherlands",
-  "location": "Eindhoven, Noord-Brabant, Netherlands, NL",
-  "posted": "2026-12-23",
-  "source": "recruitee"
+  "id": "html:Allseas:1165421455",
+  "company": "Allseas",
+  "title": "Technical Superintendent",
+  "url": "https://careers.allseas.com/job/DELFT-Technical-Superintendent-ZH-2612-PA/1165421455/",
+  "location": "Delft, Netherlands",
+  "posted": null,
+  "source": "html"
  },
  {
-  "id": "smartrecruiters:KPN:744000168859809",
-  "company": "KPN",
-  "title": "Tech Talent Program",
-  "url": "https://jobs.smartrecruiters.com/KPN/744000168859809",
-  "location": "Amsterdam, NL",
+  "id": "html:ING:48050033408",
+  "company": "ING",
+  "title": "Client Tax Expert | US Withholding, FATCA, CRS & CESOP",
+  "url": "https://careers.ing.com/en/job/amsterdam/client-tax-expert-us-withholding-fatca-crs-and-cesop/3121/48050033408",
+  "location": "Amsterdam, Netherlands",
+  "posted": null,
+  "source": "html"
+ },
+ {
+  "id": "workday:Thales:R0338403",
+  "company": "Thales",
+  "title": "PCB Production Engineer / Technisch Werkvoorbereider",
+  "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/PCB-Production-Engineer_R0338403-1",
+  "location": "Hengelo, Overijssel, 7554 RR (Netherlands)",
   "posted": "2026-12-24",
-  "source": "smartrecruiters"
- },
- {
-  "id": "sitemap:Optiver:amsterdam/graduate-asic-front-end-design-engineer",
-  "company": "Optiver",
-  "title": "Graduate Asic Front End Design Engineer",
-  "url": "https://www.optiver.com/join-us/jobs/technology/amsterdam/graduate-asic-front-end-design-engineer/",
-  "location": "Amsterdam",
-  "posted": "2026-12-23",
-  "source": "sitemap"
- },
- {
-  "id": "sitemap:Optiver:amsterdam/institutional-trader-3",
-  "company": "Optiver",
-  "title": "Institutional Trader",
-  "url": "https://www.optiver.com/join-us/jobs/trading/amsterdam/institutional-trader-3/",
-  "location": "Amsterdam",
-  "posted": "2026-12-23",
-  "source": "sitemap"
- },
- {
-  "id": "sitemap:Optiver:amsterdam/physical-design-engineer",
-  "company": "Optiver",
-  "title": "Physical Design Engineer",
-  "url": "https://www.optiver.com/join-us/jobs/technology/amsterdam/physical-design-engineer/",
-  "location": "Amsterdam",
-  "posted": "2026-12-23",
-  "source": "sitemap"
- },
- {
-  "id": "sitemap:Optiver:amsterdam/soc-architect",
-  "company": "Optiver",
-  "title": "Soc Architect",
-  "url": "https://www.optiver.com/join-us/jobs/technology/amsterdam/soc-architect/",
-  "location": "Amsterdam",
-  "posted": "2026-12-23",
-  "source": "sitemap"
+  "source": "workday"
  }
 ]
