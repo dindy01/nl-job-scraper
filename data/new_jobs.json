@@ -1,20 +1,56 @@
 [
  {
-  "id": "html:DAF Trucks:medisch-secretaresse-doktersassistente",
+  "id": "sitecore:ASML:J-00358846",
+  "company": "ASML",
+  "title": "Law | Finance internship: Treasury and Compliance",
+  "url": "https://www.asml.com/en/careers/find-your-job/law--finance-internship-treasury-and-compliance-j00358846",
+  "location": "Veldhoven, Netherlands",
+  "posted": "2026-12-28",
+  "source": "sitecore"
+ },
+ {
+  "id": "sitecore:ASML:J-00363061",
+  "company": "ASML",
+  "title": "Mechatronics Engineer",
+  "url": "https://www.asml.com/en/careers/find-your-job/mechatronics-engineer-j00363061",
+  "location": "Veldhoven, Netherlands",
+  "posted": "2026-12-28",
+  "source": "sitecore"
+ },
+ {
+  "id": "html:DAF Trucks:bachelor-master-internship-simulation-model-for-high-voltage-architecture",
   "company": "DAF Trucks",
-  "title": "Medisch secretaresse / doktersassistente",
-  "url": "https://www.daf.com/en/working-at-daf/vacancies/medisch-secretaresse-doktersassistente",
+  "title": "Bachelor/Master Internship: Simulation model for High Voltage architecture",
+  "url": "https://www.daf.com/en/working-at-daf/vacancies/bachelor-master-internship-simulation-model-for-high-voltage-architecture",
   "location": "Eindhoven (NL)",
   "posted": null,
   "source": "html"
  },
  {
-  "id": "workday:Philips:596614",
-  "company": "Philips",
-  "title": "Global Digital Pathology SSD Leader",
-  "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Best/Global-Digital-Pathology-SSD-Leader_596614-1",
-  "location": "Best, Noord-Brabant, Netherlands",
-  "posted": "2026-12-26",
-  "source": "workday"
+  "id": "html:ING:48164362752",
+  "company": "ING",
+  "title": "Internship HR Asset Monitoring - Legal",
+  "url": "https://careers.ing.com/en/job/amsterdam/internship-hr-asset-monitoring-legal/3121/48164362752",
+  "location": "Amsterdam, Netherlands",
+  "posted": null,
+  "source": "html"
+ },
+ {
+  "id": "html:ING:48164362432",
+  "company": "ING",
+  "title": "UX Designer - Visual Design II at Tech R&D",
+  "url": "https://careers.ing.com/en/job/amsterdam/ux-designer-visual-design-ii-at-tech-r-and-d/3121/48164362432",
+  "location": "Amsterdam, Netherlands",
+  "posted": null,
+  "source": "html"
+ },
+ {
+  "id": "ashby:Prosus:89113f4c-36a3-447a-8258-261ef8e2128c",
+  "company": "Prosus",
+  "title": "Cyber Security Specialist",
+  "url": "https://jobs.ashbyhq.com/prosus/89113f4c-36a3-447a-8258-261ef8e2128c",
+  "location": "Amsterdam / Netherlands",
+  "posted": "2026-12-28",
+  "source": "ashby"
  }
 ]
