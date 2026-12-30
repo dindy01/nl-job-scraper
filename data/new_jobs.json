@@ -1,29 +1,11 @@
 [
  {
-  "id": "sitecore:ASML:J-00362499",
-  "company": "ASML",
-  "title": "Innovation Management internship: digital innovation hub",
-  "url": "https://www.asml.com/en/careers/find-your-job/innovation-management-internship-digital-innovation-hub-j00362499",
-  "location": "Veldhoven, Netherlands",
+  "id": "ashby:Prosus:7a7a475a-f9ed-48e2-a69a-8affb58da09f",
+  "company": "Prosus",
+  "title": "Product Designer (UI)",
+  "url": "https://jobs.ashbyhq.com/prosus/7a7a475a-f9ed-48e2-a69a-8affb58da09f",
+  "location": "Amsterdam / Netherlands",
   "posted": "2026-12-29",
-  "source": "sitecore"
- },
- {
-  "id": "sitecore:ASML:J-00352347",
-  "company": "ASML",
-  "title": "Operational Production Planner",
-  "url": "https://www.asml.com/en/careers/find-your-job/operational-production-planner-j00352347",
-  "location": "Veldhoven, Netherlands",
-  "posted": "2026-12-29",
-  "source": "sitecore"
- },
- {
-  "id": "html:ING:48192964992",
-  "company": "ING",
-  "title": "Internship in Private Banking",
-  "url": "https://careers.ing.com/en/job/amsterdam/internship-in-private-banking/3121/48192964992",
-  "location": "Amsterdam, Netherlands",
-  "posted": null,
-  "source": "html"
+  "source": "ashby"
  }
 ]
