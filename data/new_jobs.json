@@ -1,65 +1,29 @@
 [
  {
-  "id": "greenhouse:Adyen:8506206",
-  "company": "Adyen",
-  "title": "People Technology Specialist",
-  "url": "https://job-boards.greenhouse.io/adyen/jobs/8506206",
-  "location": "Amsterdam",
-  "posted": "2026-12-29",
-  "source": "greenhouse"
- },
- {
-  "id": "sitecore:ASML:J-00363165",
+  "id": "sitecore:ASML:J-00362499",
   "company": "ASML",
-  "title": "Manufacturing Technician",
-  "url": "https://www.asml.com/en/careers/find-your-job/manufacturing-technician-j00363165",
+  "title": "Innovation Management internship: digital innovation hub",
+  "url": "https://www.asml.com/en/careers/find-your-job/innovation-management-internship-digital-innovation-hub-j00362499",
   "location": "Veldhoven, Netherlands",
   "posted": "2026-12-29",
   "source": "sitecore"
  },
  {
-  "id": "smartrecruiters:Bosch:744000169232339",
-  "company": "Bosch",
-  "title": "Customer System Engineer Audio Safety | Schiphol",
-  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169232339",
-  "location": "Schiphol, NL",
+  "id": "sitecore:ASML:J-00352347",
+  "company": "ASML",
+  "title": "Operational Production Planner",
+  "url": "https://www.asml.com/en/careers/find-your-job/operational-production-planner-j00352347",
+  "location": "Veldhoven, Netherlands",
   "posted": "2026-12-29",
-  "source": "smartrecruiters"
+  "source": "sitecore"
  },
  {
-  "id": "smartrecruiters:Bosch:744000169230969",
-  "company": "Bosch",
-  "title": "Field Service Engineer Audio Safety | Schiphol",
-  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169230969",
-  "location": "Schiphol, NL",
-  "posted": "2026-12-29",
-  "source": "smartrecruiters"
- },
- {
-  "id": "smartrecruiters:Bosch:744000169224109",
-  "company": "Bosch",
-  "title": "Project Coördinator Audio Safety | Schiphol",
-  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169224109",
-  "location": "Schiphol, NL",
-  "posted": "2026-12-29",
-  "source": "smartrecruiters"
- },
- {
-  "id": "smartrecruiters:Bosch:744000169225739",
-  "company": "Bosch",
-  "title": "Project Engineer Audio Safety | Schiphol",
-  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169225739",
-  "location": "Schiphol, NL",
-  "posted": "2026-12-29",
-  "source": "smartrecruiters"
- },
- {
-  "id": "smartrecruiters:Bosch:744000169224165",
-  "company": "Bosch",
-  "title": "Projectleider Audio Safety | Schiphol",
-  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169224165",
-  "location": "Schiphol, NL",
-  "posted": "2026-12-29",
-  "source": "smartrecruiters"
+  "id": "html:ING:48192964992",
+  "company": "ING",
+  "title": "Internship in Private Banking",
+  "url": "https://careers.ing.com/en/job/amsterdam/internship-in-private-banking/3121/48192964992",
+  "location": "Amsterdam, Netherlands",
+  "posted": null,
+  "source": "html"
  }
 ]
