@@ -1,47 +1,83 @@
 [
  {
-  "id": "html:ING:48221466688",
-  "company": "ING",
-  "title": "Employee Relations Expert",
-  "url": "https://careers.ing.com/en/job/amsterdam/employee-relations-expert/3121/48221466688",
-  "location": "Amsterdam, Netherlands",
-  "posted": null,
-  "source": "html"
- },
- {
-  "id": "html:ING:48232141760",
-  "company": "ING",
-  "title": "Internship - Azure Devops CICD",
-  "url": "https://careers.ing.com/en/job/amsterdam/internship-azure-devops-cicd/3121/48232141760",
-  "location": "Amsterdam, Netherlands",
-  "posted": null,
-  "source": "html"
- },
- {
-  "id": "html:ING:48221466880",
-  "company": "ING",
-  "title": "Market Risk & ALM Specialist",
-  "url": "https://careers.ing.com/en/job/amsterdam/market-risk-and-alm-specialist/3121/48221466880",
-  "location": "Amsterdam, Netherlands",
-  "posted": null,
-  "source": "html"
- },
- {
-  "id": "html:ING:48227031424",
-  "company": "ING",
-  "title": "Security Threat Analysis Expert",
-  "url": "https://careers.ing.com/en/job/amsterdam/security-threat-analysis-expert/3121/48227031424",
-  "location": "Amsterdam, Netherlands",
-  "posted": null,
-  "source": "html"
- },
- {
-  "id": "workday:NXP:R-10067537",
-  "company": "NXP",
-  "title": "Electronics Troubleshooting & Repair Engineer",
-  "url": "https://nxp.myworkdayjobs.com/careers/job/Nijmegen/Electronics-Troubleshooting---Repair-Engineer_R-10067537-1",
-  "location": "Nijmegen (Netherlands)",
+  "id": "smartrecruiters:KPN:744000169510919",
+  "company": "KPN",
+  "title": "Commercieel Klantadviseur",
+  "url": "https://jobs.smartrecruiters.com/KPN/744000169510919",
+  "location": "Groningen, NL",
   "posted": "2026-12-31",
-  "source": "workday"
+  "source": "smartrecruiters"
+ },
+ {
+  "id": "smartrecruiters:KPN:744000169510799",
+  "company": "KPN",
+  "title": "Medewerker Klantbehoud & Service",
+  "url": "https://jobs.smartrecruiters.com/KPN/744000169510799",
+  "location": "Amsterdam, NL",
+  "posted": "2026-12-31",
+  "source": "smartrecruiters"
+ },
+ {
+  "id": "smartrecruiters:KPN:744000169510159",
+  "company": "KPN",
+  "title": "Meewerkstage KPN winkel Zoetermeer",
+  "url": "https://jobs.smartrecruiters.com/KPN/744000169510159",
+  "location": "Zoetermeer, NL",
+  "posted": "2026-12-31",
+  "source": "smartrecruiters"
+ },
+ {
+  "id": "smartrecruiters:KPN:744000169508705",
+  "company": "KPN",
+  "title": "Sales & Support Specialist",
+  "url": "https://jobs.smartrecruiters.com/KPN/744000169508705",
+  "location": "Enschede, NL",
+  "posted": "2026-12-31",
+  "source": "smartrecruiters"
+ },
+ {
+  "id": "smartrecruiters:KPN:744000169510979",
+  "company": "KPN",
+  "title": "Sales & Support Specialist",
+  "url": "https://jobs.smartrecruiters.com/KPN/744000169510979",
+  "location": "Groningen, NL",
+  "posted": "2026-12-31",
+  "source": "smartrecruiters"
+ },
+ {
+  "id": "smartrecruiters:KPN:744000169513839",
+  "company": "KPN",
+  "title": "Security Proces Officer",
+  "url": "https://jobs.smartrecruiters.com/KPN/744000169513839",
+  "location": "Amsterdam, NL",
+  "posted": "2026-12-31",
+  "source": "smartrecruiters"
+ },
+ {
+  "id": "smartrecruiters:KPN:744000169510991",
+  "company": "KPN",
+  "title": "Technisch Klantenservice Medewerker",
+  "url": "https://jobs.smartrecruiters.com/KPN/744000169510991",
+  "location": "Amsterdam, NL",
+  "posted": "2026-12-31",
+  "source": "smartrecruiters"
+ },
+ {
+  "id": "smartrecruiters:KPN:744000169511079",
+  "company": "KPN",
+  "title": "Technisch Klantenservice Medewerker",
+  "url": "https://jobs.smartrecruiters.com/KPN/744000169511079",
+  "location": "Groningen, NL",
+  "posted": "2026-12-31",
+  "source": "smartrecruiters"
+ },
+ {
+  "id": "smartrecruiters:KPN:744000169510440",
+  "company": "KPN",
+  "title": "Technisch Klantenservice Medewerker",
+  "url": "https://jobs.smartrecruiters.com/KPN/744000169510440",
+  "location": "Enschede, NL",
+  "posted": "2026-12-31",
+  "source": "smartrecruiters"
  }
 ]
